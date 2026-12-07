@@ -226,6 +226,18 @@ tr:last-child td{border-bottom:none}
   .famcol .chip,.legend .chip,.chipwrap b{white-space:normal}
 }
 @media print{.site-foot .sf-id img{display:none}}
+
+/* stage titles on their own line (Dec 2026) */
+.stage,.forkbar{grid-template-columns:minmax(0,1fr)}
+.stage .rail{border-right:none;border-bottom:2px solid var(--rule);padding:22px 0 12px;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px}
+.stage .rail .stripe{right:auto;left:0;top:auto;bottom:-2px;width:60px;height:2px}
+.stage .rail .num{margin:0;color:var(--ink)}
+.stage .rail h2{margin:0}
+.stage .rail .en2{flex-basis:100%;margin:4px 0 0;color:var(--ink)}
+.stage .rail .clarify{flex-basis:100%;margin-top:8px;color:var(--ink)}
+.stage .body{padding:18px 0 26px}
+.forkbar .lead{display:none}
+.forkbar .msg{padding-left:0}
 </style>
 </head>
 <body>
@@ -303,7 +315,7 @@ tr:last-child td{border-bottom:none}
     <p class="qc"><b>Next inspection</b>&nbsp;&nbsp;Metrology (adhesive thickness, alignment)</p></div>
 <div class="step pkg" id="st-A-08"><div class="idx">A08</div><h4>Backgrind and Polish</h4>
     <span class="chip c-pkg">Packaging</span>
-    <p class="vend"><span class="lead-v">DISCO</span> Tokyo Seimitsu · Okamoto | CMP: AMAT <span class="tw">Kinik</span></p>
+    <p class="vend"><span class="lead-v">DISCO</span> · Tokyo Seimitsu · Okamoto | CMP: AMAT · <span class="tw">Kinik</span></p>
     <p class="qc"><b>Next inspection</b>&nbsp;&nbsp;Metrology (thickness, total thickness variation)</p></div>
   </div>
   <div class="sub g">C &middot; Stack Assembly <span class="lite">the capacity bottleneck</span></div>
@@ -330,7 +342,7 @@ tr:last-child td{border-bottom:none}
     <p class="qc"><b>Next inspection</b>&nbsp;&nbsp;Electrical test</p></div>
 <div class="step pkg" id="st-A-14"><div class="idx">A14</div><h4>TC-NCF Stack Bonding</h4>
     <span class="chip c-pkg">Packaging</span>
-    <p class="vend"><span class="lead-v">ASMPT</span> Shinkawa · K&amp;S | NCF: Resonac · Namics</p>
+    <p class="vend"><span class="lead-v">ASMPT</span> · Shinkawa · K&amp;S | NCF: Resonac · Namics</p>
     <p class="qc"><b>Next inspection</b>&nbsp;&nbsp;SAM (delamination) · X-ray (bond voids)</p></div>
 <div class="step pkg" id="st-A-15"><div class="idx">A15</div><h4>Stack Moulding</h4>
     <span class="chip c-pkg">Packaging</span>
@@ -342,7 +354,7 @@ tr:last-child td{border-bottom:none}
     <p class="qc"><b>Next inspection</b>&nbsp;&nbsp;Metrology (height, coplanarity)</p></div>
 <div class="step pkg" id="st-A-17"><div class="idx">A17</div><h4>Substrate Attach and Reflow</h4>
     <span class="chip c-pkg">Packaging</span>
-    <p class="vend">ASMPT · Shibaura | Substrate: Ibiden · Shinko <span class="tw">Unimicron</span> · <span class="tw">Nan Ya PCB</span> · <span class="tw">Kinsus</span></p>
+    <p class="vend">ASMPT · Shibaura | Substrate: Ibiden · Shinko · <span class="tw">Unimicron</span> · <span class="tw">Nan Ya PCB</span> · <span class="tw">Kinsus</span></p>
     <p class="qc"><b>Next inspection</b>&nbsp;&nbsp;X-ray (solder voids) · SAM</p></div>
   </div>
   <div class="sub g">D &middot; Test and Ship</div>

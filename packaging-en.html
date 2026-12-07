@@ -208,6 +208,18 @@ table.cmp{width:100%;border-collapse:collapse;font-size:12.5px;margin:14px 0 0;b
   .famcol .chip,.legend .chip,.chipwrap b{white-space:normal}
 }
 @media print{.site-foot .sf-id img{display:none}}
+
+/* stage titles on their own line (Dec 2026) */
+.stage,.forkbar{grid-template-columns:minmax(0,1fr)}
+.stage .rail{border-right:none;border-bottom:2px solid var(--rule);padding:22px 0 12px;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px}
+.stage .rail .stripe{right:auto;left:0;top:auto;bottom:-2px;width:60px;height:2px}
+.stage .rail .num{margin:0;color:var(--ink)}
+.stage .rail h2{margin:0}
+.stage .rail .en2{flex-basis:100%;margin:4px 0 0;color:var(--ink)}
+.stage .rail .clarify{flex-basis:100%;margin-top:8px;color:var(--ink)}
+.stage .body{padding:18px 0 26px}
+.forkbar .lead{display:none}
+.forkbar .msg{padding-left:0}
 </style>
 </head>
 <body>

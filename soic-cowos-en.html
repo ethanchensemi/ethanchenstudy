@@ -241,6 +241,30 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   .famcol .chip,.legend .chip,.chipwrap b{white-space:normal}
 }
 @media print{.site-foot .sf-id img{display:none}}
+
+/* stage titles on their own line (Dec 2026) */
+.stage,.forkbar{grid-template-columns:minmax(0,1fr)}
+.stage .rail{border-right:none;border-bottom:2px solid var(--rule);padding:22px 0 12px;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px}
+.stage .rail .stripe{right:auto;left:0;top:auto;bottom:-2px;width:60px;height:2px}
+.stage .rail .num{margin:0;color:var(--ink)}
+.stage .rail h2{margin:0}
+.stage .rail .en2{flex-basis:100%;margin:4px 0 0;color:var(--ink)}
+.stage .rail .clarify{flex-basis:100%;margin-top:8px;color:var(--ink)}
+.stage .body{padding:18px 0 26px}
+.forkbar .lead{display:none}
+.forkbar .msg{padding-left:0}
+
+/* card cells: dark ink, item name then makers (Dec 2026) */
+.step .idx,.step .head .idx,.step .why{color:var(--ink)}
+.step .kv dt,.step .kv dd{color:var(--ink)}
+.step .kv .it{display:block;padding-left:0;text-indent:0}
+.step .kv .it+.it{margin-top:6px}
+.step .kv .it .nm{display:block;font-weight:600;color:var(--ink)}
+.step .kv .it .co{display:block;color:var(--ink)}
+.step .kv .it.none{color:var(--ink)}
+.step .kv a{color:var(--ink);border-bottom:none}
+.step .kv a:hover{color:var(--b);text-decoration:underline}
+@media (min-width:901px) and (max-width:1100px){.legend .fams,.legend .fams.six{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -317,150 +341,150 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
 <div class="row">
    <div class="step f-fab" id="st-A-01"><div class="head"><span class="idx">A-01</span><a class="chip f-fab" href="equipment-en.html#s-1">Wafer Processing</a></div><h4>Mask Making</h4>
     <p class="why">One reusable mask per design layer</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">IMS Nanofabrication · Lasertec · NuFlare · KLA · Zeiss</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Mask Writer and Mask Inspection</span><span class="co">IMS Nanofabrication · Lasertec · NuFlare · KLA · Zeiss</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-2">Mask Blank</a> <span class="co">Hoya · AGC</span></span><span class="it"><a href="materials-en.html#m-2">EUV Photomask</a> <span class="co">Tekscend Photomask · TSMC in-house</span></span><span class="it"><a href="materials-en.html#m-2">DUV Photomask</a> <span class="co">Tekscend Photomask · TSMC in-house</span></span><span class="it"><a href="materials-en.html#m-4">E-Beam Resist</a> <span class="co">Fujifilm · TOK</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Actinic EUV inspection <span class="co">Lasertec</span></span><span class="it">E-beam repair <span class="co">Zeiss</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-2">Mask Blank</a></span><span class="co">Hoya · AGC</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-2">EUV Photomask</a></span><span class="co">Tekscend Photomask · TSMC In-House</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-2">DUV Photomask</a></span><span class="co">Tekscend Photomask · TSMC In-House</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">E-Beam Resist</a></span><span class="co">Fujifilm · TOK</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Actinic EUV Inspection</span><span class="co">Lasertec</span></span><span class="it"><span class="nm">E-Beam Repair</span><span class="co">Zeiss</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-02"><div class="head"><span class="idx">A-02</span><a class="chip f-fab" href="equipment-en.html#s-3">Wafer Processing</a></div><h4>Epitaxy</h4>
     <p class="why">Si/SiGe superlattice for the nanosheet channels</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ASM · AMAT | NAURA</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-1">300 mm Prime Silicon Wafer</a> <span class="co">Shin-Etsu · SUMCO</span></span><span class="it"><a href="materials-en.html#m-5">Silicon and Germanium Source Gases</a> <span class="co">Linde · Air Liquide</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-15">Quartz Tube · Boat · Chamber Part</a> <span class="co">Heraeus Conamic · Shin-Etsu Quartz</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Metrology (thickness, Ge content)</span><span class="it">Defect inspection <span class="co">KLA · AMAT</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Epitaxy</span><span class="co">ASM · AMAT</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-1">300 mm Prime Silicon Wafer</a></span><span class="co">Shin-Etsu · SUMCO</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-5">Silicon and Germanium Source Gases</a></span><span class="co">Linde · Air Liquide</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-15">Quartz Tube · Boat · Chamber Part</a></span><span class="co">Heraeus Conamic · Shin-Etsu Quartz</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Metrology (Thickness · Ge Content)</span></span><span class="it"><span class="nm">Defect Inspection</span><span class="co">KLA · AMAT</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-cure" id="st-A-03"><div class="head"><span class="idx">A-03</span><a class="chip f-cure" href="equipment-en.html#s-4">Thermal and Cure</a></div><h4>Oxidation and Furnace Anneal</h4>
     <p class="why">Batch furnaces grow the gate oxide</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">TEL · Kokusai · ASM | NAURA · ACM</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-5">Oxidation and Anneal Gases</a> <span class="co">Linde · Air Liquide</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-15">Quartz Tube · Boat · Chamber Part</a> <span class="co">Heraeus Conamic · Shin-Etsu Quartz</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Film thickness (ellipsometry) <span class="co">KLA · Onto</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Vertical Batch Furnace</span><span class="co">TEL · Kokusai · ASM</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Oxidation and Anneal Gases</a></span><span class="co">Linde · Air Liquide</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-15">Quartz Tube · Boat · Chamber Part</a></span><span class="co">Heraeus Conamic · Shin-Etsu Quartz</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Film Thickness (Ellipsometry)</span><span class="co">KLA · Onto</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-04"><div class="head"><span class="idx">A-04</span><a class="chip f-fab" href="equipment-en.html#s-3">Wafer Processing</a></div><h4>Dielectric CVD</h4>
     <p class="why">Insulating films between and around the wires</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">AMAT · Lam · TEL · Wonik IPS | Piotech · NAURA</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-6">Dielectric Precursors</a> <span class="co">Merck · Air Liquide</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-5">Chamber-Clean Gases</a> <span class="co">SK Specialty · Kanto Denka</span></span><span class="it"><a href="materials-en.html#m-15">Deposition Chamber Parts</a> <span class="co">Ferrotec · Kyocera</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Film thickness <span class="co">KLA · Onto</span></span><span class="it">Particle inspection <span class="co">KLA · Hitachi High-Tech</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">CVD</span><span class="co">AMAT · Lam · TEL · Wonik IPS</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-6">Dielectric Precursors</a></span><span class="co">Merck · Air Liquide</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Chamber-Clean Gases</a></span><span class="co">SK Specialty · Kanto Denka</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-15">Deposition Chamber Parts</a></span><span class="co">Ferrotec · Kyocera</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Film Thickness</span><span class="co">KLA · Onto</span></span><span class="it"><span class="nm">Particle Inspection</span><span class="co">KLA · Hitachi High-Tech</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-05"><div class="head"><span class="idx">A-05</span><a class="chip f-fab" href="equipment-en.html#s-3">Wafer Processing</a></div><h4>ALD</h4>
     <p class="why">One monolayer per cycle for high-k gate dielectric</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ASM · AMAT · TEL · Lam · Kokusai | Leadmicro · Piotech</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-5">Oxidation and Anneal Gases</a> <span class="co">Linde · Air Liquide</span></span><span class="it"><a href="materials-en.html#m-6">ALD Precursors</a> <span class="co">Adeka · Merck</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-5">Chamber-Clean Gases</a> <span class="co">SK Specialty · Kanto Denka</span></span><span class="it"><a href="materials-en.html#m-15">Deposition Chamber Parts</a> <span class="co">Ferrotec · Kyocera</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Film thickness, Ångström level <span class="co">KLA · Onto</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">ALD</span><span class="co">ASM · AMAT · TEL · Lam · Kokusai</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Oxidation and Anneal Gases</a></span><span class="co">Linde · Air Liquide</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-6">ALD Precursors</a></span><span class="co">Adeka · Merck</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Chamber-Clean Gases</a></span><span class="co">SK Specialty · Kanto Denka</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-15">Deposition Chamber Parts</a></span><span class="co">Ferrotec · Kyocera</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Film Thickness · Ångström Level</span><span class="co">KLA · Onto</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-06"><div class="head"><span class="idx">A-06</span><a class="chip f-fab" href="equipment-en.html#s-1">Wafer Processing</a></div><h4>Resist Coating</h4>
     <p class="why">Spin-coated on a track docked to the scanner</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">TEL · SCREEN · SEMES | Kingsemi</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Coater/Developer Track</span><span class="co">TEL · SCREEN · SEMES</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-4">Photoresist</a> <span class="co">JSR · TOK</span></span><span class="it"><a href="materials-en.html#m-4">BARC · SOC · Hard-Mask Underlayer</a> <span class="co">Brewer Science · Nissan Chemical</span></span><span class="it"><a href="materials-en.html#m-4">HMDS Adhesion Primer</a> <span class="co">Shin-Etsu · Merck</span></span><span class="it"><a href="materials-en.html#m-4">Thinner and Edge-Bead Remover</a> <span class="co">TOK · Tokuyama</span></span><span class="it"><a href="materials-en.html#m-15">Resist Point-of-Use Filter</a> <span class="co">Entegris · Pall</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Resist thickness <span class="co">KLA · Onto</span></span><span class="it">Defect scan <span class="co">KLA · AMAT</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-4">Photoresist</a></span><span class="co">JSR · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">BARC · SOC · Hard-Mask Underlayer</a></span><span class="co">Brewer Science · Nissan Chemical</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">HMDS Adhesion Primer</a></span><span class="co">Shin-Etsu · Merck</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">Thinner and Edge-Bead Remover</a></span><span class="co">TOK · Tokuyama</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-15">Resist Point-of-Use Filter</a></span><span class="co">Entegris · Pall</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Resist Thickness</span><span class="co">KLA · Onto</span></span><span class="it"><span class="nm">Defect Scan</span><span class="co">KLA · AMAT</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-07"><div class="head"><span class="idx">A-07</span><a class="chip f-fab" href="equipment-en.html#s-1">Wafer Processing</a></div><h4>EUV Exposure</h4>
     <p class="why">13.5 nm light prints the critical layers</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ASML</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">EUV Scanner</span><span class="co">ASML</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-2">EUV Photomask</a> <span class="co">Tekscend Photomask · TSMC in-house</span></span><span class="it"><a href="materials-en.html#m-2">EUV Pellicle</a> <span class="co">Mitsui Chemicals · ASML</span></span><span class="it"><a href="materials-en.html#m-4">Photoresist</a> <span class="co">JSR · TOK</span></span><span class="it"><a href="materials-en.html#m-5">EUV Source Tin and Hydrogen</a> <span class="co">Linde · Air Liquide</span></span><span class="it"><a href="materials-en.html#m-15">EUV Collector Mirror</a> <span class="co">Zeiss SMT · Cymer</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">CD-SEM <span class="co">Hitachi High-Tech · AMAT</span></span><span class="it">Overlay <span class="co">KLA · ASML</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-2">EUV Photomask</a></span><span class="co">Tekscend Photomask · TSMC In-House</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-2">EUV Pellicle</a></span><span class="co">Mitsui Chemicals · ASML</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">Photoresist</a></span><span class="co">JSR · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-5">EUV Source Tin and Hydrogen</a></span><span class="co">Linde · Air Liquide</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-15">EUV Collector Mirror</a></span><span class="co">Zeiss SMT · Cymer</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">CD-SEM</span><span class="co">Hitachi High-Tech · AMAT</span></span><span class="it"><span class="nm">Overlay</span><span class="co">KLA · ASML</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-08"><div class="head"><span class="idx">A-08</span><a class="chip f-fab" href="equipment-en.html#s-1">Wafer Processing</a></div><h4>DUV Exposure</h4>
     <p class="why">193 nm immersion prints the remaining layers</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ASML · Nikon · Canon | SMEE</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">DUV Scanner and Stepper</span><span class="co">ASML · Nikon · Canon</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-2">DUV Photomask</a> <span class="co">Tekscend Photomask · TSMC in-house</span></span><span class="it"><a href="materials-en.html#m-2">DUV Pellicle</a> <span class="co">Mitsui Chemicals · Shin-Etsu</span></span><span class="it"><a href="materials-en.html#m-4">Photoresist</a> <span class="co">JSR · TOK</span></span><span class="it"><a href="materials-en.html#m-5">Excimer Laser Gas</a> <span class="co">Linde · Air Liquide</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">CD-SEM <span class="co">Hitachi High-Tech · AMAT</span></span><span class="it">Overlay <span class="co">KLA · ASML</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-2">DUV Photomask</a></span><span class="co">Tekscend Photomask · TSMC In-House</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-2">DUV Pellicle</a></span><span class="co">Mitsui Chemicals · Shin-Etsu</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">Photoresist</a></span><span class="co">JSR · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-5">Excimer Laser Gas</a></span><span class="co">Linde · Air Liquide</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">CD-SEM</span><span class="co">Hitachi High-Tech · AMAT</span></span><span class="it"><span class="nm">Overlay</span><span class="co">KLA · ASML</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-09"><div class="head"><span class="idx">A-09</span><a class="chip f-fab" href="equipment-en.html#s-1">Wafer Processing</a></div><h4>Post-Exposure Bake and Develop</h4>
     <p class="why">Bake fixes the image, developer opens the pattern</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">TEL · SCREEN · SEMES</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Coater/Developer Track</span><span class="co">TEL · SCREEN · SEMES</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-4">Photoresist</a> <span class="co">JSR · TOK</span></span><span class="it"><a href="materials-en.html#m-4">TMAH Developer</a> <span class="co">Tokuyama · TOK</span></span><span class="it"><a href="materials-en.html#m-7">Surfactant Rinse</a> <span class="co">Kanto Chemical · Fujifilm</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">After-develop inspection: CD-SEM <span class="co">Hitachi High-Tech · AMAT</span></span><span class="it">Defect scan <span class="co">KLA · AMAT</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-4">Photoresist</a></span><span class="co">JSR · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">TMAH Developer</a></span><span class="co">Tokuyama · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-7">Surfactant Rinse</a></span><span class="co">Kanto Chemical · Fujifilm</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">After-Develop Inspection: CD-SEM</span><span class="co">Hitachi High-Tech · AMAT</span></span><span class="it"><span class="nm">Defect Scan</span><span class="co">KLA · AMAT</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-10"><div class="head"><span class="idx">A-10</span><a class="chip f-fab" href="equipment-en.html#s-2">Wafer Processing</a></div><h4>Plasma Etch</h4>
     <p class="why">Transfers the pattern into silicon, metal or dielectric</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Lam · TEL · AMAT · Hitachi High-Tech | NAURA · AMEC</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Plasma Etch</span><span class="co">Lam · TEL · AMAT · Hitachi High-Tech</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-4">Photoresist</a> <span class="co">JSR · TOK</span></span><span class="it"><a href="materials-en.html#m-4">BARC · SOC · Hard-Mask Underlayer</a> <span class="co">Brewer Science · Nissan Chemical</span></span><span class="it"><a href="materials-en.html#m-5">Etch Gases</a> <span class="co">SK Specialty · Kanto Denka</span></span><span class="it"><a href="materials-en.html#m-15">Etch Chamber Parts</a> <span class="co">Silfex · Hana Materials</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">After-etch inspection: CD-SEM <span class="co">Hitachi High-Tech · AMAT</span></span><span class="it">Defect scan <span class="co">KLA · AMAT</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-4">Photoresist</a></span><span class="co">JSR · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">BARC · SOC · Hard-Mask Underlayer</a></span><span class="co">Brewer Science · Nissan Chemical</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-5">Etch Gases</a></span><span class="co">SK Specialty · Kanto Denka</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-15">Etch Chamber Parts</a></span><span class="co">Silfex · Hana Materials</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">After-Etch Inspection: CD-SEM</span><span class="co">Hitachi High-Tech · AMAT</span></span><span class="it"><span class="nm">Defect Scan</span><span class="co">KLA · AMAT</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-11"><div class="head"><span class="idx">A-11</span><a class="chip f-fab" href="equipment-en.html#s-2">Wafer Processing</a></div><h4>Resist Strip</h4>
     <p class="why">Oxygen plasma removes the used resist</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">PSK · Lam · ULVAC | Mattson · NAURA</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Dry Strip</span><span class="co">PSK · Lam · ULVAC</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-4">Photoresist</a> <span class="co">JSR · TOK</span></span><span class="it"><a href="materials-en.html#m-5">Strip Gases</a> <span class="co">Linde · Air Liquide</span></span><span class="it"><a href="materials-en.html#m-7">Post-Etch Residue Remover</a> <span class="co">Entegris · Qnity</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Residue inspection <span class="co">KLA · AMAT</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-4">Photoresist</a></span><span class="co">JSR · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-5">Strip Gases</a></span><span class="co">Linde · Air Liquide</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-7">Post-Etch Residue Remover</a></span><span class="co">Entegris · Qnity</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Residue Inspection</span><span class="co">KLA · AMAT</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-12"><div class="head"><span class="idx">A-12</span><a class="chip f-fab" href="equipment-en.html#s-4">Wafer Processing</a></div><h4>Ion Implantation</h4>
     <p class="why">Dopes source, drain, wells and threshold layers</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">AMAT · Axcelis · SMIT · Nissin Ion · <span class="tw">AIBT</span> | Kingstone · CETC</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-5">Dopant Gases</a> <span class="co">Entegris · Merck</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-15">Ion-Source Parts</a> <span class="co">AMAT · Axcelis</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Sheet resistance <span class="co">KLA</span></span><span class="it">Dose monitor <span class="co">KLA</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Ion Implanter</span><span class="co">AMAT · Axcelis · SMIT · Nissin Ion · <span class="tw">AIBT</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Dopant Gases</a></span><span class="co">Entegris · Merck</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-15">Ion-Source Parts</a></span><span class="co">AMAT · Axcelis</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Sheet Resistance</span><span class="co">KLA</span></span><span class="it"><span class="nm">Dose Monitor</span><span class="co">KLA</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-cure" id="st-A-13"><div class="head"><span class="idx">A-13</span><a class="chip f-cure" href="equipment-en.html#s-4">Thermal and Cure</a></div><h4>Rapid Thermal and Laser Anneal</h4>
     <p class="why">Activates dopants without letting them spread</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">AMAT · Veeco · SCREEN | Mattson · NAURA</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-5">Oxidation and Anneal Gases</a> <span class="co">Linde · Air Liquide</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-15">Lamp Array and Quartz Window</a> <span class="co">Ushio · Excelitas</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Sheet resistance <span class="co">KLA</span></span><span class="it">Junction depth</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">RTP and Laser Anneal</span><span class="co">AMAT · Veeco · SCREEN</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Oxidation and Anneal Gases</a></span><span class="co">Linde · Air Liquide</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-15">Lamp Array and Quartz Window</a></span><span class="co">Ushio · Excelitas</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Sheet Resistance</span><span class="co">KLA</span></span><span class="it"><span class="nm">Junction Depth</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-14"><div class="head"><span class="idx">A-14</span><a class="chip f-fab" href="equipment-en.html#s-5">Wafer Processing</a></div><h4>Wafer Clean</h4>
     <p class="why">Chemical and megasonic cleans without pattern collapse</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">SCREEN · TEL · Lam · SEMES | ACM · NAURA · Kingsemi</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Wafer Clean</span><span class="co">SCREEN · TEL · Lam · SEMES</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-7">RCA Clean Chemistry</a> <span class="co">BASF · Kanto Chemical</span></span><span class="it"><a href="materials-en.html#m-15">UPW Consumables</a> <span class="co">Entegris · Pall</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Particle count (unpatterned inspection) <span class="co">KLA · Hitachi High-Tech</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-7">RCA Clean Chemistry</a></span><span class="co">BASF · Kanto Chemical</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-15">UPW Consumables</a></span><span class="co">Entegris · Pall</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Particle Count (Unpatterned Inspection)</span><span class="co">KLA · Hitachi High-Tech</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
 </div>
 <div class="sub p">A2 BEOL — once per metal layer <span class="en3">A-04 → A-06 to A-09 → A-10 → A-11 → A-14 → A-15 → A-16 → A-17</span></div>
 <div class="row">
    <div class="step f-fab" id="st-A-15"><div class="head"><span class="idx">A-15</span><a class="chip f-fab" href="equipment-en.html#s-3">Wafer Processing</a></div><h4>Barrier and Seed PVD</h4>
     <p class="why">Base for every plated copper layer</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">AMAT · ULVAC · Canon Anelva | NAURA</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-6">Sputter Targets</a> <span class="co">JX Metals · Honeywell</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-15">PVD Process Kit</a> <span class="co">Ferrotec · Ultra Clean</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Film thickness <span class="co">KLA · Onto</span></span><span class="it">Resistivity <span class="co">KLA</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">PVD (Sputter)</span><span class="co">AMAT · ULVAC · Canon Anelva</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-6">Sputter Targets</a></span><span class="co">JX Metals · Honeywell</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-15">PVD Process Kit</a></span><span class="co">Ferrotec · Ultra Clean</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Film Thickness</span><span class="co">KLA · Onto</span></span><span class="it"><span class="nm">Resistivity</span><span class="co">KLA</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-16"><div class="head"><span class="idx">A-16</span><a class="chip f-fab" href="equipment-en.html#s-3">Wafer Processing</a></div><h4>Copper Electroplating</h4>
     <p class="why">Void-free bottom-up fill of trenches and vias</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Lam · AMAT · TEL | ACM</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-9">Copper Plating Bath and Additives</a> <span class="co">MacDermid Alpha · Atotech</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-9">Copper and Tin Anodes</a> <span class="co">Mitsubishi Materials · JX Metals</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Void inspection</span><span class="it">Thickness <span class="co">KLA · Onto</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Copper Electroplating (Damascene)</span><span class="co">Lam · AMAT · TEL</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Copper Plating Bath and Additives</a></span><span class="co">MacDermid Alpha · Atotech</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Copper and Tin Anodes</a></span><span class="co">Mitsubishi Materials · JX Metals</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Void Inspection</span></span><span class="it"><span class="nm">Thickness</span><span class="co">KLA · Onto</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-A-17"><div class="head"><span class="idx">A-17</span><a class="chip f-fab" href="equipment-en.html#s-5">Wafer Processing</a></div><h4>CMP</h4>
     <p class="why">Flattens each layer before the next lithography</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">AMAT · Ebara | Hwatsing · ACM</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">CMP Polisher and Consumables</span><span class="co">AMAT · Ebara</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-8">CMP Slurry</a> <span class="co">Entegris · Fujimi</span></span><span class="it"><a href="materials-en.html#m-8">Polishing Pad</a> <span class="co">Qnity · 3M</span></span><span class="it"><a href="materials-en.html#m-8">Diamond Conditioner Disc</a> <span class="co">3M · Saesol</span></span><span class="it"><a href="materials-en.html#m-8">Post-CMP Cleaner and PVA Brush</a> <span class="co">Entegris · Aion</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Thickness <span class="co">KLA · Onto</span></span><span class="it">Dishing and erosion <span class="co">Bruker · KLA</span></span><span class="it">Post-CMP defect scan <span class="co">KLA · AMAT</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-8">CMP Slurry</a></span><span class="co">Entegris · Fujimi</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">Polishing Pad</a></span><span class="co">Qnity · 3M</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">Diamond Conditioner Disc</a></span><span class="co">3M · Saesol</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">Post-CMP Cleaner and PVA Brush</a></span><span class="co">Entegris · Aion</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Thickness</span><span class="co">KLA · Onto</span></span><span class="it"><span class="nm">Dishing and Erosion</span><span class="co">Bruker · KLA</span></span><span class="it"><span class="nm">Post-CMP Defect Scan</span><span class="co">KLA · AMAT</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
 </div>
 <div class="sub p">A3 Process control and wafer test <span class="en3">A-18 and A-19 sampled after litho, etch and CMP; A-20 after the last layer</span></div>
 <div class="row">
    <div class="step f-test" id="st-A-18"><div class="head"><span class="idx">A-18</span><a class="chip f-test" href="equipment-en.html#s-6">Test and Inspection</a></div><h4>Defect Inspection</h4>
     <p class="why">Finds defects below 20 nm</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">KLA · AMAT · ASML · Hitachi High-Tech | Skyverse · Jingce</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Wafer Defect Inspection</span><span class="co">KLA · AMAT · ASML · Hitachi High-Tech</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Optical scan</span><span class="it">E-beam review</span></dd>
-    <dt>Test Consumables</dt><dd><span class="it"><a href="materials-en.html#m-1">Monitor and Reclaim Wafer</a> <span class="co">SUMCO · Shin-Etsu</span></span></dd></dl></div>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Optical Scan</span></span><span class="it"><span class="nm">E-Beam Review</span></span></dd>
+    <dt>Test Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-1">Monitor and Reclaim Wafer</a></span><span class="co">SUMCO · Shin-Etsu</span></span></dd></dl></div>
    <div class="step f-test" id="st-A-19"><div class="head"><span class="idx">A-19</span><a class="chip f-test" href="equipment-en.html#s-6">Test and Inspection</a></div><h4>CD, Overlay and Film Metrology</h4>
     <p class="why">Feeds corrections back to the scanner</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">KLA · Hitachi High-Tech · ASML · Nova · Onto | Skyverse · Jingce · DJEL</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Fab Metrology</span><span class="co">KLA · Hitachi High-Tech · ASML · Nova · Onto</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">CD-SEM</span><span class="it">Overlay</span><span class="it">Scatterometry</span></dd>
-    <dt>Test Consumables</dt><dd><span class="it"><a href="materials-en.html#m-1">Monitor and Reclaim Wafer</a> <span class="co">SUMCO · Shin-Etsu</span></span></dd></dl></div>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">CD-SEM</span></span><span class="it"><span class="nm">Overlay</span></span><span class="it"><span class="nm">Scatterometry</span></span></dd>
+    <dt>Test Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-1">Monitor and Reclaim Wafer</a></span><span class="co">SUMCO · Shin-Etsu</span></span></dd></dl></div>
    <div class="step f-test" id="st-A-20"><div class="head"><span class="idx">A-20</span><a class="chip f-test" href="equipment-en.html#s-7">Test and Inspection</a></div><h4>Wafer Test (KGD)</h4>
     <p class="why">The yield gate before stacking</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Advantest · Teradyne · TEL · FormFactor · <span class="tw">MPI</span> · <span class="tw">CHPT</span> | Changchuan</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Wafer Test Cell: Prober, Probe Card and Tester</span><span class="co">Advantest · Teradyne · TEL · FormFactor · <span class="tw">MPI</span> · <span class="tw">CHPT</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Electrical test</span></dd>
-    <dt>Test Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">Probe Card</a> <span class="co">FormFactor · Technoprobe</span></span></dd></dl></div>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Electrical Test</span></span></dd>
+    <dt>Test Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">Probe Card</a></span><span class="co">FormFactor · Technoprobe</span></span></dd></dl></div>
 
   </div>
  </div>
@@ -478,96 +502,96 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   <div class="row">
    <div class="step f-bond" id="st-04"><div class="head"><span class="idx">B-04</span><a class="chip f-bond" href="equipment-en.html#s-8">Bonding and Thinning</a></div><h4>Temporary Bonding</h4>
     <p class="why">Carrier support for the brittle thinned wafer</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">EVG · SUSS MicroTec</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Temporary Bonder</span><span class="co">EVG · SUSS MicroTec</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-1">Glass or Silicon Carrier Wafer</a> <span class="co">Corning · AGC</span></span><span class="it"><a href="materials-en.html#m-10">Temporary Bonding Adhesive</a> <span class="co">Brewer Science · TOK</span></span><span class="it"><a href="materials-en.html#m-10">Laser Release Layer</a> <span class="co">3M · Brewer Science</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Metrology (adhesive thickness, alignment)</span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-1">Glass or Silicon Carrier Wafer</a></span><span class="co">Corning · AGC</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-10">Temporary Bonding Adhesive</a></span><span class="co">Brewer Science · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-10">Laser Release Layer</a></span><span class="co">3M · Brewer Science</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Metrology (Adhesive Thickness · Alignment)</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-cure" id="st-05"><div class="head"><span class="idx">B-05</span><a class="chip f-cure" href="equipment-en.html#s-4">Thermal and Cure</a></div><h4>Post-Bond Cure</h4>
     <p class="why">Holds the wafer still during grinding</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="tw">C Sun</span> · Koyo Thermo</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Cure Oven</span><span class="co"><span class="tw">C Sun</span> · Koyo Thermo</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-10">Temporary Bonding Adhesive</a> <span class="co">Brewer Science · TOK</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Metrology (warpage)</span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-10">Temporary Bonding Adhesive</a></span><span class="co">Brewer Science · TOK</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Metrology (Warpage)</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-bond pair" id="st-06a"><div class="head"><span class="idx">B-06a</span><a class="chip f-bond" href="equipment-en.html#s-8">Bonding and Thinning</a></div><h4>Coarse &amp; Fine Grinding</h4>
     <p class="why">Fast removal that leaves sub-surface micro-cracks</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><b>DISCO</b> · Tokyo Seimitsu · Okamoto</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Backgrinder and Edge Trim</span><span class="co">DISCO · Tokyo Seimitsu · Okamoto</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-10">Diamond Grinding Wheel</a> <span class="co">DISCO · Asahi Diamond</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Metrology (thickness, total thickness variation)</span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-10">Diamond Grinding Wheel</a></span><span class="co">DISCO · Asahi Diamond</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Metrology (Thickness · Total Thickness Variation)</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab pair" id="st-06b"><div class="head"><span class="idx">B-06b</span><a class="chip f-fab" href="equipment-en.html#s-5">Wafer Processing</a></div><h4>CMP Polishing</h4>
     <p class="why">Removes the micro-cracks left by grinding</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><b>AMAT</b> · Ebara · ACM Research</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Hybrid-Bond and Interposer CMP</span><span class="co">AMAT · Ebara</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-8">CMP Slurry</a> <span class="co">Entegris · Fujimi</span></span><span class="it"><a href="materials-en.html#m-8">Polishing Pad</a> <span class="co">Qnity · 3M</span></span><span class="it"><a href="materials-en.html#m-8">Diamond Conditioner Disc</a> <span class="co">3M · Saesol</span></span><span class="it"><a href="materials-en.html#m-8">Post-CMP Cleaner and PVA Brush</a> <span class="co">Entegris · Aion</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (scratches, slurry residue) <span class="co">Camtek · Onto</span></span><span class="it">Metrology</span><span class="it">SEM (on excursion) <span class="co">Thermo Fisher · Hitachi High-Tech</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-8">CMP Slurry</a></span><span class="co">Entegris · Fujimi</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">Polishing Pad</a></span><span class="co">Qnity · 3M</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">Diamond Conditioner Disc</a></span><span class="co">3M · Saesol</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">Post-CMP Cleaner and PVA Brush</a></span><span class="co">Entegris · Aion</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Scratches · Slurry Residue)</span><span class="co">Camtek · Onto</span></span><span class="it"><span class="nm">Metrology</span></span><span class="it"><span class="nm">SEM (On Excursion)</span><span class="co">Thermo Fisher · Hitachi High-Tech</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
   <div class="row">
    <div class="step f-mold" id="st-07"><div class="head"><span class="idx">B-07</span><a class="chip f-mold" href="equipment-en.html#s-11">Dispense and Encapsulation</a></div><h4>Wafer Vacuum Lamination</h4>
     <p class="why">No trapped bubbles to cause later defects</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Takatori</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-11">Die-Attach and Backside Protection Film</a> <span class="co">Resonac · Nitto Denko</span></span><span class="it"><a href="materials-en.html#m-11">Non-Conductive Film</a> <span class="co">Resonac · Namics</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Film Lamination</span><span class="co">Takatori</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-11">Die-Attach and Backside Protection Film</a></span><span class="co">Resonac · Nitto Denko</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-11">Non-Conductive Film</a></span><span class="co">Resonac · Namics</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (bubbles, wrinkles) <span class="co">Camtek · Onto</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Bubbles · Wrinkles)</span><span class="co">Camtek · Onto</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-08a"><div class="head"><span class="idx">B-08a</span><a class="chip f-fab" href="equipment-en.html#s-1">Wafer Processing</a></div><h4>Packaging Lithography</h4>
     <p class="why">Prints RDL and bump patterns in thick resist</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Canon · Nikon · Veeco · Onto · <span class="tw">C Sun</span> | SMEE</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-4">PSPI Dielectric</a> <span class="co">Asahi Kasei · HD MicroSystems</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-2">Packaging Photomask</a> <span class="co">Tekscend Photomask · Photronics</span></span><span class="it"><a href="materials-en.html#m-4">Thinner and Edge-Bead Remover</a> <span class="co">TOK · Tokuyama</span></span><span class="it"><a href="materials-en.html#m-4">TMAH Developer</a> <span class="co">Tokuyama · TOK</span></span><span class="it"><a href="materials-en.html#m-4">Thick Packaging Resist and Dry Film</a> <span class="co">TOK · JSR</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (line defects) <span class="co">Camtek · Onto</span></span><span class="it">Overlay</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Packaging Stepper and Laser Direct Imaging</span><span class="co">Canon · Nikon · Veeco · Onto · <span class="tw">C Sun</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-4">PSPI Dielectric</a></span><span class="co">Asahi Kasei · HD MicroSystems</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-2">Packaging Photomask</a></span><span class="co">Tekscend Photomask · Photronics</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">Thinner and Edge-Bead Remover</a></span><span class="co">TOK · Tokuyama</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">TMAH Developer</a></span><span class="co">Tokuyama · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">Thick Packaging Resist and Dry Film</a></span><span class="co">TOK · JSR</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Line Defects)</span><span class="co">Camtek · Onto</span></span><span class="it"><span class="nm">Overlay</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-08b"><div class="head"><span class="idx">B-08b</span><a class="chip f-fab" href="equipment-en.html#s-2">Wafer Processing</a></div><h4>TSV Reveal Etch</h4>
     <p class="why">Exposes the copper TSV tips for contact</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Lam · SPTS · AMAT · Plasma-Therm · <span class="tw">Skytech</span> | AMEC · NAURA</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">TSV and Deep Silicon Etch</span><span class="co">Lam · SPTS · AMAT · Plasma-Therm · <span class="tw">Skytech</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-5">Etch Gases</a> <span class="co">SK Specialty · Kanto Denka</span></span><span class="it"><a href="materials-en.html#m-7">Backside Etch and Clean Chemistry</a> <span class="co">BASF · Kanto Chemical</span></span><span class="it"><a href="materials-en.html#m-15">Etch Chamber Parts</a> <span class="co">Silfex · Hana Materials</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Metrology (reveal height)</span><span class="it">SEM <span class="co">Thermo Fisher · Hitachi High-Tech</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Etch Gases</a></span><span class="co">SK Specialty · Kanto Denka</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-7">Backside Etch and Clean Chemistry</a></span><span class="co">BASF · Kanto Chemical</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-15">Etch Chamber Parts</a></span><span class="co">Silfex · Hana Materials</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Metrology (Reveal Height)</span></span><span class="it"><span class="nm">SEM</span><span class="co">Thermo Fisher · Hitachi High-Tech</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-08c"><div class="head"><span class="idx">B-08c</span><a class="chip f-fab" href="equipment-en.html#s-3">Wafer Processing</a></div><h4>Seed-Layer PVD</h4>
     <p class="why">Base for RDL and bump plating</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">SPTS · Evatec · ULVAC · <span class="tw">Skytech</span> · <span class="tw">Youwei</span> | NAURA</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-6">Sputter Targets</a> <span class="co">JX Metals · Honeywell</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-15">PVD Process Kit</a> <span class="co">Ferrotec · Ultra Clean</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Film thickness <span class="co">KLA · Onto</span></span><span class="it">Adhesion</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Seed-Layer PVD and RDL Dielectric</span><span class="co">SPTS · Evatec · ULVAC · <span class="tw">Skytech</span> · <span class="tw">Youwei</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-6">Sputter Targets</a></span><span class="co">JX Metals · Honeywell</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-15">PVD Process Kit</a></span><span class="co">Ferrotec · Ultra Clean</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Film Thickness</span><span class="co">KLA · Onto</span></span><span class="it"><span class="nm">Adhesion</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-08d"><div class="head"><span class="idx">B-08d</span><a class="chip f-fab" href="equipment-en.html#s-3">Wafer Processing</a></div><h4>RDL and Bump Plating</h4>
     <p class="why">Copper lines, pillars, solder bumps and TSV fill</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Ebara · TEL · AMAT · Lam | ACM</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-9">Copper Plating Bath and Additives</a> <span class="co">MacDermid Alpha · Atotech</span></span><span class="it"><a href="materials-en.html#m-9">Nickel and Tin-Silver Plating Bath</a> <span class="co">MacDermid Alpha · Atotech</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-4">Thick Packaging Resist and Dry Film</a> <span class="co">TOK · JSR</span></span><span class="it"><a href="materials-en.html#m-9">Copper and Tin Anodes</a> <span class="co">Mitsubishi Materials · JX Metals</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (line defects) <span class="co">Camtek · Onto</span></span><span class="it">Metrology (linewidth, bump height) <span class="co">Camtek · Onto</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Bump, RDL and TSV Plating</span><span class="co">Ebara · TEL · AMAT · Lam</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Copper Plating Bath and Additives</a></span><span class="co">MacDermid Alpha · Atotech</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-9">Nickel and Tin-Silver Plating Bath</a></span><span class="co">MacDermid Alpha · Atotech</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-4">Thick Packaging Resist and Dry Film</a></span><span class="co">TOK · JSR</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-9">Copper and Tin Anodes</a></span><span class="co">Mitsubishi Materials · JX Metals</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Line Defects)</span><span class="co">Camtek · Onto</span></span><span class="it"><span class="nm">Metrology (Linewidth · Bump Height)</span><span class="co">Camtek · Onto</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-08e"><div class="head"><span class="idx">B-08e</span><a class="chip f-fab" href="equipment-en.html#s-5">Wafer Processing</a></div><h4>Wet Etch and Strip</h4>
     <p class="why">Clears resist and seed between the plated lines</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Lam (SEZ) · Veeco · <span class="tw">GPTC</span> · <span class="tw">Scientech</span> | ACM</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Packaging Wet Process</span><span class="co">Lam · Veeco · <span class="tw">GPTC</span> · <span class="tw">Scientech</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-4">Thick Packaging Resist and Dry Film</a> <span class="co">TOK · JSR</span></span><span class="it"><a href="materials-en.html#m-7">Thick-Resist Stripper</a> <span class="co">Entegris · Qnity</span></span><span class="it"><a href="materials-en.html#m-7">Seed-Layer Etchant</a> <span class="co">Entegris · Qnity</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (residue) <span class="co">Camtek · Onto</span></span><span class="it">X-ray (TSV fill) <span class="co">Nordson · Comet Yxlon</span></span><span class="it">SEM <span class="co">Thermo Fisher · Hitachi High-Tech</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-4">Thick Packaging Resist and Dry Film</a></span><span class="co">TOK · JSR</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-7">Thick-Resist Stripper</a></span><span class="co">Entegris · Qnity</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-7">Seed-Layer Etchant</a></span><span class="co">Entegris · Qnity</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Residue)</span><span class="co">Camtek · Onto</span></span><span class="it"><span class="nm">X-ray (TSV Fill)</span><span class="co">Nordson · Comet Yxlon</span></span><span class="it"><span class="nm">SEM</span><span class="co">Thermo Fisher · Hitachi High-Tech</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-bond" id="st-09"><div class="head"><span class="idx">B-09</span><a class="chip f-bond" href="equipment-en.html#s-8">Bonding and Thinning</a></div><h4>Debonding</h4>
     <p class="why">Carrier release, a common source of breakage loss</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">EVG · SUSS MicroTec</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Debonder</span><span class="co">EVG · SUSS MicroTec</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-1">Glass or Silicon Carrier Wafer</a> <span class="co">Corning · AGC</span></span><span class="it"><a href="materials-en.html#m-7">Debond Residue Cleaner</a> <span class="co">Brewer Science · TOK</span></span><span class="it"><a href="materials-en.html#m-10">Temporary Bonding Adhesive</a> <span class="co">Brewer Science · TOK</span></span><span class="it"><a href="materials-en.html#m-10">Laser Release Layer</a> <span class="co">3M · Brewer Science</span></span><span class="it"><a href="materials-en.html#m-10">Dicing Tape and Frame</a> <span class="co">Nitto Denko · Lintec</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (breakage, adhesive residue) <span class="co">Camtek · Onto</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-1">Glass or Silicon Carrier Wafer</a></span><span class="co">Corning · AGC</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-7">Debond Residue Cleaner</a></span><span class="co">Brewer Science · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-10">Temporary Bonding Adhesive</a></span><span class="co">Brewer Science · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-10">Laser Release Layer</a></span><span class="co">3M · Brewer Science</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-10">Dicing Tape and Frame</a></span><span class="co">Nitto Denko · Lintec</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Breakage · Adhesive Residue)</span><span class="co">Camtek · Onto</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-dice" id="st-10a"><div class="head"><span class="idx">B-10a</span><a class="chip f-dice" href="equipment-en.html#s-9">Dicing</a></div><h4>Dicing</h4>
     <p class="why">Low-k wafers laser-grooved first to avoid peeling</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">DISCO · Tokyo Seimitsu · ASMPT · <span class="tw">Laser Tek</span> | Han's Laser</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Blade and Laser Dicing</span><span class="co">DISCO · Tokyo Seimitsu · ASMPT · <span class="tw">Laser Tek</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-10">Dicing Blade</a> <span class="co">DISCO · Asahi Diamond</span></span><span class="it"><a href="materials-en.html#m-10">Dicing Tape and Frame</a> <span class="co">Nitto Denko · Lintec</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (edge chipping, cracks) <span class="co">Camtek · Onto</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-10">Dicing Blade</a></span><span class="co">DISCO · Asahi Diamond</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-10">Dicing Tape and Frame</a></span><span class="co">Nitto Denko · Lintec</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Edge Chipping · Cracks)</span><span class="co">Camtek · Onto</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-place" id="st-10b"><div class="head"><span class="idx">B-10b</span><a class="chip f-place" href="equipment-en.html#s-10">Placement and Bonding</a></div><h4>Die Picking and Sorting</h4>
     <p class="why">Picks known good dies by the test map</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ASMPT · Besi · K&amp;S · <span class="tw">Gallant Micro</span> · <span class="tw">All Ring</span> | Xinyichang</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Die Sorter and Pick-and-Place</span><span class="co">ASMPT · Besi · K&amp;S · <span class="tw">Gallant Micro</span> · <span class="tw">All Ring</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-10">Dicing Tape and Frame</a> <span class="co">Nitto Denko · Lintec</span></span><span class="it"><a href="materials-en.html#m-14">Die Tray and Pick-Up Collet</a> <span class="co">Entegris · Peak</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (die surface) <span class="co">Camtek · Onto</span></span><span class="it">Map verification</span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-10">Dicing Tape and Frame</a></span><span class="co">Nitto Denko · Lintec</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-14">Die Tray and Pick-Up Collet</a></span><span class="co">Entegris · Peak</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Die Surface)</span><span class="co">Camtek · Onto</span></span><span class="it"><span class="nm">Map Verification</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
  </div>
@@ -589,24 +613,24 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   <div class="row">
    <div class="step f-fab" id="st-11"><div class="head"><span class="idx">C-11</span><a class="chip f-fab" href="equipment-en.html#s-5">Wafer Processing</a></div><h4>Surface Planarisation / CMP</h4>
     <p class="why">Dished copper pads expand to bond at anneal</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><b>AMAT</b> · Ebara · ACM Research</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Hybrid-Bond and Interposer CMP</span><span class="co">AMAT · Ebara</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-8">CMP Slurry</a> <span class="co">Entegris · Fujimi</span></span><span class="it"><a href="materials-en.html#m-8">Polishing Pad</a> <span class="co">Qnity · 3M</span></span><span class="it"><a href="materials-en.html#m-8">Diamond Conditioner Disc</a> <span class="co">3M · Saesol</span></span><span class="it"><a href="materials-en.html#m-8">Post-CMP Cleaner and PVA Brush</a> <span class="co">Entegris · Aion</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (particle count is the critical parameter) <span class="co">KLA · Hitachi High-Tech</span></span><span class="it">Metrology (copper pad dishing) <span class="co">Bruker · KLA</span></span><span class="it">SEM <span class="co">Thermo Fisher · Hitachi High-Tech</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-8">CMP Slurry</a></span><span class="co">Entegris · Fujimi</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">Polishing Pad</a></span><span class="co">Qnity · 3M</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">Diamond Conditioner Disc</a></span><span class="co">3M · Saesol</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">Post-CMP Cleaner and PVA Brush</a></span><span class="co">Entegris · Aion</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Particle Count Is the Critical Parameter)</span><span class="co">KLA · Hitachi High-Tech</span></span><span class="it"><span class="nm">Metrology (Copper Pad Dishing)</span><span class="co">Bruker · KLA</span></span><span class="it"><span class="nm">SEM</span><span class="co">Thermo Fisher · Hitachi High-Tech</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-12a"><div class="head"><span class="idx">C-12a</span><a class="chip f-fab" href="equipment-en.html#s-5">Wafer Processing</a></div><h4>Pre-Bond Wet Clean</h4>
     <p class="why">A single particle voids the bond</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">SCREEN · TEL · Lam · <span class="tw">GPTC</span> · <span class="tw">Scientech</span> | ACM</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Wafer Clean</span><span class="co">SCREEN · TEL · Lam · <span class="tw">GPTC</span> · <span class="tw">Scientech</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-7">RCA Clean Chemistry</a> <span class="co">BASF · Kanto Chemical</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Particle count <span class="co">KLA · Hitachi High-Tech</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-7">RCA Clean Chemistry</a></span><span class="co">BASF · Kanto Chemical</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Particle Count</span><span class="co">KLA · Hitachi High-Tech</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab" id="st-12b"><div class="head"><span class="idx">C-12b</span><a class="chip f-fab" href="equipment-en.html#s-2">Wafer Processing</a></div><h4>Plasma Activation</h4>
     <p class="why">Hydrophilic surface for room-temperature pre-bonding</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">EVG · SUSS MicroTec · Nordson MARCH · Plasma-Therm · <span class="tw">Youwei</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Plasma Descum and Surface Activation</span><span class="co">EVG · SUSS MicroTec · Nordson MARCH · Plasma-Therm · <span class="tw">Youwei</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-5">Plasma Activation Gases</a> <span class="co">Linde · Air Liquide</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (residue, particles) <span class="co">KLA · Hitachi High-Tech</span></span><span class="it">Contact angle <span class="co">KRÜSS · Biolin Scientific</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Plasma Activation Gases</a></span><span class="co">Linde · Air Liquide</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Residue · Particles)</span><span class="co">KLA · Hitachi High-Tech</span></span><span class="it"><span class="nm">Contact Angle</span><span class="co">KRÜSS · Biolin Scientific</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
 
@@ -614,17 +638,17 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   <div class="row">
    <div class="step f-place" id="st-13"><div class="head"><span class="idx">C-13</span><a class="chip f-place" href="equipment-en.html#s-10">Placement and Bonding</a></div><h4>High-Precision Alignment / Bonding</h4>
     <p class="why">Sub-micron placement, the equipment bottleneck of the flow</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><b>Besi</b> · <b>ASMPT</b> · EVG · SUSS · Hanmi</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Die-to-Wafer Hybrid Bonder</span><span class="co">Besi · ASMPT · EVG · SUSS · Hanmi</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Alignment Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">Metrology (overlay accuracy)</span><span class="it">X-ray <span class="co">Nordson · Comet Yxlon</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Metrology (Overlay Accuracy)</span></span><span class="it"><span class="nm">X-ray</span><span class="co">Nordson · Comet Yxlon</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-place" id="st-14"><div class="head"><span class="idx">C-14</span><a class="chip f-place" href="equipment-en.html#s-10">Placement and Bonding</a></div><h4>Pre-Bond / Hybrid Bonding</h4>
     <p class="why">Dielectric bonds first, copper joins at anneal</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><b>Besi</b> · <b>ASMPT</b> · EVG</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Die-to-Wafer Hybrid Bonder</span><span class="co">Besi · ASMPT · EVG</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">No Material Added</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">X-ray <span class="co">Nordson · Comet Yxlon</span></span><span class="it">SAM <span class="co">PVA TePla · Nordson</span></span><span class="it">SEM (destructive, sampled) <span class="co">Thermo Fisher · Hitachi High-Tech</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">X-ray</span><span class="co">Nordson · Comet Yxlon</span></span><span class="it"><span class="nm">SAM</span><span class="co">PVA TePla · Nordson</span></span><span class="it"><span class="nm">SEM (Destructive · Sampled)</span><span class="co">Thermo Fisher · Hitachi High-Tech</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
 
@@ -632,10 +656,10 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   <div class="row">
    <div class="step f-cure" id="st-15"><div class="head"><span class="idx">C-15</span><a class="chip f-cure" href="equipment-en.html#s-4">Thermal and Cure</a></div><h4>Post-Bond Anneal</h4>
     <p class="why">Copper grain growth makes the electrical connection</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">AMAT · Kokusai · TEL</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-5">Oxidation and Anneal Gases</a> <span class="co">Linde · Air Liquide</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Vertical Batch Furnace</span><span class="co">AMAT · Kokusai · TEL</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Oxidation and Anneal Gases</a></span><span class="co">Linde · Air Liquide</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">Metrology (warpage)</span><span class="it">X-ray (void growth) <span class="co">Nordson · Comet Yxlon</span></span><span class="it">SEM <span class="co">Thermo Fisher · Hitachi High-Tech</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Metrology (Warpage)</span></span><span class="it"><span class="nm">X-ray (Void Growth)</span><span class="co">Nordson · Comet Yxlon</span></span><span class="it"><span class="nm">SEM</span><span class="co">Thermo Fisher · Hitachi High-Tech</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
 
@@ -643,25 +667,25 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   <div class="row">
    <div class="step f-test" id="st-16a"><div class="head"><span class="idx">C-16a</span><a class="chip f-test" href="equipment-en.html#s-6">Test and Inspection</a></div><h4>Post-Bond Inspection</h4>
     <p class="why">Optical check of die placement and surface</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Onto · Camtek · KLA · <span class="tw">Taliang</span> · <span class="tw">GPM</span> | Skyverse</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Bump, RDL and Package Inspection</span><span class="co">Onto · Camtek · KLA · <span class="tw">Taliang</span> · <span class="tw">GPM</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Inspection Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">AOI (die shift, tilt)</span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">AOI (Die Shift · Tilt)</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-test" id="st-16b"><div class="head"><span class="idx">C-16b</span><a class="chip f-test" href="equipment-en.html#s-6">Test and Inspection</a></div><h4>X-ray and Acoustic Inspection</h4>
     <p class="why">Sees inside the stack where AOI cannot</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Nordson · Comet Yxlon · Zeiss · PVA TePla · <span class="tw">TRI</span> | Unicomp</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">X-ray, SAM and Warpage</span><span class="co">Nordson · Comet Yxlon · Zeiss · PVA TePla · <span class="tw">TRI</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Inspection Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">X-ray (voids)</span><span class="it">SAM (delamination)</span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">X-ray (Voids)</span></span><span class="it"><span class="nm">SAM (Delamination)</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-test" id="st-16c"><div class="head"><span class="idx">C-16c</span><a class="chip f-test" href="equipment-en.html#s-7">Test and Inspection</a></div><h4>Electrical Test</h4>
     <p class="why">Confirms every bonded connection conducts</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Advantest · Teradyne · TEL · FormFactor · <span class="tw">MPI</span> · <span class="tw">CHPT</span> | Changchuan</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Wafer Test Cell: Prober, Probe Card and Tester</span><span class="co">Advantest · Teradyne · TEL · FormFactor · <span class="tw">MPI</span> · <span class="tw">CHPT</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Electrical test</span></dd>
-    <dt>Test Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">Probe Card</a> <span class="co">FormFactor · Technoprobe</span></span></dd></dl></div>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Electrical Test</span></span></dd>
+    <dt>Test Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">Probe Card</a></span><span class="co">FormFactor · Technoprobe</span></span></dd></dl></div>
   </div>
  </div>
 
@@ -677,31 +701,31 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   <div class="row">
    <div class="step f-place" id="st-17"><div class="head"><span class="idx">D-17</span><a class="chip f-place" href="equipment-en.html#s-10">Placement and Bonding</a></div><h4>Die Attach to Interposer</h4>
     <p class="why">Logic die and HBM placed in sequence</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ASMPT · K&amp;S · Shinkawa</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-1">Silicon Interposer Wafer</a> <span class="co">TSMC · Samsung</span></span><span class="it"><a href="materials-en.html#m-1">HBM Stack</a> <span class="co">SK hynix · Samsung · Micron</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-9">Tacky Flux</a> <span class="co">Senju Metal · MacDermid Alpha</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (placement) <span class="co">Camtek · Onto</span></span><span class="it">Metrology (tilt) <span class="co">Camtek · Onto</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Flip-Chip Bonder (Mass Reflow)</span><span class="co">ASMPT · K&amp;S · Shinkawa</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-1">Silicon Interposer Wafer</a></span><span class="co">TSMC · Samsung</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-1">HBM Stack</a></span><span class="co">SK hynix · Samsung · Micron</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Tacky Flux</a></span><span class="co">Senju Metal · MacDermid Alpha</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Placement)</span><span class="co">Camtek · Onto</span></span><span class="it"><span class="nm">Metrology (Tilt)</span><span class="co">Camtek · Onto</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-place" id="st-18"><div class="head"><span class="idx">D-18</span><a class="chip f-place" href="equipment-en.html#s-10">Placement and Bonding</a></div><h4>Micro-bump Bonding / TCB</h4>
     <p class="why">Throughput here caps CoWoS capacity</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><b>ASMPT</b> · K&amp;S · Shinkawa · Hanmi</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-11">Non-Conductive Film</a> <span class="co">Resonac · Namics</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-7">Flux Residue Cleaner</a> <span class="co">Zestron · Kyzen</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI <span class="co">Camtek · Onto</span></span><span class="it">X-ray (bridging, cold joints) <span class="co">Nordson · Comet Yxlon</span></span><span class="it">Metrology (bond line height) <span class="co">Camtek · Onto</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Thermo-Compression Bonder (TCB)</span><span class="co">ASMPT · K&amp;S · Shinkawa · Hanmi</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-11">Non-Conductive Film</a></span><span class="co">Resonac · Namics</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-7">Flux Residue Cleaner</a></span><span class="co">Zestron · Kyzen</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI</span><span class="co">Camtek · Onto</span></span><span class="it"><span class="nm">X-ray (Bridging · Cold Joints)</span><span class="co">Nordson · Comet Yxlon</span></span><span class="it"><span class="nm">Metrology (Bond Line Height)</span><span class="co">Camtek · Onto</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-mold" id="st-19"><div class="head"><span class="idx">D-19</span><a class="chip f-mold" href="equipment-en.html#s-11">Dispense and Encapsulation</a></div><h4>Underfill Fill</h4>
     <p class="why">Spreads thermal expansion stress across the bumps</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Nordson · <span class="tw">All Ring</span></span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-11">Capillary Underfill</a> <span class="co">Namics · Henkel</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-15">Dispense Syringe and Needle</a> <span class="co">Nordson EFD · Musashi Engineering</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">X-ray (voids) <span class="co">Nordson · Comet Yxlon</span></span><span class="it">SAM <span class="co">PVA TePla · Nordson</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Underfill and Flux Dispense</span><span class="co">Nordson · <span class="tw">All Ring</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-11">Capillary Underfill</a></span><span class="co">Namics · Henkel</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-15">Dispense Syringe and Needle</a></span><span class="co">Nordson EFD · Musashi Engineering</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">X-ray (Voids)</span><span class="co">Nordson · Comet Yxlon</span></span><span class="it"><span class="nm">SAM</span><span class="co">PVA TePla · Nordson</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-cure" id="st-20"><div class="head"><span class="idx">D-20</span><a class="chip f-cure" href="equipment-en.html#s-4">Thermal and Cure</a></div><h4>Vacuum De-bubble / De-foam</h4>
     <p class="why">Removes bubbles that become field failures</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Nordson · <span class="tw">C Sun</span></span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-11">Capillary Underfill</a> <span class="co">Namics · Henkel</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Cure Oven</span><span class="co">Nordson · <span class="tw">C Sun</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-11">Capillary Underfill</a></span><span class="co">Namics · Henkel</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">X-ray (residual bubbles) <span class="co">Nordson · Comet Yxlon</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">X-ray (Residual Bubbles)</span><span class="co">Nordson · Comet Yxlon</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
 
@@ -709,38 +733,38 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   <div class="row">
    <div class="step f-mold" id="st-21a"><div class="head"><span class="idx">D-21a</span><a class="chip f-mold" href="equipment-en.html#s-11">Dispense and Encapsulation</a></div><h4>Moulding</h4>
     <p class="why">Encases the dies in one compression shot</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">TOWA · ASMPT · Besi</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-11">Epoxy Mould Compound</a> <span class="co">Sumitomo Bakelite · Resonac</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-11">Mould Release Film</a> <span class="co">AGC · Nitto Denko</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (voids, incomplete fill) <span class="co">Camtek · Onto</span></span><span class="it">SAM <span class="co">PVA TePla · Nordson</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Moulding</span><span class="co">TOWA · ASMPT · Besi</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-11">Epoxy Mould Compound</a></span><span class="co">Sumitomo Bakelite · Resonac</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-11">Mould Release Film</a></span><span class="co">AGC · Nitto Denko</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Voids · Incomplete Fill)</span><span class="co">Camtek · Onto</span></span><span class="it"><span class="nm">SAM</span><span class="co">PVA TePla · Nordson</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-cure" id="st-21b"><div class="head"><span class="idx">D-21b</span><a class="chip f-cure" href="equipment-en.html#s-4">Thermal and Cure</a></div><h4>Post-Mould Cure</h4>
     <p class="why">Sets the warpage later steps inherit</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Koyo Thermo Systems · ESPEC · <span class="tw">C Sun</span> · <span class="tw">Group Up</span></span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-11">Epoxy Mould Compound</a> <span class="co">Sumitomo Bakelite · Resonac</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Cure Oven</span><span class="co">Koyo Thermo Systems · ESPEC · <span class="tw">C Sun</span> · <span class="tw">Group Up</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-11">Epoxy Mould Compound</a></span><span class="co">Sumitomo Bakelite · Resonac</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">Metrology (warpage)</span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Metrology (Warpage)</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-bond pair" id="st-22a"><div class="head"><span class="idx">D-22a</span><a class="chip f-bond" href="equipment-en.html#s-8">Bonding and Thinning</a></div><h4>Interposer Grinding</h4>
     <p class="why">Reconstituted wafers warp more than plain ones</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><b>DISCO</b> · Tokyo Seimitsu</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Backgrinder and Edge Trim</span><span class="co">DISCO · Tokyo Seimitsu</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-1">Glass or Silicon Carrier Wafer</a> <span class="co">Corning · AGC</span></span><span class="it"><a href="materials-en.html#m-10">Temporary Bonding Adhesive</a> <span class="co">Brewer Science · TOK</span></span><span class="it"><a href="materials-en.html#m-10">Diamond Grinding Wheel</a> <span class="co">DISCO · Asahi Diamond</span></span><span class="it"><a href="materials-en.html#m-10">Backgrind Tape</a> <span class="co">Nitto Denko · Lintec</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Metrology (thickness, TTV, warpage)</span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-1">Glass or Silicon Carrier Wafer</a></span><span class="co">Corning · AGC</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-10">Temporary Bonding Adhesive</a></span><span class="co">Brewer Science · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-10">Diamond Grinding Wheel</a></span><span class="co">DISCO · Asahi Diamond</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-10">Backgrind Tape</a></span><span class="co">Nitto Denko · Lintec</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Metrology (Thickness · TTV · Warpage)</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-fab pair" id="st-22b"><div class="head"><span class="idx">D-22b</span><a class="chip f-fab" href="equipment-en.html#s-5">Wafer Processing</a></div><h4>Interposer CMP</h4>
     <p class="why">Finish polish that exposes the backside pads</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">AMAT · Ebara</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Hybrid-Bond and Interposer CMP</span><span class="co">AMAT · Ebara</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-1">Glass or Silicon Carrier Wafer</a> <span class="co">Corning · AGC</span></span><span class="it"><a href="materials-en.html#m-8">CMP Slurry</a> <span class="co">Entegris · Fujimi</span></span><span class="it"><a href="materials-en.html#m-8">Polishing Pad</a> <span class="co">Qnity · 3M</span></span><span class="it"><a href="materials-en.html#m-8">Diamond Conditioner Disc</a> <span class="co">3M · Saesol</span></span><span class="it"><a href="materials-en.html#m-8">Post-CMP Cleaner and PVA Brush</a> <span class="co">Entegris · Aion</span></span><span class="it"><a href="materials-en.html#m-10">Temporary Bonding Adhesive</a> <span class="co">Brewer Science · TOK</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI <span class="co">Camtek · Onto</span></span><span class="it">Metrology (backside pad reveal) <span class="co">Camtek · Onto</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-1">Glass or Silicon Carrier Wafer</a></span><span class="co">Corning · AGC</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">CMP Slurry</a></span><span class="co">Entegris · Fujimi</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">Polishing Pad</a></span><span class="co">Qnity · 3M</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">Diamond Conditioner Disc</a></span><span class="co">3M · Saesol</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-8">Post-CMP Cleaner and PVA Brush</a></span><span class="co">Entegris · Aion</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-10">Temporary Bonding Adhesive</a></span><span class="co">Brewer Science · TOK</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI</span><span class="co">Camtek · Onto</span></span><span class="it"><span class="nm">Metrology (Backside Pad Reveal)</span><span class="co">Camtek · Onto</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-dice" id="st-23"><div class="head"><span class="idx">D-23</span><a class="chip f-dice" href="equipment-en.html#s-9">Dicing</a></div><h4>Dicing / Test Fixture Prep.</h4>
     <p class="why">Individual modules, ready for the test interface</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">DISCO · Tokyo Seimitsu</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Blade and Laser Dicing</span><span class="co">DISCO · Tokyo Seimitsu</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-10">Dicing Blade</a> <span class="co">DISCO · Asahi Diamond</span></span><span class="it"><a href="materials-en.html#m-10">Dicing Tape and Frame</a> <span class="co">Nitto Denko · Lintec</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (cut edges) <span class="co">Camtek · Onto</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-10">Dicing Blade</a></span><span class="co">DISCO · Asahi Diamond</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-10">Dicing Tape and Frame</a></span><span class="co">Nitto Denko · Lintec</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Cut Edges)</span><span class="co">Camtek · Onto</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
 
@@ -748,24 +772,24 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   <div class="row">
    <div class="step f-place" id="st-24"><div class="head"><span class="idx">D-24</span><a class="chip f-place" href="equipment-en.html#s-10">Placement and Bonding</a></div><h4>Attach to Package Substrate</h4>
     <p class="why">ABF substrate supply, a bottleneck in itself</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ASMPT · Shinkawa</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-3">ABF Package Substrate</a> <span class="co">Ibiden · Shinko</span></span><span class="it"><a href="materials-en.html#m-3">Ajinomoto Build-Up Film</a> <span class="co">Ajinomoto Fine-Techno · Sekisui</span></span><span class="it"><a href="materials-en.html#m-3">BT Laminate · Glass Cloth · Copper Foil</a> <span class="co">Mitsubishi Gas Chemical · Nittobo</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-9">Tacky Flux</a> <span class="co">Senju Metal · MacDermid Alpha</span></span><span class="it"><a href="materials-en.html#m-10">Dicing Tape and Frame</a> <span class="co">Nitto Denko · Lintec</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI</span><span class="it">X-ray (alignment) <span class="co">Nordson · Comet Yxlon</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Flip-Chip Bonder (Mass Reflow)</span><span class="co">ASMPT · Shinkawa</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-3">ABF Package Substrate</a></span><span class="co">Ibiden · Shinko</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-3">Ajinomoto Build-Up Film</a></span><span class="co">Ajinomoto Fine-Techno · Sekisui</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-3">BT Laminate · Glass Cloth · Copper Foil</a></span><span class="co">Mitsubishi Gas Chemical · Nittobo</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Tacky Flux</a></span><span class="co">Senju Metal · MacDermid Alpha</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-10">Dicing Tape and Frame</a></span><span class="co">Nitto Denko · Lintec</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI</span></span><span class="it"><span class="nm">X-ray (Alignment)</span><span class="co">Nordson · Comet Yxlon</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-finish" id="st-25"><div class="head"><span class="idx">D-25</span><a class="chip f-finish" href="equipment-en.html#s-12">Solder and Finish</a></div><h4>Substrate-side Bump Reflow</h4>
     <p class="why">Melts solder into the substrate-side joints</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Rehm · BTU · Heller</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Reflow Oven</span><span class="co">Rehm · BTU · Heller</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-5">Reflow Nitrogen and Formic Acid</a> <span class="co">Linde · Air Liquide</span></span><span class="it"><a href="materials-en.html#m-7">Flux Residue Cleaner</a> <span class="co">Zestron · Kyzen</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">X-ray (joint voids, bridging) <span class="co">Nordson · Comet Yxlon</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Reflow Nitrogen and Formic Acid</a></span><span class="co">Linde · Air Liquide</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-7">Flux Residue Cleaner</a></span><span class="co">Zestron · Kyzen</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">X-ray (Joint Voids · Bridging)</span><span class="co">Nordson · Comet Yxlon</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-cure" id="st-26"><div class="head"><span class="idx">D-26</span><a class="chip f-cure" href="equipment-en.html#s-4">Thermal and Cure</a></div><h4>Substrate-side Underfill Cure</h4>
     <p class="why">Contains the substrate-to-silicon expansion mismatch</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Nordson · <span class="tw">C Sun</span></span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-11">Capillary Underfill</a> <span class="co">Namics · Henkel</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-15">Dispense Syringe and Needle</a> <span class="co">Nordson EFD · Musashi Engineering</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">X-ray <span class="co">Nordson · Comet Yxlon</span></span><span class="it">SAM (delamination) <span class="co">PVA TePla · Nordson</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Cure Oven</span><span class="co">Nordson · <span class="tw">C Sun</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-11">Capillary Underfill</a></span><span class="co">Namics · Henkel</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-15">Dispense Syringe and Needle</a></span><span class="co">Nordson EFD · Musashi Engineering</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">X-ray</span><span class="co">Nordson · Comet Yxlon</span></span><span class="it"><span class="nm">SAM (Delamination)</span><span class="co">PVA TePla · Nordson</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
 
@@ -793,72 +817,72 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   <div class="row">
    <div class="step f-place opt" id="st-C1"><div class="head"><span class="idx">E-01</span><a class="chip f-place" href="equipment-en.html#s-10">Placement and Bonding</a></div><h4>Optical Engine (PIC+EIC) Attach</h4>
     <p class="why">A package inside a package</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">TSMC COUPE</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-11">Non-Conductive Film</a> <span class="co">Resonac · Namics</span></span><span class="it"><a href="materials-en.html#m-13">Optical Engine</a> <span class="co">TSMC · GlobalFoundries</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-9">Tacky Flux</a> <span class="co">Senju Metal · MacDermid Alpha</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI</span><span class="it">Metrology (placement, tilt)</span><span class="it">X-ray <span class="co">Nordson · Comet Yxlon</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Flip-Chip Bonder (Mass Reflow)</span><span class="co">Besi · ASMPT · Hanwha Semitech · Shinkawa · <span class="tw">All Ring</span> · <span class="tw">Gallant Micro</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-11">Non-Conductive Film</a></span><span class="co">Resonac · Namics</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-13">Optical Engine</a></span><span class="co">TSMC · GlobalFoundries</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Tacky Flux</a></span><span class="co">Senju Metal · MacDermid Alpha</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI</span></span><span class="it"><span class="nm">Metrology (Placement · Tilt)</span></span><span class="it"><span class="nm">X-ray</span><span class="co">Nordson · Comet Yxlon</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-optic opt" id="st-C2"><div class="head"><span class="idx">E-02</span><a class="chip f-optic" href="equipment-en.html#s-13">Optical Assembly</a></div><h4>Laser / External Light Source</h4>
     <p class="why">Temperature-sensitive laser beside a high-power ASIC</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Coherent · Lumentum · Broadcom · <span class="tw">LandMark</span></span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-11">Gold-Tin Solder Preform</a> <span class="co">Indium Corp · Materion</span></span><span class="it"><a href="materials-en.html#m-13">InP Laser Diode</a> <span class="co">Lumentum · Coherent</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Optical Alignment and Fibre Attach</span><span class="co">ficonTEC · Mycronic · Palomar · ASMPT · <span class="tw">All Ring</span> · <span class="tw">Taliang</span> · <span class="tw">TOYO</span> · <span class="tw">HIWIN Mikrosystem</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-11">Gold-Tin Solder Preform</a></span><span class="co">Indium Corp · Materion</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-13">InP Laser Diode</a></span><span class="co">Lumentum · Coherent</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">Optical power <span class="co">Keysight · Thorlabs</span></span><span class="it">Wavelength <span class="co">Yokogawa · Anritsu</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Optical Power</span><span class="co">Keysight · Thorlabs</span></span><span class="it"><span class="nm">Wavelength</span><span class="co">Yokogawa · Anritsu</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
   <div class="row">
    <div class="step f-optic opt" id="st-C3"><div class="head"><span class="idx">E-03</span><a class="chip f-optic" href="equipment-en.html#s-13">Optical Assembly</a></div><h4>Optical Alignment</h4>
     <p class="why">Fibre to waveguide at sub-micron precision</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><b>ficonTEC</b> · ASMPT · K&amp;S · Shinkawa</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-13">Fibre Array Unit</a> <span class="co">Corning · Fujikura</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Optical Alignment and Fibre Attach</span><span class="co">ficonTEC · Mycronic · Palomar · ASMPT · <span class="tw">All Ring</span> · <span class="tw">Taliang</span> · <span class="tw">TOYO</span> · <span class="tw">HIWIN Mikrosystem</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-13">Fibre Array Unit</a></span><span class="co">Corning · Fujikura</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">Active alignment metrology (coupling efficiency measured live)</span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Active Alignment Metrology (Coupling Efficiency Measured Live)</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-optic opt" id="st-C4"><div class="head"><span class="idx">E-04</span><a class="chip f-optic" href="equipment-en.html#s-13">Optical Assembly</a></div><h4>Fibre Attach</h4>
     <p class="why">No rework: a bad attach scraps the package</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ficonTEC · Nordson (Dispensing) · <span class="tw">FOCI</span> · <span class="tw">Browave</span></span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-13">Fibre Array Unit</a> <span class="co">Corning · Fujikura</span></span><span class="it"><a href="materials-en.html#m-13">Index-Matched Optical Adhesive</a> <span class="co">Norland · Dymax</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Optical Alignment and Fibre Attach</span><span class="co">ficonTEC · Mycronic · Palomar · ASMPT · <span class="tw">All Ring</span> · <span class="tw">Taliang</span> · <span class="tw">TOYO</span> · <span class="tw">HIWIN Mikrosystem</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-13">Fibre Array Unit</a></span><span class="co">Corning · Fujikura</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-13">Index-Matched Optical Adhesive</a></span><span class="co">Norland · Dymax</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (adhesive line)</span><span class="it">Pull test (sampled) <span class="co">Nordson Dage · XYZTEC</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Adhesive Line)</span></span><span class="it"><span class="nm">Pull Test (Sampled)</span><span class="co">Nordson Dage · XYZTEC</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-test opt" id="st-C5"><div class="head"><span class="idx">E-05</span><a class="chip f-test" href="equipment-en.html#s-13">Test and Inspection</a></div><h4>Optical Test</h4>
     <p class="why">Optical yield multiplies on top of electrical yield</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Keysight · EXFO · <span class="tw">Chroma</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Optical Wafer Probe and Test</span><span class="co">Keysight · EXFO · <span class="tw">Chroma</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Test Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Insertion loss, coupling efficiency, bit error rate</span></dd>
-    <dt>Test Consumables</dt><dd><span class="it"><a href="materials-en.html#m-13">Lensed Probe Fibre</a> <span class="co">FormFactor · TEL</span></span></dd></dl></div>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Insertion Loss · Coupling Efficiency · Bit Error Rate</span></span></dd>
+    <dt>Test Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-13">Lensed Probe Fibre</a></span><span class="co">FormFactor · TEL</span></span></dd></dl></div>
   </div>
 
   <div class="sub p">D4 Final Package Integration</div>
   <div class="row">
    <div class="step f-finish" id="st-27"><div class="head"><span class="idx">D-27</span><a class="chip f-finish" href="equipment-en.html#s-12">Solder and Finish</a></div><h4>TIM / Lid Attach</h4>
     <p class="why">The heat path that limits performance</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Nordson</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-12">TIM1</a> <span class="co">Indium Corp · Honeywell</span></span><span class="it"><a href="materials-en.html#m-12">Heat-Spreader Lid and Seal Adhesive</a> <span class="co">Shinko · Henkel</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Lid and TIM Attach</span><span class="co">Nordson</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-12">TIM1</a></span><span class="co">Indium Corp · Honeywell</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-12">Heat-Spreader Lid and Seal Adhesive</a></span><span class="co">Shinko · Henkel</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">X-ray (voids in the TIM) <span class="co">Nordson · Comet Yxlon</span></span><span class="it">Metrology (lid height, parallelism)</span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">X-ray (Voids in the TIM)</span><span class="co">Nordson · Comet Yxlon</span></span><span class="it"><span class="nm">Metrology (Lid Height · Parallelism)</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-finish" id="st-28"><div class="head"><span class="idx">D-28</span><a class="chip f-finish" href="equipment-en.html#s-12">Solder and Finish</a></div><h4>Ball Attach (BGA)</h4>
     <p class="why">Ball array for the motherboard connection</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ASMPT · Shibuya · <span class="tw">Gallant Micro</span></span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-9">Solder Ball</a> <span class="co">Senju Metal · Indium Corp</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Ball Mounter</span><span class="co">ASMPT · Shibuya · <span class="tw">Gallant Micro</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Solder Ball</a></span><span class="co">Senju Metal · Indium Corp</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (missing and misplaced balls)</span><span class="it">Metrology (coplanarity)</span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Missing and Misplaced Balls)</span></span><span class="it"><span class="nm">Metrology (Coplanarity)</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-finish" id="st-29"><div class="head"><span class="idx">D-29</span><a class="chip f-finish" href="equipment-en.html#s-12">Solder and Finish</a></div><h4>BGA Reflow</h4>
     <p class="why">Fixes the balls, holding warpage and coplanarity</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Rehm · BTU · Heller</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-9">Solder Ball</a> <span class="co">Senju Metal · Indium Corp</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-5">Reflow Nitrogen and Formic Acid</a> <span class="co">Linde · Air Liquide</span></span><span class="it"><a href="materials-en.html#m-7">Flux Residue Cleaner</a> <span class="co">Zestron · Kyzen</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI</span><span class="it">X-ray (voids inside balls) <span class="co">Nordson · Comet Yxlon</span></span><span class="it">Metrology (warpage) <span class="co">Akrometrix · Insidix</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Reflow Oven</span><span class="co">Rehm · BTU · Heller</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Solder Ball</a></span><span class="co">Senju Metal · Indium Corp</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Reflow Nitrogen and Formic Acid</a></span><span class="co">Linde · Air Liquide</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-7">Flux Residue Cleaner</a></span><span class="co">Zestron · Kyzen</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI</span></span><span class="it"><span class="nm">X-ray (Voids Inside Balls)</span><span class="co">Nordson · Comet Yxlon</span></span><span class="it"><span class="nm">Metrology (Warpage)</span><span class="co">Akrometrix · Insidix</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-finish" id="st-30"><div class="head"><span class="idx">D-30</span><a class="chip f-finish" href="equipment-en.html#s-12">Solder and Finish</a></div><h4>Laser Marking</h4>
     <p class="why">Part number and traceability code</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Coherent · Han's Laser</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Laser Marking</span><span class="co">Coherent</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">No Material Added</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (OCR character verification)</span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (OCR Character Verification)</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
 
@@ -866,24 +890,24 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   <div class="row">
    <div class="step f-test" id="st-31"><div class="head"><span class="idx">D-31</span><a class="chip f-test" href="equipment-en.html#s-7">Test and Inspection</a></div><h4>Final Electrical Test</h4>
     <p class="why">A failure here scraps the HBM and substrate</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><b>Advantest</b> · Teradyne · <span class="tw">KYEC</span> (Contract mfg)</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Final Test Cell: Tester, Handler and Socket</span><span class="co">Advantest · Teradyne</span></span><span class="it"><span class="nm">Contract Manufacturers</span><span class="co"><span class="tw">KYEC</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Electrical test</span></dd>
-    <dt>Test Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">Test Socket and Load Board</a> <span class="co">Cohu · Johnstech</span></span></dd></dl></div>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Electrical Test</span></span></dd>
+    <dt>Test Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">Test Socket and Load Board</a></span><span class="co">Cohu · Johnstech</span></span></dd></dl></div>
    <div class="step f-test" id="st-32"><div class="head"><span class="idx">D-32</span><a class="chip f-test" href="equipment-en.html#s-7">Test and Inspection</a></div><h4>Burn-in / Reliability Test</h4>
     <p class="why">Accelerated ageing screens out infant mortality</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Advantest · Chroma · Aehr</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Burn-in and System-Level Test</span><span class="co">Advantest · Chroma · Aehr</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Burn-in</span></dd>
-    <dt>Test Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">Burn-In Board and Socket</a> <span class="co">Aehr · Plastronics</span></span></dd></dl></div>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Burn-in</span></span></dd>
+    <dt>Test Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">Burn-In Board and Socket</a></span><span class="co">Aehr · Plastronics</span></span></dd></dl></div>
    <div class="step f-test" id="st-33"><div class="head"><span class="idx">D-33</span><a class="chip f-test" href="equipment-en.html#s-6">Test and Inspection</a></div><h4>Final Inspection / Outgoing</h4>
     <p class="why">Visual and dimensional check before shipment</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">KLA · Camtek · Comet Yxlon (X-ray)</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Bump, RDL and Package Inspection</span><span class="co">KLA · Camtek · Comet Yxlon</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">JEDEC Tray · Moisture-Barrier Bag · Desiccant</a> <span class="co">Entegris · 3M</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">AOI</span><span class="it">Metrology</span><span class="it">X-ray</span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">JEDEC Tray · Moisture-Barrier Bag · Desiccant</a></span><span class="co">Entegris · 3M</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">AOI</span></span><span class="it"><span class="nm">Metrology</span></span><span class="it"><span class="nm">X-ray</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
  </div>
@@ -906,251 +930,251 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   <div class="row">
    <div class="step f-test" id="st-34"><div class="head"><span class="idx">F-34</span><a class="chip f-test" href="equipment-en.html#s-6">Test and Inspection</a></div><h4>Incoming Quality Control</h4>
     <p class="why">Lot codes and moisture levels locked at intake</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Keyence · Omron · <span class="tw">Chroma</span> · <span class="tw">TRI</span></span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-3">AI Server Board</a> <span class="co">Panasonic · Isola</span></span><span class="it"><a href="materials-en.html#m-3">CCL Ingredients</a> <span class="co">Nittobo · Mitsui Mining & Smelting</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Incoming Inspection Station</span><span class="co">Keyence · Omron · <span class="tw">Chroma</span> · <span class="tw">TRI</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-3">AI Server Board</a></span><span class="co">Panasonic · Isola</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-3">CCL Ingredients</a></span><span class="co">Nittobo · Mitsui Mining & Smelting</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Dimensional metrology</span><span class="it">Visual AOI</span><span class="it">Moisture sensitivity level</span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Dimensional Metrology</span></span><span class="it"><span class="nm">Visual AOI</span></span><span class="it"><span class="nm">Moisture Sensitivity Level</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-cure" id="st-35"><div class="head"><span class="idx">F-35</span><a class="chip f-cure" href="equipment-en.html#s-4">Thermal and Cure</a></div><h4>PCB Baking</h4>
     <p class="why">Prevents moisture delamination at reflow</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="tw">C Sun</span> · Koyo Thermo · Heller</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Bake Oven</span><span class="co"><span class="tw">C Sun</span> · Koyo Thermo · Heller</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Heat Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">Humidity indicator card</span><span class="it">Open-bag time control</span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Humidity Indicator Card</span></span><span class="it"><span class="nm">Open-Bag Time Control</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
   <div class="sub b">F2 Surface Mount, First Side</div>
   <div class="row">
    <div class="step f-mold" id="st-36"><div class="head"><span class="idx">F-36</span><a class="chip f-mold" href="equipment-en.html#s-11">Dispense and Encapsulation</a></div><h4>Solder Paste Printing</h4>
     <p class="why">Source of most board-level solder defects</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ASMPT (DEK) · Panasonic · Yamaha · Ekra</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-9">Solder Paste</a> <span class="co">Senju Metal · MacDermid Alpha</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">SMT Stencil · Squeegee · Wipe Roll</a> <span class="co">Photo Stencil · ASMPT</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">SPI 3D solder paste metrology <span class="co">Koh Young · Parmi</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Stencil Printer</span><span class="co">ASMPT · Panasonic · Yamaha · Ekra</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Solder Paste</a></span><span class="co">Senju Metal · MacDermid Alpha</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">SMT Stencil · Squeegee · Wipe Roll</a></span><span class="co">Photo Stencil · ASMPT</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">SPI 3D Solder Paste Metrology</span><span class="co">Koh Young · Parmi</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-test" id="st-37"><div class="head"><span class="idx">F-37</span><a class="chip f-test" href="equipment-en.html#s-6">Test and Inspection</a></div><h4>Solder Paste Inspection</h4>
     <p class="why">Catches bad prints while rework is cheap</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Koh Young · CyberOptics · Parmi · <span class="tw">TRI</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">3D SPI</span><span class="co">Koh Young · CyberOptics · Parmi · <span class="tw">TRI</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Inspection Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">3D paste metrology, 100%</span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">3D Paste Metrology · 100%</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-place" id="st-38"><div class="head"><span class="idx">F-38</span><a class="chip f-place" href="equipment-en.html#s-10">Placement and Bonding</a></div><h4>SMT Placement</h4>
     <p class="why">Where OAM and SXM accelerator cards take shape</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ASMPT · Fuji · Panasonic · Yamaha</span><span class="it">Contract mfg: <span class="tw">Foxconn</span> · <span class="tw">Quanta</span> · <span class="tw">Wistron</span></span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-3">Passives and Connectors</a> <span class="co">Murata · Samsung Electro-Mechanics</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">Placement Nozzle · Feeder · Carrier Tape</a> <span class="co">3M · Advantek</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Post-reflow AOI <span class="co">Koh Young · Omron</span></span><span class="it">X-ray (BGA joints) <span class="co">Nordson · Comet Yxlon</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">SMT Placement Machine</span><span class="co">ASMPT · Fuji · Panasonic · Yamaha</span></span><span class="it"><span class="nm">Contract Manufacturers</span><span class="co"><span class="tw">Foxconn</span> · <span class="tw">Quanta</span> · <span class="tw">Wistron</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-3">Passives and Connectors</a></span><span class="co">Murata · Samsung Electro-Mechanics</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">Placement Nozzle · Feeder · Carrier Tape</a></span><span class="co">3M · Advantek</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Post-Reflow AOI</span><span class="co">Koh Young · Omron</span></span><span class="it"><span class="nm">X-ray (BGA Joints)</span><span class="co">Nordson · Comet Yxlon</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-finish" id="st-39"><div class="head"><span class="idx">F-39</span><a class="chip f-finish" href="equipment-en.html#s-12">Solder and Finish</a></div><h4>Reflow Soldering</h4>
     <p class="why">Profile tuned to board thickness and mass</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Rehm · BTU · Heller · Kurtz Ersa</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-9">Solder Paste</a> <span class="co">Senju Metal · MacDermid Alpha</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-5">Reflow Nitrogen and Formic Acid</a> <span class="co">Linde · Air Liquide</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (F-40)</span><span class="it">X-ray (F-41)</span><span class="it">Process monitor: reflow profiling <span class="co">KIC · ECD</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Reflow Oven</span><span class="co">Rehm · BTU · Heller · Kurtz Ersa</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Solder Paste</a></span><span class="co">Senju Metal · MacDermid Alpha</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Reflow Nitrogen and Formic Acid</a></span><span class="co">Linde · Air Liquide</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (F-40)</span></span><span class="it"><span class="nm">X-ray (F-41)</span></span><span class="it"><span class="nm">Process Monitor: Reflow Profiling</span><span class="co">KIC · ECD</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-test" id="st-40"><div class="head"><span class="idx">F-40</span><a class="chip f-test" href="equipment-en.html#s-6">Test and Inspection</a></div><h4>Post-Reflow AOI</h4>
     <p class="why">Visible joints only; X-ray covers the rest</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Koh Young · Omron · Saki · <span class="tw">TRI</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">3D AOI</span><span class="co">Koh Young · Omron · Saki · <span class="tw">TRI</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Inspection Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">100% optical inspection</span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">100% Optical Inspection</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-test" id="st-41"><div class="head"><span class="idx">F-41</span><a class="chip f-test" href="equipment-en.html#s-6">Test and Inspection</a></div><h4>Automated X-ray Inspection</h4>
     <p class="why">Finds hidden joint defects under BGAs</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Nordson · Comet Yxlon · ViTrox · <span class="tw">TRI</span> · Saki</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">X-ray AXI</span><span class="co">Nordson · Comet Yxlon · ViTrox · <span class="tw">TRI</span> · Saki</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Inspection Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Penetrating inspection, 100% of BGAs</span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Penetrating Inspection · 100% of BGAs</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
   <div class="sub b">F3 Second Side &amp; Through-Hole</div>
   <div class="row">
    <div class="step f-place" id="st-42"><div class="head"><span class="idx">F-42</span><a class="chip f-place" href="equipment-en.html#s-10">Placement and Bonding</a></div><h4>Second-Side SMT</h4>
     <p class="why">Lighter side first, so parts stay attached</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ASMPT · Fuji · Panasonic</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-9">Solder Paste</a> <span class="co">Senju Metal · MacDermid Alpha</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">Placement Nozzle · Feeder · Carrier Tape</a> <span class="co">3M · Advantek</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI (second side) <span class="co">Koh Young · Omron</span></span><span class="it">X-ray <span class="co">Nordson · Comet Yxlon</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">SMT Placement Machine</span><span class="co">ASMPT · Fuji · Panasonic</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Solder Paste</a></span><span class="co">Senju Metal · MacDermid Alpha</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">Placement Nozzle · Feeder · Carrier Tape</a></span><span class="co">3M · Advantek</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI (Second Side)</span><span class="co">Koh Young · Omron</span></span><span class="it"><span class="nm">X-ray</span><span class="co">Nordson · Comet Yxlon</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-finish" id="st-43"><div class="head"><span class="idx">F-43</span><a class="chip f-finish" href="equipment-en.html#s-12">Solder and Finish</a></div><h4>Selective Soldering</h4>
     <p class="why">Through-hole joints without reheating the whole board</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Kurtz Ersa · Pillarhouse · SEHO</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-9">Bar Solder and Liquid Flux</a> <span class="co">Senju Metal · MacDermid Alpha</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Selective Soldering System</span><span class="co">Kurtz Ersa · Pillarhouse · SEHO</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Bar Solder and Liquid Flux</a></span><span class="co">Senju Metal · MacDermid Alpha</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">AOI on through-hole joints <span class="co">Koh Young · Omron</span></span><span class="it">X-ray <span class="co">Nordson · Comet Yxlon</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">AOI on Through-Hole Joints</span><span class="co">Koh Young · Omron</span></span><span class="it"><span class="nm">X-ray</span><span class="co">Nordson · Comet Yxlon</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-finish" id="st-44"><div class="head"><span class="idx">F-44</span><a class="chip f-finish" href="equipment-en.html#s-12">Solder and Finish</a></div><h4>Hand Solder / Rework</h4>
     <p class="why">High board value favours repair over scrap</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Hakko · Weller · Metcal · JBC</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-9">Wire Solder and Rework Flux</a> <span class="co">Kester · MacDermid Alpha</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">Soldering Tip and Rework Nozzle</a> <span class="co">Hakko · JBC</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Visual</span><span class="it">Joint sampling</span><span class="it">X-ray where needed <span class="co">Nordson · Comet Yxlon</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Rework Station</span><span class="co">Hakko · Weller · Metcal · JBC</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-9">Wire Solder and Rework Flux</a></span><span class="co">Kester · MacDermid Alpha</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">Soldering Tip and Rework Nozzle</a></span><span class="co">Hakko · JBC</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Visual</span></span><span class="it"><span class="nm">Joint Sampling</span></span><span class="it"><span class="nm">X-ray Where Needed</span><span class="co">Nordson · Comet Yxlon</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
   <div class="sub b">F4 Cleaning &amp; Protective Coating</div>
   <div class="row">
    <div class="step f-ems" id="st-45"><div class="head"><span class="idx">F-45</span><a class="chip f-ems" href="equipment-en.html#s-14">Board and System Assembly</a></div><h4>Cleaning</h4>
     <p class="why">Removes flux residue that drives electrochemical migration</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Zestron · Kyzen · PBT Works · Austin American</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Aqueous Cleaner</span><span class="co">Zestron · Kyzen · PBT Works · Austin American</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-7">Flux Residue Cleaner</a> <span class="co">Zestron · Kyzen</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Ionic contamination test (ROSE) <span class="co">Gen3</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-7">Flux Residue Cleaner</a></span><span class="co">Zestron · Kyzen</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Ionic Contamination Test (ROSE)</span><span class="co">Gen3</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-mold" id="st-46"><div class="head"><span class="idx">F-46</span><a class="chip f-mold" href="equipment-en.html#s-11">Dispense and Encapsulation</a></div><h4>Conformal Coating</h4>
     <p class="why">Insulating moisture and dust barrier, now standard</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Nordson ASYMTEK · PVA · Dymax</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-11">Conformal Coating</a> <span class="co">HumiSeal · Henkel</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Conformal Coater</span><span class="co">Nordson ASYMTEK · PVA · Dymax</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-11">Conformal Coating</a></span><span class="co">HumiSeal · Henkel</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">Visual under UV</span><span class="it">Coating thickness <span class="co">Fischer · Elcometer</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Visual Under UV</span></span><span class="it"><span class="nm">Coating Thickness</span><span class="co">Fischer · Elcometer</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-cure" id="st-47"><div class="head"><span class="idx">F-47</span><a class="chip f-cure" href="equipment-en.html#s-4">Thermal and Cure</a></div><h4>Coating Cure</h4>
     <p class="why">Full cure prevents scraping in later assembly</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="tw">C Sun</span> · Dymax (UV) · Heller</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-11">Conformal Coating</a> <span class="co">HumiSeal · Henkel</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">UV and Thermal Cure Oven</span><span class="co"><span class="tw">C Sun</span> · Dymax · Heller</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-11">Conformal Coating</a></span><span class="co">HumiSeal · Henkel</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">Cure and adhesion, sampled</span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Cure and Adhesion · Sampled</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
   <div class="sub b">F5 Circuit &amp; Power Test</div>
   <div class="row">
    <div class="step f-test" id="st-48"><div class="head"><span class="idx">F-48</span><a class="chip f-test" href="equipment-en.html#s-7">Test and Inspection</a></div><h4>In-Circuit Test</h4>
     <p class="why">Catches circuit faults before first power-on</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Keysight · Teradyne (TestStation) · <span class="tw">Chroma</span> · <span class="tw">TRI</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">In-Circuit Tester</span><span class="co">Keysight · Teradyne · <span class="tw">Chroma</span> · <span class="tw">TRI</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">100% electrical, bed-of-nails or flying probe</span></dd>
-    <dt>Test Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">ICT Fixture and Spring Probe</a> <span class="co">Ingun · QA Technology</span></span></dd></dl></div>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">100% Electrical · Bed-of-Nails or Flying Probe</span></span></dd>
+    <dt>Test Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">ICT Fixture and Spring Probe</a></span><span class="co">Ingun · QA Technology</span></span></dd></dl></div>
    <div class="step f-test" id="st-49"><div class="head"><span class="idx">F-49</span><a class="chip f-test" href="equipment-en.html#s-7">Test and Inspection</a></div><h4>First Power-On / Power Sequencing</h4>
     <p class="why">Rail-by-rail checks protect the accelerator card</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Keysight · <span class="tw">Chroma</span> · Ametek</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Programmable Power Supply and Sequencer</span><span class="co">Keysight · <span class="tw">Chroma</span> · Ametek</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Test Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Voltage and timing on every power rail</span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Voltage and Timing on Every Power Rail</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
   <div class="sub b">F6 Firmware &amp; Serialisation</div>
   <div class="row">
    <div class="step f-ems" id="st-50"><div class="head"><span class="idx">F-50</span><a class="chip f-ems" href="equipment-en.html#s-14">Board and System Assembly</a></div><h4>Firmware Flashing</h4>
     <p class="why">BMC, BIOS, FPGA and power firmware</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Data I/O · BPM Microsystems · <span class="tw">Chroma</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Device Programmer</span><span class="co">Data I/O · BPM Microsystems · <span class="tw">Chroma</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Software Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">Read-back checksum</span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Read-Back Checksum</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-ems" id="st-51"><div class="head"><span class="idx">F-51</span><a class="chip f-ems" href="equipment-en.html#s-14">Board and System Assembly</a></div><h4>Serialisation / Asset Tagging</h4>
     <p class="why">Board-level traceability for cloud customers</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Zebra · SATO · Domino · Videojet</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Label Printer and Marker</span><span class="co">Zebra · SATO · Domino · Videojet</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">Serial and Shipping Labels</a> <span class="co">Brady · Avery Dennison</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Barcode readability, ANSI grade <span class="co">Cognex · Keyence</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">Serial and Shipping Labels</a></span><span class="co">Brady · Avery Dennison</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Barcode Readability · ANSI Grade</span><span class="co">Cognex · Keyence</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
   <div class="sub b">F7 Thermal &amp; Liquid Cooling Assembly</div>
   <div class="row">
    <div class="step f-mold" id="st-52"><div class="head"><span class="idx">F-52</span><a class="chip f-mold" href="equipment-en.html#s-11">Dispense and Encapsulation</a></div><h4>Thermal Interface Material</h4>
     <p class="why">Uneven TIM coverage, the most common thermal failure</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Nordson · <span class="tw">All Ring</span> · Graco</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-12">TIM2</a> <span class="co">Honeywell · Shin-Etsu</span></span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-15">Dispense Syringe and Needle</a> <span class="co">Nordson EFD · Musashi Engineering</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Dispensed volume and coverage</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">TIM Dispenser</span><span class="co">Nordson · <span class="tw">All Ring</span> · Graco</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-12">TIM2</a></span><span class="co">Honeywell · Shin-Etsu</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-15">Dispense Syringe and Needle</a></span><span class="co">Nordson EFD · Musashi Engineering</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Dispensed Volume and Coverage</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-mech" id="st-53"><div class="head"><span class="idx">F-53</span><a class="chip f-mech" href="equipment-en.html#s-14">Mechanical and Thermal Assembly</a></div><h4>Heatsink Assembly (Air-Cooled)</h4>
     <p class="why">Even clamping torque avoids local hot spots</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Automated screwdriving: Weber · Deprag</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-12">Heatsink and Vapour Chamber</a> <span class="co">Boyd · Delta</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Automated Screwdriver</span><span class="co">Weber · Deprag</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-12">Heatsink and Vapour Chamber</a></span><span class="co">Boyd · Delta</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">Torque values logged</span><span class="it">Flatness</span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Torque Values Logged</span></span><span class="it"><span class="nm">Flatness</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-mech" id="st-54"><div class="head"><span class="idx">F-54</span><a class="chip f-mech" href="equipment-en.html#s-14">Mechanical and Thermal Assembly</a></div><h4>Cold Plate &amp; Quick Disconnect</h4>
     <p class="why">GB200-era bottleneck and new source of Taiwanese value</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it none">—</span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-12">Cold Plate · Quick Disconnects · Coolant</a> <span class="co">CoolIT · Boyd</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Automated Screwdriver</span><span class="co">Weber · Deprag</span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-12">Cold Plate · Quick Disconnects · Coolant</a></span><span class="co">CoolIT · Boyd</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">Torque logged</span><span class="it">Connector mate check</span><span class="it">Leak test <span class="co">INFICON · ATEQ</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Torque Logged</span></span><span class="it"><span class="nm">Connector Mate Check</span></span><span class="it"><span class="nm">Leak Test</span><span class="co">INFICON · ATEQ</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-test" id="st-55"><div class="head"><span class="idx">F-55</span><a class="chip f-test" href="equipment-en.html#s-7">Test and Inspection</a></div><h4>Leak Test</h4>
     <p class="why">A leak disables the whole rack</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">ATEQ · INFICON · Cincinnati Test Systems</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Leak Tester</span><span class="co">ATEQ · INFICON · Cincinnati Test Systems</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Test Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Pressure decay or helium leak test</span></dd>
-    <dt>Test Consumables</dt><dd><span class="it"><a href="materials-en.html#m-5">Helium Tracer Gas</a> <span class="co">Linde · Air Liquide</span></span></dd></dl></div>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Pressure Decay or Helium Leak Test</span></span></dd>
+    <dt>Test Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-5">Helium Tracer Gas</a></span><span class="co">Linde · Air Liquide</span></span></dd></dl></div>
    <div class="step f-mech" id="st-56"><div class="head"><span class="idx">F-56</span><a class="chip f-mech" href="equipment-en.html#s-14">Mechanical and Thermal Assembly</a></div><h4>Mechanical Assembly</h4>
     <p class="why">Turns the board into a chassis-ready module</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Automated screwdriving: Weber · Deprag</span><span class="it">Contract mfg: <span class="tw">Foxconn</span> · <span class="tw">Quanta</span> · <span class="tw">Wistron</span> · <span class="tw">Inventec</span></span></dd>
-    <dt>Materials</dt><dd><span class="it"><a href="materials-en.html#m-14">Stiffener · Bracket · Cable · Fastener</a> <span class="co">Amphenol · TE Connectivity</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Automated Screwdriver and Assembly Line</span><span class="co">Weber · Deprag</span></span><span class="it"><span class="nm">Contract Manufacturers</span><span class="co"><span class="tw">Foxconn</span> · <span class="tw">Quanta</span> · <span class="tw">Wistron</span> · <span class="tw">Inventec</span></span></span></dd>
+    <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">Stiffener · Bracket · Cable · Fastener</a></span><span class="co">Amphenol · TE Connectivity</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it">Appearance and dimensional sampling <span class="co">Mitutoyo · Keyence</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Appearance and Dimensional Sampling</span><span class="co">Mitutoyo · Keyence</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
   <div class="sub b">F8 Functional &amp; System Test</div>
   <div class="row">
    <div class="step f-test" id="st-57"><div class="head"><span class="idx">F-57</span><a class="chip f-test" href="equipment-en.html#s-7">Test and Inspection</a></div><h4>Functional Test (FT)</h4>
     <p class="why">Interfaces, memory channels and power delivery</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="tw">Chroma</span> · Keysight · Advantest</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Functional Tester</span><span class="co"><span class="tw">Chroma</span> · Keysight · Advantest</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Test Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Board-level functional verification</span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Board-Level Functional Verification</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-test" id="st-58"><div class="head"><span class="idx">F-58</span><a class="chip f-test" href="equipment-en.html#s-7">Test and Inspection</a></div><h4>Burn-in Test</h4>
     <p class="why">Hot, full-load screening before accelerators ship</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Advantest · <span class="tw">Chroma</span> · Aehr · ESPEC</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Burn-in Chamber</span><span class="co">Advantest · <span class="tw">Chroma</span> · Aehr · ESPEC</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Continuous run monitored inside the chamber</span></dd>
-    <dt>Test Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">Burn-In Board and Socket</a> <span class="co">Aehr · Plastronics</span></span></dd></dl></div>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Continuous Run Monitored Inside the Chamber</span></span></dd>
+    <dt>Test Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">Burn-In Board and Socket</a></span><span class="co">Aehr · Plastronics</span></span></dd></dl></div>
    <div class="step f-test" id="st-59"><div class="head"><span class="idx">F-59</span><a class="chip f-test" href="equipment-en.html#s-7">Test and Inspection</a></div><h4>System Test</h4>
     <p class="why">Cooling, power delivery and interconnect together</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Advantest · Teradyne · <span class="tw">Chroma</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">System Test Rack</span><span class="co">Advantest · Teradyne · <span class="tw">Chroma</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Test Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Full-system verification</span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Full-System Verification</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-test" id="st-60"><div class="head"><span class="idx">F-60</span><a class="chip f-test" href="equipment-en.html#s-7">Test and Inspection</a></div><h4>Performance Benchmark</h4>
     <p class="why">Real-workload check against the specification</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">In-house test racks | NVIDIA DCGM · MLPerf <span class="tw">Chroma</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Benchmark Rack</span><span class="co">In-House Test Racks · <span class="tw">Chroma</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Test Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Bandwidth, throughput and power against thresholds</span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Bandwidth · Throughput and Power Against Thresholds</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-test" id="st-61"><div class="head"><span class="idx">F-61</span><a class="chip f-test" href="equipment-en.html#s-7">Test and Inspection</a></div><h4>Calibration</h4>
     <p class="why">Every board behaves identically on the same firmware</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Keysight · Fluke · <span class="tw">Chroma</span></span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Calibration Instruments</span><span class="co">Keysight · Fluke · <span class="tw">Chroma</span></span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Test Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Calibration values written and read back</span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Calibration Values Written and Read Back</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
   <div class="sub b">F9 Final Inspection &amp; Shipping</div>
   <div class="row">
    <div class="step f-test" id="st-62"><div class="head"><span class="idx">F-62</span><a class="chip f-test" href="equipment-en.html#s-6">Test and Inspection</a></div><h4>Final Visual Inspection</h4>
     <p class="why">Appearance, labels, completeness and foreign material</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Manual visual + Keyence · Omron vision-assisted</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Vision Inspection Station</span><span class="co">Keyence · Omron</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">Inspection Only</span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
-    <dt>Inspection</dt><dd><span class="it self">This step is the check</span><span class="it">Final visual</span></dd>
+    <dt>Inspection</dt><dd><span class="it self">This Step Is the Check</span><span class="it"><span class="nm">Final Visual</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-ems" id="st-63"><div class="head"><span class="idx">F-63</span><a class="chip f-ems" href="equipment-en.html#s-14">Board and System Assembly</a></div><h4>ESD Packaging</h4>
     <p class="why">Moisture sensitivity level sets open-bag time</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">3M · Desco · Botron</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">ESD Packaging Station</span><span class="co">3M · Desco · Botron</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">JEDEC Tray · Moisture-Barrier Bag · Desiccant</a> <span class="co">Entegris · 3M</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Surface resistance, sampled</span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">JEDEC Tray · Moisture-Barrier Bag · Desiccant</a></span><span class="co">Entegris · 3M</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Surface Resistance · Sampled</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-ems" id="st-64"><div class="head"><span class="idx">F-64</span><a class="chip f-ems" href="equipment-en.html#s-14">Board and System Assembly</a></div><h4>Labelling</h4>
     <p class="why">Labels matched to the F-51 serial record</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">Zebra · SATO · Domino</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Label Printer</span><span class="co">Zebra · SATO · Domino</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">Serial and Shipping Labels</a> <span class="co">Brady · Avery Dennison</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Barcode scan verification <span class="co">Cognex · Keyence</span></span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">Serial and Shipping Labels</a></span><span class="co">Brady · Avery Dennison</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Barcode Scan Verification</span><span class="co">Cognex · Keyence</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
    <div class="step f-ems" id="st-65"><div class="head"><span class="idx">F-65</span><a class="chip f-ems" href="equipment-en.html#s-14">Board and System Assembly</a></div><h4>Packaging / Shipping</h4>
     <p class="why">Boxed to the customer specification</p>
-    <dl class="kv"><dt>Equipment</dt><dd><span class="it">—</span></dd>
+    <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Packing Line</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
-    <dt>Consumables</dt><dd><span class="it"><a href="materials-en.html#m-14">Carton · Foam · Pallet</a> <span class="co">Sealed Air · Sonoco</span></span></dd>
-    <dt>Inspection</dt><dd><span class="it">Pre-shipment sampling and document check</span></dd>
+    <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-14">Carton · Foam · Pallet</a></span><span class="co">Sealed Air · Sonoco</span></span></dd>
+    <dt>Inspection</dt><dd><span class="it"><span class="nm">Pre-Shipment Sampling and Document Check</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
   </div>
  </div>
@@ -1165,23 +1189,23 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
   <thead><tr><th style="width:190px">Equipment / Material</th><th style="width:110px">Steps</th><th>Main Suppliers</th></tr></thead>
   <tbody>
    <tr class="grouprow"><td colspan="3"><span class="chip c-fab">Front-end equipment</span></td></tr>
-   <tr><td>Lithography</td><td class="n">A-06 to A-09, B-08a</td><td><span class="lead-v">ASML</span> · Nikon · Canon · SMEE · Veeco</td></tr>
+   <tr><td>Lithography</td><td class="n">A-06 to A-09, B-08a</td><td><span class="lead-v">ASML</span> · Nikon · Canon · Veeco</td></tr>
    <tr><td>Etch</td><td class="n">A-10, A-11, B-08b</td><td><span class="lead-v">Lam</span> · TEL · AMAT · Hitachi High-Tech</td></tr>
    <tr><td>Deposition</td><td class="n">A-02 to A-05, A-15, A-16, B-08c, B-08d</td><td><span class="lead-v">AMAT</span> · Lam · TEL · ASM · Kokusai</td></tr>
-   <tr><td>CMP</td><td class="n">A-17, B-06b, C-11, D-22b</td><td><span class="lead-v">AMAT</span> Ebara · ACM Research | Consumables: Entegris · Qnity <span class="tw">Kinik</span></td></tr>
+   <tr><td>CMP</td><td class="n">A-17, B-06b, C-11, D-22b</td><td><span class="lead-v">AMAT</span> · Ebara | Consumables: Entegris · Qnity · <span class="tw">Kinik</span></td></tr>
    <tr><td>Cleaning / surface activation</td><td class="n">A-14, B-08e, C-12a, C-12b</td><td><span class="lead-v">SCREEN</span> · TEL · Lam · <span class="tw">GPTC</span> · <span class="tw">Scientech</span></td></tr>
    <tr><td>Thermal / anneal</td><td class="n">A-03, A-13, C-15</td><td><span class="lead-v">AMAT</span> · Kokusai · TEL</td></tr>
 
    <tr class="grouprow"><td colspan="3"><span class="chip c-pkg">Packaging equipment</span></td></tr>
    <tr><td>Wafer grinding / thinning</td><td class="n">B-06a, D-22a</td><td><span class="lead-v">DISCO</span> · Tokyo Seimitsu · Okamoto</td></tr>
-   <tr><td>Temporary bonding / debonding</td><td class="n">B-04, B-09</td><td><span class="lead-v">EVG</span> SUSS MicroTec | Materials: TOK · Brewer Science</td></tr>
+   <tr><td>Temporary bonding / debonding</td><td class="n">B-04, B-09</td><td><span class="lead-v">EVG</span> · SUSS MicroTec | Materials: TOK · Brewer Science</td></tr>
    <tr><td>Dicing</td><td class="n">B-10a, D-23</td><td><span class="lead-v">DISCO</span> · Tokyo Seimitsu · ASMPT</td></tr>
    <tr><td>Hybrid bonding</td><td class="n">C-13, C-14</td><td><span class="lead-v">Besi</span> · <span class="lead-v">ASMPT</span> · EVG · SUSS · Hanmi</td></tr>
    <tr><td>Thermal compression bonding</td><td class="n">D-18</td><td><span class="lead-v">ASMPT</span> · K&amp;S · Shinkawa · Hanmi</td></tr>
    <tr><td>Dispensing / underfill</td><td class="n">D-19, D-26, D-27</td><td><span class="lead-v">Nordson</span> · <span class="tw">All Ring</span> | Materials: Namics · Henkel</td></tr>
    <tr><td>Moulding</td><td class="n">D-21a, D-21b</td><td><span class="lead-v">TOWA</span> · ASMPT · Besi</td></tr>
    <tr><td>Ball attach / reflow</td><td class="n">D-25, D-28, D-29</td><td>ASMPT · Shibuya · <span class="tw">Gallant Micro</span> | Ovens: Rehm · BTU · Heller</td></tr>
-   <tr><td>Laser marking / processing</td><td class="n">D-30</td><td>Coherent · Han's Laser</td></tr>
+   <tr><td>Laser marking / processing</td><td class="n">D-30</td><td>Coherent</td></tr>
    <tr><td>Package substrate</td><td class="n">D-24</td><td>Ibiden · Shinko · AT&amp;S · <span class="tw">Unimicron</span> · <span class="tw">Nan Ya PCB</span> · <span class="tw">Kinsus</span></td></tr>
 
    <tr class="grouprow"><td colspan="3"><span class="chip c-pkg">CPO optical integration</span> optional branch</td></tr>
@@ -1199,7 +1223,7 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
    <tr><td>SPI / board AOI</td><td class="n">F-37, F-40, F-42</td><td><span class="lead-v">Koh Young</span> · Omron · Saki · <span class="tw">TRI</span> · CyberOptics</td></tr>
    <tr><td>Board X-ray (AXI)</td><td class="n">F-41</td><td><span class="lead-v">Nordson</span> · Comet Yxlon · ViTrox · <span class="tw">TRI</span></td></tr>
    <tr><td>Selective solder / hand solder</td><td class="n">F-43, F-44</td><td>Kurtz Ersa · Pillarhouse · SEHO | Hand solder: Hakko · JBC · Metcal</td></tr>
-   <tr><td>Cleaning / conformal coating</td><td class="n">F-45, F-46, F-47</td><td>Zestron · Kyzen · <span class="lead-v">Nordson ASYMTEK</span> PVA | Materials: Henkel · Dow</td></tr>
+   <tr><td>Cleaning / conformal coating</td><td class="n">F-45, F-46, F-47</td><td>Zestron · Kyzen · <span class="lead-v">Nordson ASYMTEK</span> · PVA | Materials: Henkel · Dow</td></tr>
    <tr><td>ICT / flying probe</td><td class="n">F-48, F-49</td><td><span class="lead-v">Keysight</span> · Teradyne · <span class="tw">Chroma</span> · <span class="tw">TRI</span></td></tr>
    <tr><td>Programming / serialisation</td><td class="n">F-50, F-51, F-64</td><td>Data I/O · BPM Microsystems | Labelling: Zebra · SATO · Domino</td></tr>
    <tr><td>TIM dispensing and materials</td><td class="n">F-52</td><td><span class="lead-v">Nordson</span> · <span class="tw">All Ring</span> | Materials: Honeywell · Shin-Etsu · Dow · Laird</td></tr>
@@ -1214,7 +1238,7 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
    <tr><td>Scanning acoustic microscopy</td><td class="n">C-14, C-16b, D-19, D-26</td><td>Nordson Sonoscan · PVA TePla</td></tr>
    <tr><td>Electron microscopy</td><td class="n">A-18, B-08e, C-11, C-15, C-16b</td><td>Thermo Fisher · JEOL · TESCAN · Hitachi High-Tech | Services: <span class="tw">MA-tek</span> · <span class="tw">MSSCORPS</span></td></tr>
    <tr><td>Electrical test (ATE)</td><td class="n">A-20, C-16c, D-31, F-57, F-59</td><td><span class="lead-v">Advantest</span> · Teradyne · <span class="tw">Chroma</span></td></tr>
-   <tr><td>Probe cards / test sockets</td><td class="n">A-20, C-16c, D-31</td><td><span class="tw">CHPT</span> · <span class="tw">MPI</span> · <span class="tw">WinWay</span> FormFactor | Contract mfg: <span class="tw">KYEC</span></td></tr>
+   <tr><td>Probe cards / test sockets</td><td class="n">A-20, C-16c, D-31</td><td><span class="tw">CHPT</span> · <span class="tw">MPI</span> · <span class="tw">WinWay</span> · FormFactor | Contract mfg: <span class="tw">KYEC</span></td></tr>
    <tr><td>Burn-in</td><td class="n">D-32, F-58</td><td>Advantest · <span class="tw">Chroma</span> · Aehr</td></tr>
 
    <tr class="grouprow"><td colspan="3"><span class="chip c-sup">Support systems</span></td></tr>
