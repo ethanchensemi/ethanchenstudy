@@ -45,9 +45,9 @@ body{margin:0;background:var(--paper);color:var(--ink);
 
 .masthead{border-bottom:2px solid var(--stage);padding-bottom:22px;margin-bottom:30px}
 .masthead h1{font-size:30px;line-height:1.25;font-weight:700;margin:0 0 6px;letter-spacing:-.01em}
-.masthead .en{font-size:15px;color:var(--ink-2);font-weight:400;margin:0 0 16px}
-.masthead .meta{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:13px;color:var(--ink-3)}
-.masthead .meta b{color:var(--ink-2);font-weight:500}
+.masthead .en{font-size:15px;color:var(--ink);font-weight:400;margin:0 0 16px}
+.masthead .meta{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:13px;color:var(--ink)}
+.masthead .meta b{color:var(--ink);font-weight:500}
 
 .toc{background:var(--card);border:1px solid var(--rule);padding:16px 22px;margin-bottom:34px;font-size:13px}
 .toc a{color:var(--stage);text-decoration:none;font-weight:500;margin-right:18px;white-space:nowrap}
@@ -56,15 +56,15 @@ body{margin:0;background:var(--paper);color:var(--ink);
 
 .legend{background:var(--card);border:1px solid var(--rule);padding:18px 22px;margin-bottom:38px}
 .legend h2{font-size:14px;margin:0 0 12px;font-weight:600}
-.fieldkey{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12.5px;color:var(--ink-3);margin-bottom:6px}
-.fieldkey b{color:var(--ink-2);font-weight:600}
+.fieldkey{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12.5px;color:var(--ink);margin-bottom:6px}
+.fieldkey b{color:var(--ink);font-weight:600}
 
 .stage{display:grid;grid-template-columns:216px 1fr;scroll-margin-top:20px}
 .rail{padding:22px 20px 26px 0;border-right:2px solid var(--rule);position:relative}
-.rail .num{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:12px;color:var(--ink-3);letter-spacing:.06em;margin-bottom:8px}
+.rail .num{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:12px;color:var(--ink);letter-spacing:.06em;margin-bottom:8px}
 .rail h2{font-size:19px;margin:0 0 3px;font-weight:600;line-height:1.35}
-.rail .en2{font-size:13px;color:var(--ink-2);margin:0 0 12px;line-height:1.45}
-.rail .clarify{font-size:12.5px;color:var(--ink-3);line-height:1.55;padding-top:11px;border-top:1px dashed var(--rule)}
+.rail .en2{font-size:13px;color:var(--ink);margin:0 0 12px;line-height:1.45}
+.rail .clarify{font-size:12.5px;color:var(--ink);line-height:1.55;padding-top:11px;border-top:1px dashed var(--rule)}
 .rail .stripe{position:absolute;right:-2px;top:22px;bottom:26px;width:2px;background:var(--stage)}
 .body{padding:22px 0 26px 26px}
 
@@ -72,9 +72,9 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .row:last-child{margin-bottom:0}
 .step{background:var(--card);border:1px solid var(--rule);padding:12px 14px;flex:1 1 208px;min-width:196px}
 .step h4{font-size:14px;margin:0 0 1px;font-weight:600;line-height:1.4}
-.step .en3{font-size:11.5px;color:var(--ink-2);margin:0 0 9px;line-height:1.4;font-style:italic}
+.step .en3{font-size:11.5px;color:var(--ink);margin:0 0 9px;line-height:1.4;font-style:italic}
 .step .field{font-size:11.5px;margin:6px 0 0;line-height:1.5}
-.step .field b{color:var(--ink-2);font-weight:600}
+.step .field b{color:var(--ink);font-weight:600}
 .step .field.pos{padding-top:7px;border-top:1px dotted var(--rule-soft);margin-top:8px}
 .step.fab{border-left:3px solid var(--t-fab)}
 .step.design{border-left:3px solid var(--design)}
@@ -104,21 +104,21 @@ body{margin:0;background:var(--paper);color:var(--ink);
 
 .stackcard{background:var(--card);border:1px solid var(--rule);padding:16px 18px;margin-bottom:14px}
 .stackcard .sctitle{font-size:15px;font-weight:700;margin:0 0 2px}
-.stackcard .scsub{font-size:12px;color:var(--ink-2);margin:0 0 12px;font-style:italic}
+.stackcard .scsub{font-size:12px;color:var(--ink);margin:0 0 12px;font-style:italic}
 .stacklayers{display:flex;flex-direction:column;gap:4px;margin-bottom:12px}
 .slrow{display:flex;gap:4px}
 .slcell{flex:1;padding:6px 8px;font-size:10.5px;text-align:center;border-radius:2px;line-height:1.3}
 .sl-die{background:#E8F4EF;border:1px solid #9FC9B5;color:#1F4D38}
 .sl-mem{background:#FAE8E5;border:1px solid #D9A79E;color:#7A3226}
 .sl-interp{background:var(--pkgB-bg);border:1px solid #A797C9;color:var(--pkgB)}
-.sl-sub{background:#F1F2F3;border:1px solid #CDD2D6;color:#4A555E}
+.sl-sub{background:#F1F2F3;border:1px solid #CDD2D6;color:#14181C}
 .sl-pcb{background:#EAEAEA;border:1px solid #C4C4C4;color:#333}
 .sl-bridge{background:#DCEAFB;border:1px solid #90B8E0;color:#1B4E7A}
 .scgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
 .scfields .field{font-size:12px;margin:5px 0;line-height:1.55}
-.scfields .field b{color:var(--ink-2);font-weight:600}
+.scfields .field b{color:var(--ink);font-weight:600}
 .scusers{border-top:1px solid var(--rule-soft);margin-top:10px;padding-top:10px}
-.scusers h5{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-3);margin:0 0 6px;font-weight:600}
+.scusers h5{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);margin:0 0 6px;font-weight:600}
 .scusers .u{font-size:12px;margin:3px 0;line-height:1.5}
 .scusers .u b{color:var(--ink);font-weight:600}
 .tworail{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -129,13 +129,13 @@ body{margin:0;background:var(--paper);color:var(--ink);
 
 .forkbar{display:grid;grid-template-columns:216px 1fr;margin:10px 0}
 .forkbar .lead{border-right:2px solid var(--rule)}
-.forkbar .msg{padding:6px 0 4px 26px;font-size:13px;color:var(--ink-3);max-width:80ch;line-height:1.6}
-.forkbar .msg b{color:var(--ink-2);font-weight:500}
+.forkbar .msg{padding:6px 0 4px 26px;font-size:13px;color:var(--ink);max-width:80ch;line-height:1.6}
+.forkbar .msg b{color:var(--ink);font-weight:500}
 
 .optnote{font-size:12px;color:#7A5100;background:var(--opt-bg);border:1px dashed #C99A1E;padding:10px 12px;margin:0 0 12px;line-height:1.55}
 
 .link{margin:22px 0 0;border:1px dashed var(--pkgB);background:var(--pkgB-bg);
-  padding:14px 18px;font-size:13px;color:var(--ink-2);line-height:1.6}
+  padding:14px 18px;font-size:13px;color:var(--ink);line-height:1.6}
 .link b{color:var(--pkgB);font-weight:600}
 .divider{height:1px;background:var(--rule-soft);margin:34px 0}
 
@@ -153,7 +153,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 
 .sect{margin-top:0;border:1px solid var(--rule);background:var(--card);padding:24px 26px}
 .sect h2{font-size:19px;margin:0 0 6px;font-weight:600}
-.sect .key{font-size:12.5px;color:var(--ink-3);margin:0 0 20px}
+.sect .key{font-size:12.5px;color:var(--ink);margin:0 0 20px}
 
 @media (max-width:760px){
   .wrap{padding:30px 16px 60px}
@@ -170,7 +170,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .figscroll svg{min-width:860px}
 @media print{.backbar,.toc{display:none}.figscroll{overflow:visible}body{background:#fff}.wrap{max-width:none;padding:0}.step,.legend,.sect,.stackcard{break-inside:avoid}}
 .backbar{margin-bottom:22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.backbar a{display:inline-block;font-size:13px;color:var(--ink-2);text-decoration:none;border:1px solid var(--rule);background:var(--card);padding:6px 13px}
+.backbar a{display:inline-block;font-size:13px;color:var(--ink);text-decoration:none;border:1px solid var(--rule);background:var(--card);padding:6px 13px}
 .backbar a:hover{color:var(--b);border-color:var(--b)}
 .backbar .lang{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:12px;letter-spacing:.04em}
 </style>
@@ -241,180 +241,180 @@ body{margin:0;background:var(--paper);color:var(--ink);
     
   </div>
   <div class="body"><div class="sub fab">Raw Wafer</div><div class="row"><div class="step fab">
-  <span class="chip c-fab">Raw wafer, Japan</span>
+  <span class="chip c-fab">Raw Wafer, Japan</span>
   <h4>Shin-Etsu</h4>
   
-  <p class="field"><b>Makes</b> — Polished silicon wafers</p>
-  <p class="field"><b>End product</b> — Every silicon chip</p>
-  <p class="field pos"><b>Position</b> — Leader — 30% of 300mm silicon wafers</p>
+  <p class="field"><b>Makes</b> — Polished Silicon Wafers</p>
+  <p class="field"><b>End Product</b> — Every Silicon Chip</p>
+  <p class="field pos"><b>Position</b> — Leader — 30% of 300mm Silicon Wafers</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Raw wafer, Japan</span>
+  <span class="chip c-fab">Raw Wafer, Japan</span>
   <h4>SUMCO</h4>
   
-  <p class="field"><b>Makes</b> — Polished silicon wafers</p>
-  <p class="field"><b>End product</b> — Every silicon chip</p>
-  <p class="field pos"><b>Position</b> — #2 — 25% of 300mm silicon wafers</p>
+  <p class="field"><b>Makes</b> — Polished Silicon Wafers</p>
+  <p class="field"><b>End Product</b> — Every Silicon Chip</p>
+  <p class="field pos"><b>Position</b> — #2 — 25% of 300mm Silicon Wafers</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Raw wafer, Taiwan</span>
+  <span class="chip c-fab">Raw Wafer, Taiwan</span>
   <h4>GlobalWafers</h4>
   
-  <p class="field"><b>Makes</b> — Polished silicon wafers</p>
-  <p class="field"><b>End product</b> — Every silicon chip</p>
-  <p class="field pos"><b>Position</b> — #3 — 15% of 300mm silicon wafers</p>
+  <p class="field"><b>Makes</b> — Polished Silicon Wafers</p>
+  <p class="field"><b>End Product</b> — Every Silicon Chip</p>
+  <p class="field pos"><b>Position</b> — #3 — 15% of 300mm Silicon Wafers</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Raw wafer, Germany</span>
+  <span class="chip c-fab">Raw Wafer, Germany</span>
   <h4>Siltronic</h4>
   
-  <p class="field"><b>Makes</b> — Polished silicon wafers</p>
-  <p class="field"><b>End product</b> — Every silicon chip</p>
-  <p class="field pos"><b>Position</b> — Major — 12% of 300mm silicon wafers</p>
+  <p class="field"><b>Makes</b> — Polished Silicon Wafers</p>
+  <p class="field"><b>End Product</b> — Every Silicon Chip</p>
+  <p class="field pos"><b>Position</b> — Major — 12% of 300mm Silicon Wafers</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Raw wafer, Korea</span>
+  <span class="chip c-fab">Raw Wafer, Korea</span>
   <h4>SK Siltron</h4>
   
-  <p class="field"><b>Makes</b> — Polished silicon wafers</p>
-  <p class="field"><b>End product</b> — Every silicon chip</p>
-  <p class="field pos"><b>Position</b> — Major — 11% of 300mm silicon wafers</p>
+  <p class="field"><b>Makes</b> — Polished Silicon Wafers</p>
+  <p class="field"><b>End Product</b> — Every Silicon Chip</p>
+  <p class="field pos"><b>Position</b> — Major — 11% of 300mm Silicon Wafers</p>
 </div></div><div class="sub fab">Photoresist</div><div class="row"><div class="step fab">
-  <span class="chip c-fab">Photoresist maker, Japan</span>
+  <span class="chip c-fab">Photoresist Maker, Japan</span>
   <h4>JSR</h4>
   
-  <p class="field"><b>Makes</b> — Photosensitive coating for lithography</p>
-  <p class="field"><b>End product</b> — Every lithography-patterned wafer</p>
-  <p class="field pos"><b>Position</b> — Major — EUV photoresist</p>
+  <p class="field"><b>Makes</b> — Photosensitive Coating for Lithography</p>
+  <p class="field"><b>End Product</b> — Every Lithography-Patterned Wafer</p>
+  <p class="field pos"><b>Position</b> — Major — EUV Photoresist</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Photoresist maker, Japan</span>
+  <span class="chip c-fab">Photoresist Maker, Japan</span>
   <h4>Tokyo Ohka Kogyo (TOK)</h4>
   
-  <p class="field"><b>Makes</b> — Photoresist and developer chemicals</p>
-  <p class="field"><b>End product</b> — Every lithography-patterned wafer</p>
-  <p class="field pos"><b>Position</b> — Major — photoresist</p>
+  <p class="field"><b>Makes</b> — Photoresist and Developer Chemicals</p>
+  <p class="field"><b>End Product</b> — Every Lithography-Patterned Wafer</p>
+  <p class="field pos"><b>Position</b> — Major — Photoresist</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Photoresist maker, Japan</span>
+  <span class="chip c-fab">Photoresist Maker, Japan</span>
   <h4>Shin-Etsu Chemical</h4>
   
-  <p class="field"><b>Makes</b> — Photoresist chemicals</p>
-  <p class="field"><b>End product</b> — Every lithography-patterned wafer</p>
-  <p class="field pos"><b>Position</b> — Major — photoresist</p>
+  <p class="field"><b>Makes</b> — Photoresist Chemicals</p>
+  <p class="field"><b>End Product</b> — Every Lithography-Patterned Wafer</p>
+  <p class="field pos"><b>Position</b> — Major — Photoresist</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Photoresist maker, US</span>
+  <span class="chip c-fab">Photoresist Maker, US</span>
   <h4>Qnity</h4>
   
-  <p class="field"><b>Makes</b> — Photoresist and electronic materials</p>
-  <p class="field"><b>End product</b> — Every lithography-patterned wafer</p>
-  <p class="field pos"><b>Position</b> — Major — photoresist</p>
+  <p class="field"><b>Makes</b> — Photoresist and Electronic Materials</p>
+  <p class="field"><b>End Product</b> — Every Lithography-Patterned Wafer</p>
+  <p class="field pos"><b>Position</b> — Major — Photoresist</p>
 </div></div><div class="sub fab">Photomasks and Reticles</div><div class="row"><div class="step fab">
-  <span class="chip c-fab">Photomask maker, US</span>
+  <span class="chip c-fab">Photomask Maker, US</span>
   <h4>Photronics</h4>
   
-  <p class="field"><b>Makes</b> — Photomasks and reticles</p>
-  <p class="field"><b>End product</b> — Every custom chip design</p>
-  <p class="field pos"><b>Position</b> — Leader — independent photomasks</p>
+  <p class="field"><b>Makes</b> — Photomasks and Reticles</p>
+  <p class="field"><b>End Product</b> — Every Custom Chip Design</p>
+  <p class="field pos"><b>Position</b> — Leader — Independent Photomasks</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Photomask maker, Japan</span>
+  <span class="chip c-fab">Photomask Maker, Japan</span>
   <h4>DNP</h4>
   
-  <p class="field"><b>Makes</b> — Photomasks and reticles</p>
-  <p class="field"><b>End product</b> — Every custom chip design</p>
-  <p class="field pos"><b>Position</b> — Leader — photomasks</p>
+  <p class="field"><b>Makes</b> — Photomasks and Reticles</p>
+  <p class="field"><b>End Product</b> — Every Custom Chip Design</p>
+  <p class="field pos"><b>Position</b> — Leader — Photomasks</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Photomask maker, Japan</span>
+  <span class="chip c-fab">Photomask Maker, Japan</span>
   <h4>Tekscend Photomask</h4>
   
-  <p class="field"><b>Makes</b> — Photomasks and reticles</p>
-  <p class="field"><b>End product</b> — Every custom chip design</p>
-  <p class="field pos"><b>Position</b> — Leader — photomasks</p>
+  <p class="field"><b>Makes</b> — Photomasks and Reticles</p>
+  <p class="field"><b>End Product</b> — Every Custom Chip Design</p>
+  <p class="field pos"><b>Position</b> — Leader — Photomasks</p>
 </div></div><div class="sub fab">CMP Slurry and Pads</div><div class="row"><div class="step fab">
-  <span class="chip c-fab">CMP consumables maker, US</span>
+  <span class="chip c-fab">CMP Consumables Maker, US</span>
   <h4>Entegris (CMC Materials)</h4>
   
-  <p class="field"><b>Makes</b> — CMP slurry and polishing pads</p>
-  <p class="field"><b>End product</b> — Every polished wafer</p>
-  <p class="field pos"><b>Position</b> — Leader — CMP slurry</p>
+  <p class="field"><b>Makes</b> — CMP Slurry and Polishing Pads</p>
+  <p class="field"><b>End Product</b> — Every Polished Wafer</p>
+  <p class="field pos"><b>Position</b> — Leader — CMP Slurry</p>
 </div><div class="step fab">
-  <span class="chip c-fab">CMP consumables maker, Japan</span>
+  <span class="chip c-fab">CMP Consumables Maker, Japan</span>
   <h4>Fujimi</h4>
   
-  <p class="field"><b>Makes</b> — CMP slurry</p>
-  <p class="field"><b>End product</b> — Every polished wafer</p>
-  <p class="field pos"><b>Position</b> — Major — CMP slurry</p>
+  <p class="field"><b>Makes</b> — CMP Slurry</p>
+  <p class="field"><b>End Product</b> — Every Polished Wafer</p>
+  <p class="field pos"><b>Position</b> — Major — CMP Slurry</p>
 </div></div><div class="sub fab">Process and Specialty Gases</div><div class="row"><div class="step fab">
-  <span class="chip c-fab">Industrial gas supplier, UK</span>
+  <span class="chip c-fab">Industrial Gas Supplier, UK</span>
   <h4>Linde</h4>
   
-  <p class="field"><b>Makes</b> — Bulk and specialty process gases</p>
-  <p class="field"><b>End product</b> — Every fab process step</p>
-  <p class="field pos"><b>Position</b> — Leader — industrial gases</p>
+  <p class="field"><b>Makes</b> — Bulk and Specialty Process Gases</p>
+  <p class="field"><b>End Product</b> — Every Fab Process Step</p>
+  <p class="field pos"><b>Position</b> — Leader — Industrial Gases</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Industrial gas supplier, France</span>
+  <span class="chip c-fab">Industrial Gas Supplier, France</span>
   <h4>Air Liquide</h4>
   
-  <p class="field"><b>Makes</b> — Bulk and specialty process gases</p>
-  <p class="field"><b>End product</b> — Every fab process step</p>
-  <p class="field pos"><b>Position</b> — Leader — industrial gases</p>
+  <p class="field"><b>Makes</b> — Bulk and Specialty Process Gases</p>
+  <p class="field"><b>End Product</b> — Every Fab Process Step</p>
+  <p class="field pos"><b>Position</b> — Leader — Industrial Gases</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Industrial gas supplier, US</span>
+  <span class="chip c-fab">Industrial Gas Supplier, US</span>
   <h4>Air Products</h4>
   
-  <p class="field"><b>Makes</b> — Bulk and specialty process gases</p>
-  <p class="field"><b>End product</b> — Every fab process step</p>
-  <p class="field pos"><b>Position</b> — Major — industrial gases</p>
+  <p class="field"><b>Makes</b> — Bulk and Specialty Process Gases</p>
+  <p class="field"><b>End Product</b> — Every Fab Process Step</p>
+  <p class="field pos"><b>Position</b> — Major — Industrial Gases</p>
 </div></div><div class="sub fab">Bulk Chemicals and Metal Targets</div><div class="row"><div class="step fab">
-  <span class="chip c-fab">Bulk chemical maker, Japan</span>
+  <span class="chip c-fab">Bulk Chemical Maker, Japan</span>
   <h4>Sumitomo Chemical</h4>
   
-  <p class="field"><b>Makes</b> — Ultra-pure process chemicals</p>
-  <p class="field"><b>End product</b> — Every wet clean and etch step</p>
-  <p class="field pos"><b>Position</b> — Major — electronic chemicals</p>
+  <p class="field"><b>Makes</b> — Ultra-Pure Process Chemicals</p>
+  <p class="field"><b>End Product</b> — Every Wet Clean and Etch Step</p>
+  <p class="field pos"><b>Position</b> — Major — Electronic Chemicals</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Bulk chemical maker, Japan</span>
+  <span class="chip c-fab">Bulk Chemical Maker, Japan</span>
   <h4>Mitsubishi Chemical</h4>
   
-  <p class="field"><b>Makes</b> — Ultra-pure process chemicals</p>
-  <p class="field"><b>End product</b> — Every wet clean and etch step</p>
-  <p class="field pos"><b>Position</b> — Major — electronic chemicals</p>
+  <p class="field"><b>Makes</b> — Ultra-Pure Process Chemicals</p>
+  <p class="field"><b>End Product</b> — Every Wet Clean and Etch Step</p>
+  <p class="field pos"><b>Position</b> — Major — Electronic Chemicals</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Sputtering target maker, US</span>
+  <span class="chip c-fab">Sputtering Target Maker, US</span>
   <h4>Honeywell</h4>
   
-  <p class="field"><b>Makes</b> — Copper, tungsten and cobalt targets</p>
-  <p class="field"><b>End product</b> — Interconnect metal in every chip</p>
-  <p class="field pos"><b>Position</b> — Major — sputtering targets</p>
+  <p class="field"><b>Makes</b> — Copper, Tungsten and Cobalt Targets</p>
+  <p class="field"><b>End Product</b> — Interconnect Metal in Every Chip</p>
+  <p class="field pos"><b>Position</b> — Major — Sputtering Targets</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Sputtering target maker, Japan</span>
+  <span class="chip c-fab">Sputtering Target Maker, Japan</span>
   <h4>JX Advanced Metals</h4>
   
-  <p class="field"><b>Makes</b> — High-purity metal targets</p>
-  <p class="field"><b>End product</b> — Interconnect metal in every chip</p>
-  <p class="field pos"><b>Position</b> — Major — sputtering targets</p>
+  <p class="field"><b>Makes</b> — High-Purity Metal Targets</p>
+  <p class="field"><b>End Product</b> — Interconnect Metal in Every Chip</p>
+  <p class="field pos"><b>Position</b> — Major — Sputtering Targets</p>
 </div></div><div class="sub fab">Probe Cards and Test Interface</div><div class="row"><div class="step fab">
-  <span class="chip c-fab">Probe card maker, US</span>
+  <span class="chip c-fab">Probe Card Maker, US</span>
   <h4>FormFactor</h4>
   
-  <p class="field"><b>Makes</b> — Wafer probe cards</p>
-  <p class="field"><b>End product</b> — Every wafer-tested chip</p>
-  <p class="field pos"><b>Position</b> — Leader — probe cards</p>
+  <p class="field"><b>Makes</b> — Wafer Probe Cards</p>
+  <p class="field"><b>End Product</b> — Every Wafer-Tested Chip</p>
+  <p class="field pos"><b>Position</b> — Leader — Probe Cards</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Probe card maker, Taiwan</span>
+  <span class="chip c-fab">Probe Card Maker, Taiwan</span>
   <h4>MPI</h4>
   
-  <p class="field"><b>Makes</b> — Wafer probe cards</p>
-  <p class="field"><b>End product</b> — Every wafer-tested chip</p>
-  <p class="field pos"><b>Position</b> — Major — probe cards</p>
+  <p class="field"><b>Makes</b> — Wafer Probe Cards</p>
+  <p class="field"><b>End Product</b> — Every Wafer-Tested Chip</p>
+  <p class="field pos"><b>Position</b> — Major — Probe Cards</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Probe card maker, Italy</span>
+  <span class="chip c-fab">Probe Card Maker, Italy</span>
   <h4>Technoprobe</h4>
   
-  <p class="field"><b>Makes</b> — Wafer probe cards</p>
-  <p class="field"><b>End product</b> — Every wafer-tested chip</p>
-  <p class="field pos"><b>Position</b> — Major — probe cards</p>
+  <p class="field"><b>Makes</b> — Wafer Probe Cards</p>
+  <p class="field"><b>End Product</b> — Every Wafer-Tested Chip</p>
+  <p class="field pos"><b>Position</b> — Major — Probe Cards</p>
 </div><div class="step fab">
-  <span class="chip c-fab">Test socket and probe card maker, Taiwan</span>
+  <span class="chip c-fab">Test Socket and Probe Card Maker, Taiwan</span>
   <h4>WinWay</h4>
   
-  <p class="field"><b>Makes</b> — Test sockets and probe cards</p>
-  <p class="field"><b>End product</b> — Every socket-tested chip</p>
-  <p class="field pos"><b>Position</b> — Leader — test sockets</p>
+  <p class="field"><b>Makes</b> — Test Sockets and Probe Cards</p>
+  <p class="field"><b>End Product</b> — Every Socket-Tested Chip</p>
+  <p class="field pos"><b>Position</b> — Leader — Test Sockets</p>
 </div></div></div>
 </div>
 <div class="divider"></div>
@@ -426,327 +426,327 @@ body{margin:0;background:var(--paper);color:var(--ink);
     
   </div>
   <div class="body"><div class="sub d">Merchant CPU, GPU and AI Accelerators</div><div class="row"><div class="step design">
-  <span class="chip c-design">Fabless chip designer, US</span>
+  <span class="chip c-design">Fabless Chip Designer, US</span>
   <h4>NVIDIA</h4>
   <p class="en3">GPU, CPU and networking silicon</p>
-  <p class="field"><b>Makes</b> — Rubin GPU, Vera CPU, NVLink switches</p>
-  <p class="field"><b>End product</b> — AI training and inference servers</p>
-  <p class="field pos"><b>Position</b> — Leader — AI accelerators</p>
+  <p class="field"><b>Makes</b> — Rubin GPU, Vera CPU, NVLink Switches</p>
+  <p class="field"><b>End Product</b> — AI Training and Inference Servers</p>
+  <p class="field pos"><b>Position</b> — Leader — AI Accelerators</p>
 </div><div class="step design">
-  <span class="chip c-design">Fabless chip designer, US</span>
+  <span class="chip c-design">Fabless Chip Designer, US</span>
   <h4>AMD</h4>
   <p class="en3">GPU, CPU and accelerator silicon</p>
   <p class="field"><b>Makes</b> — MI455X GPU, Venice CPU</p>
-  <p class="field"><b>End product</b> — AI servers, PCs, consoles</p>
+  <p class="field"><b>End Product</b> — AI Servers, PCs, Consoles</p>
   <p class="field pos"><b>Position</b> — #2 — AI GPUs</p>
 </div><div class="step design">
-  <span class="chip c-design">IDM chip designer, US</span>
+  <span class="chip c-design">IDM Chip Designer, US</span>
   <h4>Intel</h4>
   <p class="en3">CPU, GPU and accelerator silicon</p>
   <p class="field"><b>Makes</b> — Core Ultra, Arc, Gaudi</p>
-  <p class="field"><b>End product</b> — PCs, servers</p>
-  <p class="field pos"><b>Position</b> — Leader — PC and server CPUs; Challenger — AI</p>
+  <p class="field"><b>End Product</b> — PCs, Servers</p>
+  <p class="field pos"><b>Position</b> — Leader — PC and Server CPUs; Challenger — AI</p>
 </div><div class="step design">
-  <span class="chip c-design">Fabless chip designer, US</span>
+  <span class="chip c-design">Fabless Chip Designer, US</span>
   <h4>Cerebras</h4>
   <p class="en3">Wafer-scale AI processor</p>
-  <p class="field"><b>Makes</b> — WSE-3 engine</p>
-  <p class="field"><b>End product</b> — AI training clusters</p>
-  <p class="field pos"><b>Position</b> — Niche — wafer-scale AI processors</p>
+  <p class="field"><b>Makes</b> — WSE-3 Engine</p>
+  <p class="field"><b>End Product</b> — AI Training Clusters</p>
+  <p class="field pos"><b>Position</b> — Niche — Wafer-Scale AI Processors</p>
 </div><div class="step design">
-  <span class="chip c-design">Fabless chip designer, US</span>
+  <span class="chip c-design">Fabless Chip Designer, US</span>
   <h4>Groq</h4>
   <p class="en3">Inference-only accelerator</p>
   <p class="field"><b>Makes</b> — LPU</p>
-  <p class="field"><b>End product</b> — AI inference serving</p>
-  <p class="field pos"><b>Position</b> — Niche — AI inference accelerators</p>
+  <p class="field"><b>End Product</b> — AI Inference Serving</p>
+  <p class="field pos"><b>Position</b> — Niche — AI Inference Accelerators</p>
 </div></div><div class="sub d">Hyperscaler Custom AI ASICs</div><div class="row"><div class="step design">
-  <span class="chip c-design">Hyperscaler custom silicon, US</span>
+  <span class="chip c-design">Hyperscaler Custom Silicon, US</span>
   <h4>Google TPU</h4>
   <p class="en3">AI training and inference accelerator</p>
-  <p class="field"><b>Makes</b> — TPU chip</p>
-  <p class="field"><b>End product</b> — Google Cloud AI infrastructure</p>
-  <p class="field pos"><b>Position</b> — Leader — custom AI ASICs</p>
+  <p class="field"><b>Makes</b> — TPU Chip</p>
+  <p class="field"><b>End Product</b> — Google Cloud AI Infrastructure</p>
+  <p class="field pos"><b>Position</b> — Leader — Custom AI ASICs</p>
 </div><div class="step design">
-  <span class="chip c-design">Hyperscaler custom silicon, US</span>
+  <span class="chip c-design">Hyperscaler Custom Silicon, US</span>
   <h4>Meta MTIA</h4>
   <p class="en3">AI inference accelerator</p>
-  <p class="field"><b>Makes</b> — MTIA chip</p>
-  <p class="field"><b>End product</b> — Meta internal AI infrastructure</p>
-  <p class="field pos"><b>Position</b> — Captive — internal use only</p>
+  <p class="field"><b>Makes</b> — MTIA Chip</p>
+  <p class="field"><b>End Product</b> — Meta Internal AI Infrastructure</p>
+  <p class="field pos"><b>Position</b> — Captive — Internal Use Only</p>
 </div><div class="step design">
-  <span class="chip c-design">Hyperscaler custom silicon, US</span>
+  <span class="chip c-design">Hyperscaler Custom Silicon, US</span>
   <h4>Amazon Trainium</h4>
   <p class="en3">AI training accelerator</p>
-  <p class="field"><b>Makes</b> — Trainium3 chip</p>
-  <p class="field"><b>End product</b> — AWS AI infrastructure</p>
-  <p class="field pos"><b>Position</b> — Challenger — growing share of AWS AI capacity</p>
+  <p class="field"><b>Makes</b> — Trainium3 Chip</p>
+  <p class="field"><b>End Product</b> — AWS AI Infrastructure</p>
+  <p class="field pos"><b>Position</b> — Challenger — Growing Share of AWS AI Capacity</p>
 </div><div class="step design">
-  <span class="chip c-design">Hyperscaler custom silicon, US</span>
+  <span class="chip c-design">Hyperscaler Custom Silicon, US</span>
   <h4>Microsoft Maia</h4>
   <p class="en3">AI accelerator</p>
-  <p class="field"><b>Makes</b> — Maia chip</p>
-  <p class="field"><b>End product</b> — Azure AI infrastructure</p>
-  <p class="field pos"><b>Position</b> — Captive — internal use, ramping</p>
+  <p class="field"><b>Makes</b> — Maia Chip</p>
+  <p class="field"><b>End Product</b> — Azure AI Infrastructure</p>
+  <p class="field pos"><b>Position</b> — Captive — Internal Use, Ramping</p>
 </div><div class="step design">
-  <span class="chip c-design">Captive custom silicon, US</span>
+  <span class="chip c-design">Captive Custom Silicon, US</span>
   <h4>Tesla AI5/AI6</h4>
   <p class="en3">Autonomy inference chip</p>
-  <p class="field"><b>Makes</b> — AI5, AI6 chip</p>
-  <p class="field"><b>End product</b> — Vehicles, Optimus robots, Tesla training clusters</p>
-  <p class="field pos"><b>Position</b> — Captive — single customer</p>
+  <p class="field"><b>Makes</b> — AI5, AI6 Chip</p>
+  <p class="field"><b>End Product</b> — Vehicles, Optimus Robots, Tesla Training Clusters</p>
+  <p class="field pos"><b>Position</b> — Captive — Single Customer</p>
 </div></div><div class="sub d">ASIC Design Services, EDA and IP</div><div class="row"><div class="step design">
-  <span class="chip c-design">ASIC design service and merchant chips, US</span>
+  <span class="chip c-design">ASIC Design Service and Merchant Chips, US</span>
   <h4>Broadcom</h4>
   <p class="en3">Custom AI ASIC design, switch silicon</p>
-  <p class="field"><b>Makes</b> — Google TPU, Meta MTIA back-end; Tomahawk switches</p>
-  <p class="field"><b>End product</b> — Hyperscaler AI infra, network switches</p>
-  <p class="field pos"><b>Position</b> — Leader — custom ASIC design</p>
+  <p class="field"><b>Makes</b> — Google TPU, Meta MTIA Back-End; Tomahawk Switches</p>
+  <p class="field"><b>End Product</b> — Hyperscaler AI Infra, Network Switches</p>
+  <p class="field pos"><b>Position</b> — Leader — Custom ASIC Design</p>
 </div><div class="step design">
-  <span class="chip c-design">ASIC design service and merchant chips, US</span>
+  <span class="chip c-design">ASIC Design Service and Merchant Chips, US</span>
   <h4>Marvell</h4>
   <p class="en3">Custom silicon, optical DSP, DPU</p>
-  <p class="field"><b>Makes</b> — Amazon and Microsoft custom silicon; PAM4 DSP</p>
-  <p class="field"><b>End product</b> — Hyperscaler AI infra, optical modules</p>
-  <p class="field pos"><b>Position</b> — #2 — custom ASIC design</p>
+  <p class="field"><b>Makes</b> — Amazon and Microsoft Custom Silicon; PAM4 DSP</p>
+  <p class="field"><b>End Product</b> — Hyperscaler AI Infra, Optical Modules</p>
+  <p class="field pos"><b>Position</b> — #2 — Custom ASIC Design</p>
 </div><div class="step design">
-  <span class="chip c-design">ASIC design service, Taiwan</span>
+  <span class="chip c-design">ASIC Design Service, Taiwan</span>
   <h4>Alchip</h4>
   <p class="en3">Back-end physical design for AI ASICs</p>
-  <p class="field"><b>Makes</b> — AWS Trainium back-end implementation</p>
-  <p class="field"><b>End product</b> — AWS AI infrastructure</p>
-  <p class="field pos"><b>Position</b> — Leader — Taiwan ASIC design services</p>
+  <p class="field"><b>Makes</b> — AWS Trainium Back-End Implementation</p>
+  <p class="field"><b>End Product</b> — AWS AI Infrastructure</p>
+  <p class="field pos"><b>Position</b> — Leader — Taiwan ASIC Design Services</p>
 </div><div class="step design">
-  <span class="chip c-design">ASIC design service, Taiwan</span>
+  <span class="chip c-design">ASIC Design Service, Taiwan</span>
   <h4>GUC</h4>
   <p class="en3">Back-end physical design for AI ASICs</p>
-  <p class="field"><b>Makes</b> — Google Axion CPU and Microsoft Maia back-end implementation</p>
-  <p class="field"><b>End product</b> — Google and Microsoft AI infrastructure</p>
-  <p class="field pos"><b>Position</b> — Major — ASIC design services, TSMC-affiliated</p>
+  <p class="field"><b>Makes</b> — Google Axion CPU and Microsoft Maia Back-End Implementation</p>
+  <p class="field"><b>End Product</b> — Google and Microsoft AI Infrastructure</p>
+  <p class="field pos"><b>Position</b> — Major — ASIC Design Services, TSMC-Affiliated</p>
 </div><div class="step design">
-  <span class="chip c-design">IP licensor, UK</span>
+  <span class="chip c-design">IP Licensor, UK</span>
   <h4>Arm</h4>
   <p class="en3">CPU instruction set and core designs</p>
-  <p class="field"><b>Makes</b> — Licensed CPU cores and architecture rights</p>
-  <p class="field"><b>End product</b> — Nearly every mobile and a growing share of server CPUs</p>
-  <p class="field pos"><b>Position</b> — Leader — mobile CPU IP</p>
+  <p class="field"><b>Makes</b> — Licensed CPU Cores and Architecture Rights</p>
+  <p class="field"><b>End Product</b> — Nearly Every Mobile and a Growing Share of Server CPUs</p>
+  <p class="field pos"><b>Position</b> — Leader — Mobile CPU IP</p>
 </div></div><div class="row"><div class="step design">
-  <span class="chip c-design">EDA and interface IP, US</span>
+  <span class="chip c-design">EDA and Interface IP, US</span>
   <h4>Synopsys</h4>
   <p class="en3">Chip design software, PCIe/HBM/DDR PHY IP</p>
-  <p class="field"><b>Makes</b> — Design tools and licensed interface blocks</p>
-  <p class="field"><b>End product</b> — Every fabless chip design</p>
-  <p class="field pos"><b>Position</b> — Co-leader — EDA and interface IP</p>
+  <p class="field"><b>Makes</b> — Design Tools and Licensed Interface Blocks</p>
+  <p class="field"><b>End Product</b> — Every Fabless Chip Design</p>
+  <p class="field pos"><b>Position</b> — Co-Leader — EDA and Interface IP</p>
 </div><div class="step design">
-  <span class="chip c-design">EDA and interface IP, US</span>
+  <span class="chip c-design">EDA and Interface IP, US</span>
   <h4>Cadence</h4>
   <p class="en3">Chip design software, interface IP</p>
-  <p class="field"><b>Makes</b> — Design tools and licensed interface blocks</p>
-  <p class="field"><b>End product</b> — Every fabless chip design</p>
-  <p class="field pos"><b>Position</b> — Co-leader — EDA and interface IP</p>
+  <p class="field"><b>Makes</b> — Design Tools and Licensed Interface Blocks</p>
+  <p class="field"><b>End Product</b> — Every Fabless Chip Design</p>
+  <p class="field pos"><b>Position</b> — Co-Leader — EDA and Interface IP</p>
 </div><div class="step design">
-  <span class="chip c-design">ASIC design service, Taiwan</span>
+  <span class="chip c-design">ASIC Design Service, Taiwan</span>
   <h4>Faraday</h4>
   
-  <p class="field"><b>Makes</b> — ASIC design services and turnkey production</p>
-  <p class="field"><b>End product</b> — Custom silicon for networking, consumer and industrial customers</p>
-  <p class="field pos"><b>Position</b> — Major — ASIC design service</p>
+  <p class="field"><b>Makes</b> — ASIC Design Services and Turnkey Production</p>
+  <p class="field"><b>End Product</b> — Custom Silicon for Networking, Consumer and Industrial Customers</p>
+  <p class="field pos"><b>Position</b> — Major — ASIC Design Service</p>
 </div><div class="step design">
-  <span class="chip c-design">ASIC design service, Japan</span>
+  <span class="chip c-design">ASIC Design Service, Japan</span>
   <h4>Socionext</h4>
   <p class="en3">Custom SoC, Japan</p>
-  <p class="field"><b>Makes</b> — Custom SoC design and supply</p>
-  <p class="field"><b>End product</b> — Automotive, networking and industrial systems</p>
-  <p class="field pos"><b>Position</b> — Major — custom SoC design service</p>
+  <p class="field"><b>Makes</b> — Custom SoC Design and Supply</p>
+  <p class="field"><b>End Product</b> — Automotive, Networking and Industrial Systems</p>
+  <p class="field pos"><b>Position</b> — Major — Custom SoC Design Service</p>
 </div><div class="step design">
   <span class="chip c-design">CPU IP, Taiwan</span>
   <h4>Andes Technology</h4>
   <p class="en3">RISC-V CPU IP, Taiwan</p>
-  <p class="field"><b>Makes</b> — RISC-V processor IP cores</p>
-  <p class="field"><b>End product</b> — Embedded controllers, AI accelerators, storage SoCs</p>
-  <p class="field pos"><b>Position</b> — Leader — commercial RISC-V CPU IP</p>
+  <p class="field"><b>Makes</b> — RISC-V Processor IP Cores</p>
+  <p class="field"><b>End Product</b> — Embedded Controllers, AI Accelerators, Storage SoCs</p>
+  <p class="field pos"><b>Position</b> — Leader — Commercial RISC-V CPU IP</p>
 </div><div class="step design">
   <span class="chip c-design">Interface IP, Taiwan</span>
   <h4>M31 Technology</h4>
   <p class="en3">Foundry IP, Taiwan</p>
-  <p class="field"><b>Makes</b> — Interface and foundation IP built for specific foundry processes</p>
-  <p class="field"><b>End product</b> — SoCs taped out on TSMC and other foundry nodes</p>
-  <p class="field pos"><b>Position</b> — Major — foundry interface IP</p>
+  <p class="field"><b>Makes</b> — Interface and Foundation IP Built for Specific Foundry Processes</p>
+  <p class="field"><b>End Product</b> — SoCs Taped Out on TSMC and Other Foundry Nodes</p>
+  <p class="field pos"><b>Position</b> — Major — Foundry Interface IP</p>
 </div><div class="step design">
-  <span class="chip c-design">Embedded memory IP, Taiwan</span>
+  <span class="chip c-design">Embedded Memory IP, Taiwan</span>
   <h4>eMemory</h4>
   <p class="en3">Embedded NVM IP, Taiwan</p>
-  <p class="field"><b>Makes</b> — OTP and MTP embedded non-volatile memory IP</p>
-  <p class="field"><b>End product</b> — Embedded memory inside logic, display driver and power chips</p>
-  <p class="field pos"><b>Position</b> — Leader — embedded NVM IP</p>
+  <p class="field"><b>Makes</b> — OTP and MTP Embedded Non-Volatile Memory IP</p>
+  <p class="field"><b>End Product</b> — Embedded Memory Inside Logic, Display Driver and Power Chips</p>
+  <p class="field pos"><b>Position</b> — Leader — Embedded NVM IP</p>
 </div></div><div class="sub d">Mobile and Client SoC</div><div class="row"><div class="step design">
-  <span class="chip c-design">Fabless chip designer, US</span>
+  <span class="chip c-design">Fabless Chip Designer, US</span>
   <h4>Qualcomm</h4>
   <p class="en3">Mobile SoC and modem</p>
-  <p class="field"><b>Makes</b> — Snapdragon SoC, X-series modem</p>
-  <p class="field"><b>End product</b> — Smartphones, PCs</p>
+  <p class="field"><b>Makes</b> — Snapdragon SoC, X-Series Modem</p>
+  <p class="field"><b>End Product</b> — Smartphones, PCs</p>
   <p class="field pos"><b>Position</b> — Leader — Android SoCs</p>
 </div><div class="step design">
-  <span class="chip c-design">Captive chip designer, US</span>
+  <span class="chip c-design">Captive Chip Designer, US</span>
   <h4>Apple</h4>
   <p class="en3">Mobile and PC SoC</p>
-  <p class="field"><b>Makes</b> — A-series, M-series SoC</p>
-  <p class="field"><b>End product</b> — iPhone, iPad, Mac</p>
-  <p class="field pos"><b>Position</b> — Captive — internal use only</p>
+  <p class="field"><b>Makes</b> — A-Series, M-Series SoC</p>
+  <p class="field"><b>End Product</b> — iPhone, iPad, Mac</p>
+  <p class="field pos"><b>Position</b> — Captive — Internal Use Only</p>
 </div><div class="step design">
-  <span class="chip c-design">Fabless chip designer, Taiwan</span>
+  <span class="chip c-design">Fabless Chip Designer, Taiwan</span>
   <h4>MediaTek</h4>
   <p class="en3">Mobile SoC</p>
   <p class="field"><b>Makes</b> — Dimensity SoC</p>
-  <p class="field"><b>End product</b> — Android smartphones</p>
-  <p class="field pos"><b>Position</b> — Leader — smartphone SoCs by units</p>
+  <p class="field"><b>End Product</b> — Android Smartphones</p>
+  <p class="field pos"><b>Position</b> — Leader — Smartphone SoCs by Units</p>
 </div><div class="step design">
-  <span class="chip c-design">Captive/merchant chip designer, Korea</span>
+  <span class="chip c-design">Captive/Merchant Chip Designer, Korea</span>
   <h4>Samsung LSI</h4>
   <p class="en3">Mobile SoC</p>
   <p class="field"><b>Makes</b> — Exynos SoC</p>
-  <p class="field"><b>End product</b> — Samsung smartphones</p>
-  <p class="field pos"><b>Position</b> — Challenger — mobile SoCs</p>
+  <p class="field"><b>End Product</b> — Samsung Smartphones</p>
+  <p class="field pos"><b>Position</b> — Challenger — Mobile SoCs</p>
 </div><div class="step design">
-  <span class="chip c-design">Captive chip designer, China</span>
+  <span class="chip c-design">Captive Chip Designer, China</span>
   <h4>Huawei HiSilicon</h4>
   <p class="en3">Mobile SoC, AI accelerator</p>
-  <p class="field"><b>Makes</b> — Kirin SoC, Ascend accelerator</p>
-  <p class="field"><b>End product</b> — Huawei devices, China AI servers</p>
-  <p class="field pos"><b>Position</b> — Leader — China domestic market</p>
+  <p class="field"><b>Makes</b> — Kirin SoC, Ascend Accelerator</p>
+  <p class="field"><b>End Product</b> — Huawei Devices, China AI Servers</p>
+  <p class="field pos"><b>Position</b> — Leader — China Domestic Market</p>
 </div></div><div class="sub d">Networking and Interconnect Silicon</div><div class="row"><div class="step design">
-  <span class="chip c-design">Fabless chip designer, US</span>
+  <span class="chip c-design">Fabless Chip Designer, US</span>
   <h4>Broadcom</h4>
   <p class="en3">Switch silicon</p>
-  <p class="field"><b>Makes</b> — Tomahawk, Jericho switch ASIC</p>
-  <p class="field"><b>End product</b> — Data centre switches</p>
-  <p class="field pos"><b>Position</b> — Leader — merchant switch silicon</p>
+  <p class="field"><b>Makes</b> — Tomahawk, Jericho Switch ASIC</p>
+  <p class="field"><b>End Product</b> — Data Centre Switches</p>
+  <p class="field pos"><b>Position</b> — Leader — Merchant Switch Silicon</p>
 </div><div class="step design">
-  <span class="chip c-design">Fabless chip designer, US</span>
+  <span class="chip c-design">Fabless Chip Designer, US</span>
   <h4>Marvell</h4>
   <p class="en3">Optical DSP, DPU</p>
   <p class="field"><b>Makes</b> — PAM4 DSP, OCTEON DPU</p>
-  <p class="field"><b>End product</b> — Optical transceivers, network cards</p>
-  <p class="field pos"><b>Position</b> — Leader — optical DSPs</p>
+  <p class="field"><b>End Product</b> — Optical Transceivers, Network Cards</p>
+  <p class="field pos"><b>Position</b> — Leader — Optical DSPs</p>
 </div><div class="step design">
-  <span class="chip c-design">Fabless chip designer, US</span>
+  <span class="chip c-design">Fabless Chip Designer, US</span>
   <h4>Astera Labs</h4>
   <p class="en3">Connectivity retimers</p>
-  <p class="field"><b>Makes</b> — PCIe/CXL retimer chips</p>
-  <p class="field"><b>End product</b> — AI server racks</p>
-  <p class="field pos"><b>Position</b> — Leader — AI-rack retimers</p>
+  <p class="field"><b>Makes</b> — PCIe/CXL Retimer Chips</p>
+  <p class="field"><b>End Product</b> — AI Server Racks</p>
+  <p class="field pos"><b>Position</b> — Leader — AI-Rack Retimers</p>
 </div><div class="step design">
-  <span class="chip c-design">Fabless chip designer, US</span>
+  <span class="chip c-design">Fabless Chip Designer, US</span>
   <h4>Credo</h4>
   <p class="en3">SerDes and cable chips</p>
-  <p class="field"><b>Makes</b> — AEC cable chips</p>
-  <p class="field"><b>End product</b> — AI server racks</p>
-  <p class="field pos"><b>Position</b> — Leader — active electrical cables</p>
+  <p class="field"><b>Makes</b> — AEC Cable Chips</p>
+  <p class="field"><b>End Product</b> — AI Server Racks</p>
+  <p class="field pos"><b>Position</b> — Leader — Active Electrical Cables</p>
 </div><div class="step design">
   <span class="chip c-design">Interface IC, Taiwan</span>
   <h4>Parade Technologies</h4>
   
-  <p class="field"><b>Makes</b> — Display interface, timing controllers and PCIe retimers</p>
-  <p class="field"><b>End product</b> — Notebooks, monitors and AI server interconnect</p>
-  <p class="field pos"><b>Position</b> — Major — retimers and display interface</p>
+  <p class="field"><b>Makes</b> — Display Interface, Timing Controllers and PCIe Retimers</p>
+  <p class="field"><b>End Product</b> — Notebooks, Monitors and AI Server Interconnect</p>
+  <p class="field pos"><b>Position</b> — Major — Retimers and Display Interface</p>
 </div></div><div class="sub d">Taiwan Fabless</div><div class="row"><div class="step design">
-  <span class="chip c-design">Fabless chip designer, Taiwan</span>
+  <span class="chip c-design">Fabless Chip Designer, Taiwan</span>
   <h4>Realtek</h4>
   <p class="en3">Networking and audio chips</p>
-  <p class="field"><b>Makes</b> — Ethernet controllers, audio codecs</p>
-  <p class="field"><b>End product</b> — PCs, networking gear</p>
-  <p class="field pos"><b>Position</b> — Leader — Taiwan networking chips</p>
+  <p class="field"><b>Makes</b> — Ethernet Controllers, Audio Codecs</p>
+  <p class="field"><b>End Product</b> — PCs, Networking Gear</p>
+  <p class="field pos"><b>Position</b> — Leader — Taiwan Networking Chips</p>
 </div><div class="step design">
-  <span class="chip c-design">Fabless chip designer, Taiwan</span>
+  <span class="chip c-design">Fabless Chip Designer, Taiwan</span>
   <h4>Novatek</h4>
   <p class="en3">Display driver chips</p>
   <p class="field"><b>Makes</b> — DDIC, TDDI</p>
-  <p class="field"><b>End product</b> — Phone and TV panels</p>
-  <p class="field pos"><b>Position</b> — Leader — display drivers</p>
+  <p class="field"><b>End Product</b> — Phone and TV Panels</p>
+  <p class="field pos"><b>Position</b> — Leader — Display Drivers</p>
 </div><div class="step design">
-  <span class="chip c-design">Fabless chip designer, Taiwan</span>
+  <span class="chip c-design">Fabless Chip Designer, Taiwan</span>
   <h4>Himax</h4>
   <p class="en3">Display driver and optics chips</p>
   <p class="field"><b>Makes</b> — DDIC, WLO</p>
-  <p class="field"><b>End product</b> — Phone and AR/VR panels</p>
-  <p class="field pos"><b>Position</b> — Niche — AR/VR optics</p>
+  <p class="field"><b>End Product</b> — Phone and AR/VR Panels</p>
+  <p class="field pos"><b>Position</b> — Niche — AR/VR Optics</p>
 </div><div class="step design">
-  <span class="chip c-design">Fabless chip designer, Taiwan</span>
+  <span class="chip c-design">Fabless Chip Designer, Taiwan</span>
   <h4>Aspeed</h4>
   <p class="en3">Server management chips</p>
-  <p class="field"><b>Makes</b> — BMC controller</p>
-  <p class="field"><b>End product</b> — Every server motherboard</p>
-  <p class="field pos"><b>Position</b> — Leader — server BMC chips</p>
+  <p class="field"><b>Makes</b> — BMC Controller</p>
+  <p class="field"><b>End Product</b> — Every Server Motherboard</p>
+  <p class="field pos"><b>Position</b> — Leader — Server BMC Chips</p>
 </div><div class="step design">
-  <span class="chip c-design">Interface controller, Taiwan</span>
+  <span class="chip c-design">Interface Controller, Taiwan</span>
   <h4>ASMedia</h4>
   
-  <p class="field"><b>Makes</b> — USB, PCIe and SATA controllers and bridge chips</p>
-  <p class="field"><b>End product</b> — PC platforms, chipsets and peripherals</p>
-  <p class="field pos"><b>Position</b> — Leader — Taiwan high-speed interface controllers</p>
+  <p class="field"><b>Makes</b> — USB, PCIe and SATA Controllers and Bridge Chips</p>
+  <p class="field"><b>End Product</b> — PC Platforms, Chipsets and Peripherals</p>
+  <p class="field pos"><b>Position</b> — Leader — Taiwan High-Speed Interface Controllers</p>
 </div></div><div class="sub d">Analog, MCU and Power</div><div class="row"><div class="step design">
-  <span class="chip c-design">IDM chip designer, Netherlands</span>
+  <span class="chip c-design">IDM Chip Designer, Netherlands</span>
   <h4>NXP</h4>
   <p class="en3">Auto MCU, radar chips</p>
-  <p class="field"><b>Makes</b> — Microcontrollers, radar SoC</p>
-  <p class="field"><b>End product</b> — Vehicles</p>
-  <p class="field pos"><b>Position</b> — Major — automotive semiconductors</p>
+  <p class="field"><b>Makes</b> — Microcontrollers, Radar SoC</p>
+  <p class="field"><b>End Product</b> — Vehicles</p>
+  <p class="field pos"><b>Position</b> — Major — Automotive Semiconductors</p>
 </div><div class="step design">
-  <span class="chip c-design">IDM chip designer, Switzerland</span>
+  <span class="chip c-design">IDM Chip Designer, Switzerland</span>
   <h4>STMicroelectronics</h4>
   <p class="en3">MCU, SiC power chips</p>
-  <p class="field"><b>Makes</b> — Microcontrollers, SiC devices</p>
-  <p class="field"><b>End product</b> — Vehicles, industrial</p>
-  <p class="field pos"><b>Position</b> — Leader — SiC power</p>
+  <p class="field"><b>Makes</b> — Microcontrollers, SiC Devices</p>
+  <p class="field"><b>End Product</b> — Vehicles, Industrial</p>
+  <p class="field pos"><b>Position</b> — Leader — SiC Power</p>
 </div><div class="step design">
-  <span class="chip c-design">IDM chip designer, US</span>
+  <span class="chip c-design">IDM Chip Designer, US</span>
   <h4>Texas Instruments</h4>
   <p class="en3">Analog and embedded chips</p>
   <p class="field"><b>Makes</b> — Power ICs, MCUs</p>
-  <p class="field"><b>End product</b> — Nearly every electronic device</p>
-  <p class="field pos"><b>Position</b> — Leader — analog chips</p>
+  <p class="field"><b>End Product</b> — Nearly Every Electronic Device</p>
+  <p class="field pos"><b>Position</b> — Leader — Analog Chips</p>
 </div><div class="step design">
-  <span class="chip c-design">IDM chip designer, Germany</span>
+  <span class="chip c-design">IDM Chip Designer, Germany</span>
   <h4>Infineon</h4>
   <p class="en3">Power semiconductors</p>
-  <p class="field"><b>Makes</b> — Power stages, GaN, SiC devices</p>
-  <p class="field"><b>End product</b> — Vehicles, AI server power</p>
-  <p class="field pos"><b>Position</b> — Leader — power semiconductors</p>
+  <p class="field"><b>Makes</b> — Power Stages, GaN, SiC Devices</p>
+  <p class="field"><b>End Product</b> — Vehicles, AI Server Power</p>
+  <p class="field pos"><b>Position</b> — Leader — Power Semiconductors</p>
 </div><div class="step design">
-  <span class="chip c-design">Fabless chip designer, US</span>
+  <span class="chip c-design">Fabless Chip Designer, US</span>
   <h4>Monolithic Power Systems</h4>
   <p class="en3">Power management ICs</p>
-  <p class="field"><b>Makes</b> — VRM chips for GPUs</p>
-  <p class="field"><b>End product</b> — AI server power delivery</p>
-  <p class="field pos"><b>Position</b> — Leader — GPU voltage regulators</p>
+  <p class="field"><b>Makes</b> — VRM Chips for GPUs</p>
+  <p class="field"><b>End Product</b> — AI Server Power Delivery</p>
+  <p class="field pos"><b>Position</b> — Leader — GPU Voltage Regulators</p>
 </div><div class="step design">
   <span class="chip c-design">Analog IDM, US</span>
   <h4>Analog Devices</h4>
   <p class="en3">High-performance analog, US</p>
-  <p class="field"><b>Makes</b> — High-performance analog, mixed signal and power management</p>
-  <p class="field"><b>End product</b> — Industrial, communications, automotive, healthcare</p>
-  <p class="field pos"><b>Position</b> — Leader — high-performance analog</p>
+  <p class="field"><b>Makes</b> — High-Performance Analog, Mixed Signal and Power Management</p>
+  <p class="field"><b>End Product</b> — Industrial, Communications, Automotive, Healthcare</p>
+  <p class="field pos"><b>Position</b> — Leader — High-Performance Analog</p>
 </div><div class="step design">
   <span class="chip c-design">Automotive IDM, Japan</span>
   <h4>Renesas</h4>
   <p class="en3">Automotive MCU and analog, Japan</p>
-  <p class="field"><b>Makes</b> — Automotive microcontrollers, analog and power devices</p>
-  <p class="field"><b>End product</b> — Vehicles, industrial equipment</p>
-  <p class="field pos"><b>Position</b> — Leader — automotive microcontrollers</p>
+  <p class="field"><b>Makes</b> — Automotive Microcontrollers, Analog and Power Devices</p>
+  <p class="field"><b>End Product</b> — Vehicles, Industrial Equipment</p>
+  <p class="field pos"><b>Position</b> — Leader — Automotive Microcontrollers</p>
 </div><div class="step design">
   <span class="chip c-design">Power IDM, US</span>
   <h4>onsemi</h4>
   <p class="en3">Power and sensors, US</p>
-  <p class="field"><b>Makes</b> — Silicon and silicon carbide power devices, image sensors</p>
-  <p class="field"><b>End product</b> — Vehicles, industrial, data centre power</p>
-  <p class="field pos"><b>Position</b> — Major — silicon carbide power</p>
+  <p class="field"><b>Makes</b> — Silicon and Silicon Carbide Power Devices, Image Sensors</p>
+  <p class="field"><b>End Product</b> — Vehicles, Industrial, Data Centre Power</p>
+  <p class="field pos"><b>Position</b> — Major — Silicon Carbide Power</p>
 </div><div class="step design">
   <span class="chip c-design">MCU IDM, US</span>
   <h4>Microchip</h4>
   <p class="en3">MCU, analog and FPGA, US</p>
-  <p class="field"><b>Makes</b> — Microcontrollers, analog and FPGA</p>
-  <p class="field"><b>End product</b> — Industrial, automotive, consumer</p>
-  <p class="field pos"><b>Position</b> — Major — microcontrollers and analog</p>
+  <p class="field"><b>Makes</b> — Microcontrollers, Analog and FPGA</p>
+  <p class="field"><b>End Product</b> — Industrial, Automotive, Consumer</p>
+  <p class="field pos"><b>Position</b> — Major — Microcontrollers and Analog</p>
 </div></div></div>
 </div>
 <div class="divider"></div>
@@ -761,72 +761,72 @@ body{margin:0;background:var(--paper);color:var(--ink);
   <span class="chip c-foundry">Foundry</span>
   <h4>TSMC</h4>
   <p class="en3">Pure-play foundry, Taiwan</p>
-  <p class="field"><b>Makes</b> — Fabricated wafers at every node from mature to N2; CoWoS, SoIC, InFO packaging in-house</p>
-  <p class="field"><b>End product</b> — Leading-edge logic chips: AI GPUs, mobile SoCs, custom ASICs</p>
-  <p class="field pos"><b>Position</b> — Leader — 72.5% of foundry revenue</p>
-  <div class="scusers" style="margin-top:10px"><h5>Key customers</h5><div class="field" style="margin:3px 0"><b>NVIDIA</b> — Rubin, Blackwell GPU</div><div class="field" style="margin:3px 0"><b>Apple</b> — A-series, M-series SoC</div><div class="field" style="margin:3px 0"><b>Broadcom</b> — TPU, switch silicon</div><div class="field" style="margin:3px 0"><b>AMD</b> — EPYC, MI400</div><div class="field" style="margin:3px 0"><b>Amazon</b> — Trainium</div></div>
+  <p class="field"><b>Makes</b> — Fabricated Wafers at Every Node From Mature to N2; CoWoS, SoIC, InFO Packaging In-House</p>
+  <p class="field"><b>End Product</b> — Leading-Edge Logic Chips: AI GPUs, Mobile SoCs, Custom ASICs</p>
+  <p class="field pos"><b>Position</b> — Leader — 72.5% of Foundry Revenue</p>
+  <div class="scusers" style="margin-top:10px"><h5>Key Customers</h5><div class="field" style="margin:3px 0"><b>NVIDIA</b> — Rubin, Blackwell GPU</div><div class="field" style="margin:3px 0"><b>Apple</b> — A-Series, M-Series SoC</div><div class="field" style="margin:3px 0"><b>Broadcom</b> — TPU, Switch Silicon</div><div class="field" style="margin:3px 0"><b>AMD</b> — EPYC, MI400</div><div class="field" style="margin:3px 0"><b>Amazon</b> — Trainium</div></div>
 </div><div class="step foundry" style="flex:1 1 100%">
   <span class="chip c-foundry">Foundry</span>
   <h4>Samsung Foundry</h4>
   <p class="en3">Foundry, Korea (also IDM)</p>
-  <p class="field"><b>Makes</b> — Fabricated wafers, 3nm GAA in production, 2nm ramping; I-Cube, X-Cube packaging</p>
-  <p class="field"><b>End product</b> — Mobile SoCs, some AI accelerators</p>
-  <p class="field pos"><b>Position</b> — #2 — 5.9% of foundry revenue</p>
-  <div class="scusers" style="margin-top:10px"><h5>Key customers</h5><div class="field" style="margin:3px 0"><b>Tesla</b> — AI6 accelerator</div><div class="field" style="margin:3px 0"><b>Samsung LSI</b> — Exynos SoC</div><div class="field" style="margin:3px 0"><b>NVIDIA</b> — Switch 2 SoC, 8nm</div></div>
+  <p class="field"><b>Makes</b> — Fabricated Wafers, 3nm GAA in Production, 2nm Ramping; I-Cube, X-Cube Packaging</p>
+  <p class="field"><b>End Product</b> — Mobile SoCs, Some AI Accelerators</p>
+  <p class="field pos"><b>Position</b> — #2 — 5.9% of Foundry Revenue</p>
+  <div class="scusers" style="margin-top:10px"><h5>Key Customers</h5><div class="field" style="margin:3px 0"><b>Tesla</b> — AI6 Accelerator</div><div class="field" style="margin:3px 0"><b>Samsung LSI</b> — Exynos SoC</div><div class="field" style="margin:3px 0"><b>NVIDIA</b> — Switch 2 SoC, 8nm</div></div>
 </div><div class="step foundry" style="flex:1 1 100%">
   <span class="chip c-foundry">Foundry</span>
   <h4>Intel Foundry</h4>
   <p class="en3">Foundry, US (also IDM)</p>
-  <p class="field"><b>Makes</b> — Fabricated wafers, 18A in production; EMIB, Foveros packaging</p>
-  <p class="field"><b>End product</b> — Intel CPUs, emerging external foundry customers</p>
-  <p class="field pos"><b>Position</b> — Challenger — external foundry</p>
-  <div class="scusers" style="margin-top:10px"><h5>Key customers</h5><div class="field" style="margin:3px 0"><b>Intel products</b> — Core Ultra, Xeon</div><div class="field" style="margin:3px 0"><b>Microsoft</b> — 18A custom chip</div><div class="field" style="margin:3px 0"><b>Amazon</b> — 18A AI fabric chip</div></div>
+  <p class="field"><b>Makes</b> — Fabricated Wafers, 18A in Production; EMIB, Foveros Packaging</p>
+  <p class="field"><b>End Product</b> — Intel CPUs, Emerging External Foundry Customers</p>
+  <p class="field pos"><b>Position</b> — Challenger — External Foundry</p>
+  <div class="scusers" style="margin-top:10px"><h5>Key Customers</h5><div class="field" style="margin:3px 0"><b>Intel Products</b> — Core Ultra, Xeon</div><div class="field" style="margin:3px 0"><b>Microsoft</b> — 18A Custom Chip</div><div class="field" style="margin:3px 0"><b>Amazon</b> — 18A AI Fabric Chip</div></div>
 </div><div class="step foundry" style="flex:1 1 100%">
   <span class="chip c-foundry">Foundry</span>
   <h4>SMIC</h4>
   <p class="en3">Foundry, China</p>
-  <p class="field"><b>Makes</b> — Fabricated wafers up to its N+3 node, between 7nm and 5nm, via DUV multi-patterning, no EUV access</p>
-  <p class="field"><b>End product</b> — China domestic mobile SoCs and AI accelerators</p>
-  <p class="field pos"><b>Position</b> — Leader — China domestic foundry, 5.4% of foundry revenue</p>
-  <div class="scusers" style="margin-top:10px"><h5>Key customers</h5><div class="field" style="margin:3px 0"><b>Huawei HiSilicon</b> — Kirin, Ascend</div><div class="field" style="margin:3px 0"><b>Cambricon</b> — AI accelerators</div></div>
+  <p class="field"><b>Makes</b> — Fabricated Wafers Up to Its N+3 Node, Between 7nm and 5nm, via DUV Multi-Patterning, No EUV Access</p>
+  <p class="field"><b>End Product</b> — China Domestic Mobile SoCs and AI Accelerators</p>
+  <p class="field pos"><b>Position</b> — Leader — China Domestic Foundry, 5.4% of Foundry Revenue</p>
+  <div class="scusers" style="margin-top:10px"><h5>Key Customers</h5><div class="field" style="margin:3px 0"><b>Huawei HiSilicon</b> — Kirin, Ascend</div><div class="field" style="margin:3px 0"><b>Cambricon</b> — AI Accelerators</div></div>
 </div><div class="step foundry" style="flex:1 1 100%">
   <span class="chip c-foundry">Foundry</span>
   <h4>GlobalFoundries</h4>
   <p class="en3">Foundry, US</p>
-  <p class="field"><b>Makes</b> — Fabricated wafers, 12nm to 22FDX, RF SOI and silicon photonics</p>
-  <p class="field"><b>End product</b> — Automotive, RF, IoT chips</p>
-  <p class="field pos"><b>Position</b> — Major — 3.2% of foundry revenue</p>
-  <div class="scusers" style="margin-top:10px"><h5>Key customers</h5><div class="field" style="margin:3px 0"><b>AMD</b> — legacy nodes</div><div class="field" style="margin:3px 0"><b>NXP</b> — automotive chips</div><div class="field" style="margin:3px 0"><b>Qualcomm</b> — RF components</div></div>
+  <p class="field"><b>Makes</b> — Fabricated Wafers, 12nm to 22FDX, RF SOI and Silicon Photonics</p>
+  <p class="field"><b>End Product</b> — Automotive, RF, IoT Chips</p>
+  <p class="field pos"><b>Position</b> — Major — 3.2% of Foundry Revenue</p>
+  <div class="scusers" style="margin-top:10px"><h5>Key Customers</h5><div class="field" style="margin:3px 0"><b>AMD</b> — Legacy Nodes</div><div class="field" style="margin:3px 0"><b>NXP</b> — Automotive Chips</div><div class="field" style="margin:3px 0"><b>Qualcomm</b> — RF Components</div></div>
 </div><div class="step foundry" style="flex:1 1 100%">
   <span class="chip c-foundry">Foundry</span>
   <h4>UMC</h4>
   <p class="en3">Foundry, Taiwan</p>
-  <p class="field"><b>Makes</b> — Fabricated wafers, 14nm to 40nm specialty processes</p>
-  <p class="field"><b>End product</b> — Display drivers, RF, networking chips</p>
-  <p class="field pos"><b>Position</b> — Major — mature nodes, 3.9% of foundry revenue</p>
-  <div class="scusers" style="margin-top:10px"><h5>Key customers</h5><div class="field" style="margin:3px 0"><b>Novatek</b> — Display drivers</div><div class="field" style="margin:3px 0"><b>Realtek</b> — Networking chips</div><div class="field" style="margin:3px 0"><b>Qualcomm</b> — RF components</div></div>
+  <p class="field"><b>Makes</b> — Fabricated Wafers, 14nm to 40nm Specialty Processes</p>
+  <p class="field"><b>End Product</b> — Display Drivers, RF, Networking Chips</p>
+  <p class="field pos"><b>Position</b> — Major — Mature Nodes, 3.9% of Foundry Revenue</p>
+  <div class="scusers" style="margin-top:10px"><h5>Key Customers</h5><div class="field" style="margin:3px 0"><b>Novatek</b> — Display Drivers</div><div class="field" style="margin:3px 0"><b>Realtek</b> — Networking Chips</div><div class="field" style="margin:3px 0"><b>Qualcomm</b> — RF Components</div></div>
 </div><div class="step foundry" style="flex:1 1 100%">
   <span class="chip c-foundry">Foundry</span>
   <h4>Hua Hong</h4>
   <p class="en3">Foundry, China</p>
-  <p class="field"><b>Makes</b> — Fabricated wafers, 40/28nm power and analog processes</p>
-  <p class="field"><b>End product</b> — Power management chips, discrete devices</p>
-  <p class="field pos"><b>Position</b> — Major — 2.3% of foundry revenue</p>
-  <div class="scusers" style="margin-top:10px"><h5>Key customers</h5><div class="field" style="margin:3px 0"><b>STMicroelectronics</b> — 40nm MCU</div><div class="field" style="margin:3px 0"><b>China domestic</b> — power chips</div></div>
+  <p class="field"><b>Makes</b> — Fabricated Wafers, 40/28nm Power and Analog Processes</p>
+  <p class="field"><b>End Product</b> — Power Management Chips, Discrete Devices</p>
+  <p class="field pos"><b>Position</b> — Major — 2.3% of Foundry Revenue</p>
+  <div class="scusers" style="margin-top:10px"><h5>Key Customers</h5><div class="field" style="margin:3px 0"><b>STMicroelectronics</b> — 40nm MCU</div><div class="field" style="margin:3px 0"><b>China Domestic</b> — Power Chips</div></div>
 </div><div class="step foundry">
   <span class="chip c-foundry">Foundry</span>
   <h4>PSMC</h4>
   <p class="en3">Mature-node foundry, Taiwan</p>
-  <p class="field"><b>Makes</b> — 12-inch logic and DRAM foundry wafers, plus GaN-on-Si power wafers</p>
-  <p class="field"><b>End product</b> — Consumer, memory, power and display chips</p>
-  <p class="field pos"><b>Position</b> — Major — mature-node foundry</p>
+  <p class="field"><b>Makes</b> — 12-Inch Logic and DRAM Foundry Wafers, Plus GaN-on-Si Power Wafers</p>
+  <p class="field"><b>End Product</b> — Consumer, Memory, Power and Display Chips</p>
+  <p class="field pos"><b>Position</b> — Major — Mature-Node Foundry</p>
 </div><div class="step foundry">
   <span class="chip c-foundry">Foundry</span>
   <h4>Vanguard</h4>
   <p class="en3">Mature-node foundry, Taiwan</p>
-  <p class="field"><b>Makes</b> — 8-inch mature-node wafers, and 12-inch through the VisionPower joint venture with NXP in Singapore</p>
-  <p class="field"><b>End product</b> — Power management ICs, display driver ICs, mixed signal</p>
-  <p class="field pos"><b>Position</b> — Major — 8-inch specialty foundry</p>
+  <p class="field"><b>Makes</b> — 8-Inch Mature-Node Wafers, and 12-Inch Through the VisionPower Joint Venture with NXP in Singapore</p>
+  <p class="field"><b>End Product</b> — Power Management ICs, Display Driver ICs, Mixed Signal</p>
+  <p class="field pos"><b>Position</b> — Major — 8-Inch Specialty Foundry</p>
 </div></div>
 </div>
 <div class="divider"></div>
@@ -841,135 +841,135 @@ body{margin:0;background:var(--paper);color:var(--ink);
   <span class="chip c-back">OSAT, Taiwan</span>
   <h4>ASE</h4>
   
-  <p class="field"><b>Makes</b> — Assembly and test services</p>
-  <p class="field"><b>End product</b> — Packaged and tested chips for any customer</p>
-  <p class="field pos"><b>Position</b> — Leader — OSAT, includes SPIL and USI</p>
+  <p class="field"><b>Makes</b> — Assembly and Test Services</p>
+  <p class="field"><b>End Product</b> — Packaged and Tested Chips for Any Customer</p>
+  <p class="field pos"><b>Position</b> — Leader — OSAT, Includes SPIL and USI</p>
 </div><div class="step back">
   <span class="chip c-back">OSAT, US</span>
   <h4>Amkor</h4>
   
-  <p class="field"><b>Makes</b> — Assembly and test services</p>
-  <p class="field"><b>End product</b> — Packaged and tested chips for any customer</p>
+  <p class="field"><b>Makes</b> — Assembly and Test Services</p>
+  <p class="field"><b>End Product</b> — Packaged and Tested Chips for Any Customer</p>
   <p class="field pos"><b>Position</b> — #2 — OSAT</p>
 </div><div class="step back">
   <span class="chip c-back">OSAT, Taiwan</span>
   <h4>Powertech</h4>
   
-  <p class="field"><b>Makes</b> — Assembly and test services</p>
-  <p class="field"><b>End product</b> — Memory and flip-chip packages</p>
-  <p class="field pos"><b>Position</b> — Leader — memory packaging</p>
+  <p class="field"><b>Makes</b> — Assembly and Test Services</p>
+  <p class="field"><b>End Product</b> — Memory and Flip-Chip Packages</p>
+  <p class="field pos"><b>Position</b> — Leader — Memory Packaging</p>
 </div><div class="step back">
   <span class="chip c-back">OSAT, Taiwan</span>
   <h4>KYEC</h4>
   
-  <p class="field"><b>Makes</b> — Wafer and final test services</p>
-  <p class="field"><b>End product</b> — Tested chips</p>
-  <p class="field pos"><b>Position</b> — Leader — Taiwan test services</p>
+  <p class="field"><b>Makes</b> — Wafer and Final Test Services</p>
+  <p class="field"><b>End Product</b> — Tested Chips</p>
+  <p class="field pos"><b>Position</b> — Leader — Taiwan Test Services</p>
 </div><div class="step back">
   <span class="chip c-back">OSAT, China</span>
   <h4>JCET</h4>
   
-  <p class="field"><b>Makes</b> — Assembly and test services</p>
-  <p class="field"><b>End product</b> — Packaged and tested chips</p>
+  <p class="field"><b>Makes</b> — Assembly and Test Services</p>
+  <p class="field"><b>End Product</b> — Packaged and Tested Chips</p>
   <p class="field pos"><b>Position</b> — Leader — China OSAT</p>
 </div></div><div class="row"><div class="step back">
   <span class="chip c-back">OSAT, China</span>
   <h4>Tongfu</h4>
   
-  <p class="field"><b>Makes</b> — Assembly and test services</p>
-  <p class="field"><b>End product</b> — Packaged and tested chips</p>
-  <p class="field pos"><b>Position</b> — Major — OSAT, AMD packaging partner</p>
+  <p class="field"><b>Makes</b> — Assembly and Test Services</p>
+  <p class="field"><b>End Product</b> — Packaged and Tested Chips</p>
+  <p class="field pos"><b>Position</b> — Major — OSAT, AMD Packaging Partner</p>
 </div></div><div class="sub k">ABF and BT Substrate</div><div class="row"><div class="step back">
-  <span class="chip c-back">ABF and BT substrate maker, Taiwan</span>
+  <span class="chip c-back">ABF and BT Substrate Maker, Taiwan</span>
   <h4>Unimicron</h4>
   
-  <p class="field"><b>Makes</b> — IC substrates</p>
-  <p class="field"><b>End product</b> — Substrate layer inside advanced and flip-chip packages</p>
-  <p class="field pos"><b>Position</b> — Leader — 19% of ABF substrate</p>
+  <p class="field"><b>Makes</b> — IC Substrates</p>
+  <p class="field"><b>End Product</b> — Substrate Layer Inside Advanced and Flip-Chip Packages</p>
+  <p class="field pos"><b>Position</b> — Leader — 19% of ABF Substrate</p>
 </div><div class="step back">
-  <span class="chip c-back">ABF substrate maker, Japan</span>
+  <span class="chip c-back">ABF Substrate Maker, Japan</span>
   <h4>Ibiden</h4>
   
-  <p class="field"><b>Makes</b> — IC substrates</p>
-  <p class="field"><b>End product</b> — Substrate layer for NVIDIA and Intel packages</p>
-  <p class="field pos"><b>Position</b> — #2 — 17% of ABF substrate</p>
+  <p class="field"><b>Makes</b> — IC Substrates</p>
+  <p class="field"><b>End Product</b> — Substrate Layer for NVIDIA and Intel Packages</p>
+  <p class="field pos"><b>Position</b> — #2 — 17% of ABF Substrate</p>
 </div><div class="step back">
-  <span class="chip c-back">ABF substrate maker, Taiwan</span>
+  <span class="chip c-back">ABF Substrate Maker, Taiwan</span>
   <h4>Nan Ya PCB</h4>
   
-  <p class="field"><b>Makes</b> — IC substrates</p>
-  <p class="field"><b>End product</b> — Substrate layer inside packages</p>
-  <p class="field pos"><b>Position</b> — Major — 12% of ABF substrate</p>
+  <p class="field"><b>Makes</b> — IC Substrates</p>
+  <p class="field"><b>End Product</b> — Substrate Layer Inside Packages</p>
+  <p class="field pos"><b>Position</b> — Major — 12% of ABF Substrate</p>
 </div><div class="step back">
-  <span class="chip c-back">ABF substrate maker, Japan</span>
+  <span class="chip c-back">ABF Substrate Maker, Japan</span>
   <h4>Shinko</h4>
   
-  <p class="field"><b>Makes</b> — IC substrates</p>
-  <p class="field"><b>End product</b> — Substrate layer inside packages</p>
-  <p class="field pos"><b>Position</b> — Major — 12% of ABF substrate</p>
+  <p class="field"><b>Makes</b> — IC Substrates</p>
+  <p class="field"><b>End Product</b> — Substrate Layer Inside Packages</p>
+  <p class="field pos"><b>Position</b> — Major — 12% of ABF Substrate</p>
 </div><div class="step back">
-  <span class="chip c-back">ABF substrate maker, Austria</span>
+  <span class="chip c-back">ABF Substrate Maker, Austria</span>
   <h4>AT&amp;S</h4>
   
-  <p class="field"><b>Makes</b> — IC substrates</p>
-  <p class="field"><b>End product</b> — Substrate layer for AMD and Intel packages</p>
-  <p class="field pos"><b>Position</b> — Major — ABF substrate</p>
+  <p class="field"><b>Makes</b> — IC Substrates</p>
+  <p class="field"><b>End Product</b> — Substrate Layer for AMD and Intel Packages</p>
+  <p class="field pos"><b>Position</b> — Major — ABF Substrate</p>
 </div></div><div class="row"><div class="step back">
-  <span class="chip c-back">ABF and BT substrate maker, Taiwan</span>
+  <span class="chip c-back">ABF and BT Substrate Maker, Taiwan</span>
   <h4>Zhen Ding</h4>
   
-  <p class="field"><b>Makes</b> — IC substrates</p>
-  <p class="field"><b>End product</b> — Substrate layer inside packages</p>
-  <p class="field pos"><b>Position</b> — Challenger — ABF substrate</p>
+  <p class="field"><b>Makes</b> — IC Substrates</p>
+  <p class="field"><b>End Product</b> — Substrate Layer Inside Packages</p>
+  <p class="field pos"><b>Position</b> — Challenger — ABF Substrate</p>
 </div><div class="step back">
-  <span class="chip c-back">ABF film maker, Japan</span>
+  <span class="chip c-back">ABF Film Maker, Japan</span>
   <h4>Ajinomoto</h4>
   
-  <p class="field"><b>Makes</b> — Ajinomoto build-up film</p>
-  <p class="field"><b>End product</b> — Dielectric material inside ABF substrates</p>
-  <p class="field pos"><b>Position</b> — Leader — build-up film</p>
+  <p class="field"><b>Makes</b> — Ajinomoto Build-Up Film</p>
+  <p class="field"><b>End Product</b> — Dielectric Material Inside ABF Substrates</p>
+  <p class="field pos"><b>Position</b> — Leader — Build-Up Film</p>
 </div><div class="step back">
-  <span class="chip c-back">BT resin maker, Japan</span>
+  <span class="chip c-back">BT Resin Maker, Japan</span>
   <h4>Mitsubishi Gas Chemical</h4>
   
-  <p class="field"><b>Makes</b> — BT resin</p>
-  <p class="field"><b>End product</b> — Resin material inside BT substrates</p>
-  <p class="field pos"><b>Position</b> — Leader — BT resin</p>
+  <p class="field"><b>Makes</b> — BT Resin</p>
+  <p class="field"><b>End Product</b> — Resin Material Inside BT Substrates</p>
+  <p class="field pos"><b>Position</b> — Leader — BT Resin</p>
 </div></div><div class="sub k">PCB and CCL</div><div class="row"><div class="step back">
-  <span class="chip c-back">PCB maker, Taiwan</span>
+  <span class="chip c-back">PCB Maker, Taiwan</span>
   <h4>Zhen Ding</h4>
   
-  <p class="field"><b>Makes</b> — Flexible and rigid PCBs</p>
-  <p class="field"><b>End product</b> — FPC in iPhone, AI server boards, optical PCB</p>
-  <p class="field pos"><b>Position</b> — Leader — 6.9% of global PCB revenue</p>
+  <p class="field"><b>Makes</b> — Flexible and Rigid PCBs</p>
+  <p class="field"><b>End Product</b> — FPC in iPhone, AI Server Boards, Optical PCB</p>
+  <p class="field pos"><b>Position</b> — Leader — 6.9% of Global PCB Revenue</p>
 </div><div class="step back">
-  <span class="chip c-back">PCB maker, Taiwan</span>
+  <span class="chip c-back">PCB Maker, Taiwan</span>
   <h4>Gold Circuit</h4>
   
-  <p class="field"><b>Makes</b> — High-layer-count server PCBs</p>
-  <p class="field"><b>End product</b> — AI server motherboards</p>
-  <p class="field pos"><b>Position</b> — Leader — AI server PCBs</p>
+  <p class="field"><b>Makes</b> — High-Layer-Count Server PCBs</p>
+  <p class="field"><b>End Product</b> — AI Server Motherboards</p>
+  <p class="field pos"><b>Position</b> — Leader — AI Server PCBs</p>
 </div><div class="step back">
-  <span class="chip c-back">PCB maker, China</span>
+  <span class="chip c-back">PCB Maker, China</span>
   <h4>Victory Giant</h4>
   
-  <p class="field"><b>Makes</b> — High-layer-count server PCBs</p>
-  <p class="field"><b>End product</b> — AI server motherboards</p>
-  <p class="field pos"><b>Position</b> — Challenger — AI server PCBs</p>
+  <p class="field"><b>Makes</b> — High-Layer-Count Server PCBs</p>
+  <p class="field"><b>End Product</b> — AI Server Motherboards</p>
+  <p class="field pos"><b>Position</b> — Challenger — AI Server PCBs</p>
 </div><div class="step back">
-  <span class="chip c-back">CCL maker, Taiwan</span>
+  <span class="chip c-back">CCL Maker, Taiwan</span>
   <h4>Elite Material</h4>
   
-  <p class="field"><b>Makes</b> — Copper clad laminate</p>
-  <p class="field"><b>End product</b> — Raw material inside AI server PCBs</p>
-  <p class="field pos"><b>Position</b> — Leader — low-loss CCL</p>
+  <p class="field"><b>Makes</b> — Copper Clad Laminate</p>
+  <p class="field"><b>End Product</b> — Raw Material Inside AI Server PCBs</p>
+  <p class="field pos"><b>Position</b> — Leader — Low-Loss CCL</p>
 </div><div class="step back">
-  <span class="chip c-back">CCL maker, Taiwan</span>
+  <span class="chip c-back">CCL Maker, Taiwan</span>
   <h4>Taiwan Union Technology</h4>
   
-  <p class="field"><b>Makes</b> — Copper clad laminate</p>
-  <p class="field"><b>End product</b> — Raw material inside high-speed PCBs</p>
-  <p class="field pos"><b>Position</b> — Major — high-speed CCL</p>
+  <p class="field"><b>Makes</b> — Copper Clad Laminate</p>
+  <p class="field"><b>End Product</b> — Raw Material Inside High-Speed PCBs</p>
+  <p class="field pos"><b>Position</b> — Major — High-Speed CCL</p>
 </div></div></div>
 </div>
 <div class="divider"></div>
@@ -981,124 +981,124 @@ body{margin:0;background:var(--paper);color:var(--ink);
     
   </div>
   <div class="body"><div class="sub m">DRAM</div><div class="row"><div class="step mem">
-  <span class="chip c-mem">DRAM and HBM maker, Korea</span>
+  <span class="chip c-mem">DRAM and HBM Maker, Korea</span>
   <h4>Samsung</h4>
   
   <p class="field"><b>Makes</b> — HBM, DDR5, LPDDR</p>
-  <p class="field"><b>End product</b> — Data centre memory, PC memory, mobile memory</p>
+  <p class="field"><b>End Product</b> — Data Centre Memory, PC Memory, Mobile Memory</p>
   <p class="field pos"><b>Position</b> — #2 — 33% of HBM</p>
 </div><div class="step mem">
-  <span class="chip c-mem">DRAM and HBM maker, Korea</span>
+  <span class="chip c-mem">DRAM and HBM Maker, Korea</span>
   <h4>SK hynix</h4>
   
   <p class="field"><b>Makes</b> — HBM, DDR5</p>
-  <p class="field"><b>End product</b> — Data centre memory</p>
+  <p class="field"><b>End Product</b> — Data Centre Memory</p>
   <p class="field pos"><b>Position</b> — Leader — 50% of HBM</p>
 </div><div class="step mem">
-  <span class="chip c-mem">DRAM and HBM maker, US</span>
+  <span class="chip c-mem">DRAM and HBM Maker, US</span>
   <h4>Micron</h4>
   
   <p class="field"><b>Makes</b> — HBM, DDR5, LPDDR</p>
-  <p class="field"><b>End product</b> — Data centre memory, PC memory</p>
+  <p class="field"><b>End Product</b> — Data Centre Memory, PC Memory</p>
   <p class="field pos"><b>Position</b> — #3 — 18% of HBM</p>
 </div><div class="step mem">
-  <span class="chip c-mem">DRAM maker, Taiwan</span>
+  <span class="chip c-mem">DRAM Maker, Taiwan</span>
   <h4>Nanya</h4>
   
-  <p class="field"><b>Makes</b> — DDR4, DDR5 commodity memory</p>
-  <p class="field"><b>End product</b> — Consumer and commodity memory</p>
-  <p class="field pos"><b>Position</b> — Niche — commodity DRAM</p>
+  <p class="field"><b>Makes</b> — DDR4, DDR5 Commodity Memory</p>
+  <p class="field"><b>End Product</b> — Consumer and Commodity Memory</p>
+  <p class="field pos"><b>Position</b> — Niche — Commodity DRAM</p>
 </div><div class="step mem">
-  <span class="chip c-mem">DRAM maker, China</span>
+  <span class="chip c-mem">DRAM Maker, China</span>
   <h4>CXMT</h4>
   
   <p class="field"><b>Makes</b> — DDR5, LPDDR5</p>
-  <p class="field"><b>End product</b> — China domestic memory</p>
-  <p class="field pos"><b>Position</b> — Leader — China domestic market</p>
+  <p class="field"><b>End Product</b> — China Domestic Memory</p>
+  <p class="field pos"><b>Position</b> — Leader — China Domestic Market</p>
 </div><div class="step mem">
   <span class="chip c-mem">Specialty DRAM and NOR, Taiwan</span>
   <h4>Winbond</h4>
   
-  <p class="field"><b>Makes</b> — Specialty DRAM, NOR flash and code storage memory</p>
-  <p class="field"><b>End product</b> — Automotive, industrial, consumer and networking equipment</p>
-  <p class="field pos"><b>Position</b> — Leader — specialty DRAM and NOR</p>
+  <p class="field"><b>Makes</b> — Specialty DRAM, NOR Flash and Code Storage Memory</p>
+  <p class="field"><b>End Product</b> — Automotive, Industrial, Consumer and Networking Equipment</p>
+  <p class="field pos"><b>Position</b> — Leader — Specialty DRAM and NOR</p>
 </div></div><div class="sub m">NAND</div><div class="row"><div class="step mem">
-  <span class="chip c-mem">NAND flash maker, Korea</span>
+  <span class="chip c-mem">NAND Flash Maker, Korea</span>
   <h4>Samsung</h4>
   
-  <p class="field"><b>Makes</b> — V-NAND flash</p>
-  <p class="field"><b>End product</b> — SSDs</p>
+  <p class="field"><b>Makes</b> — V-NAND Flash</p>
+  <p class="field"><b>End Product</b> — SSDs</p>
   <p class="field pos"><b>Position</b> — Leader — NAND</p>
 </div><div class="step mem">
-  <span class="chip c-mem">NAND flash maker, Korea/US</span>
+  <span class="chip c-mem">NAND Flash Maker, Korea/US</span>
   <h4>SK hynix / Solidigm</h4>
   
   <p class="field"><b>Makes</b> — Enterprise NAND</p>
-  <p class="field"><b>End product</b> — Data centre SSDs</p>
-  <p class="field pos"><b>Position</b> — Major — enterprise SSD</p>
+  <p class="field"><b>End Product</b> — Data Centre SSDs</p>
+  <p class="field pos"><b>Position</b> — Major — Enterprise SSD</p>
 </div><div class="step mem">
-  <span class="chip c-mem">NAND flash maker, Japan</span>
+  <span class="chip c-mem">NAND Flash Maker, Japan</span>
   <h4>Kioxia</h4>
   
   <p class="field"><b>Makes</b> — BiCS NAND, with SanDisk</p>
-  <p class="field"><b>End product</b> — SSDs</p>
+  <p class="field"><b>End Product</b> — SSDs</p>
   <p class="field pos"><b>Position</b> — Major — NAND</p>
 </div><div class="step mem">
-  <span class="chip c-mem">NAND flash maker, US</span>
+  <span class="chip c-mem">NAND Flash Maker, US</span>
   <h4>Micron</h4>
   
-  <p class="field"><b>Makes</b> — High-layer-count NAND</p>
-  <p class="field"><b>End product</b> — SSDs</p>
+  <p class="field"><b>Makes</b> — High-Layer-Count NAND</p>
+  <p class="field"><b>End Product</b> — SSDs</p>
   <p class="field pos"><b>Position</b> — Major — NAND</p>
 </div><div class="step mem">
-  <span class="chip c-mem">NAND maker, US</span>
+  <span class="chip c-mem">NAND Maker, US</span>
   <h4>SanDisk</h4>
   <p class="en3">NAND and SSD, US</p>
-  <p class="field"><b>Makes</b> — BiCS NAND and client SSDs, through the joint venture with Kioxia</p>
-  <p class="field"><b>End product</b> — Client SSD, retail storage, memory cards</p>
+  <p class="field"><b>Makes</b> — BiCS NAND and Client SSDs, Through the Joint Venture with Kioxia</p>
+  <p class="field"><b>End Product</b> — Client SSD, Retail Storage, Memory Cards</p>
   <p class="field pos"><b>Position</b> — Major — NAND</p>
 </div><div class="step mem">
-  <span class="chip c-mem">NAND maker, China</span>
+  <span class="chip c-mem">NAND Maker, China</span>
   <h4>YMTC</h4>
   <p class="en3">3D NAND, China</p>
-  <p class="field"><b>Makes</b> — 3D NAND flash and Xtacking architecture</p>
-  <p class="field"><b>End product</b> — Consumer SSD and China domestic storage</p>
+  <p class="field"><b>Makes</b> — 3D NAND Flash and Xtacking Architecture</p>
+  <p class="field"><b>End Product</b> — Consumer SSD and China Domestic Storage</p>
   <p class="field pos"><b>Position</b> — Leader — China NAND</p>
 </div></div><div class="sub m">HBM — Base Die and Stacking</div><div class="row"><div class="step mem">
-  <span class="chip c-mem">HBM base die, Korea</span>
+  <span class="chip c-mem">HBM Base Die, Korea</span>
   <h4>SK hynix</h4>
   
-  <p class="field"><b>Makes</b> — Base logic die for HBM stacks</p>
-  <p class="field"><b>End product</b> — Made by TSMC from HBM4</p>
+  <p class="field"><b>Makes</b> — Base Logic Die for HBM Stacks</p>
+  <p class="field"><b>End Product</b> — Made by TSMC From HBM4</p>
   <p class="field pos"><b>Position</b> — Leader — HBM</p>
 </div><div class="step mem">
-  <span class="chip c-mem">HBM base die, Korea</span>
+  <span class="chip c-mem">HBM Base Die, Korea</span>
   <h4>Samsung</h4>
   
-  <p class="field"><b>Makes</b> — Base logic die for HBM stacks</p>
-  <p class="field"><b>End product</b> — In-house 4nm process</p>
+  <p class="field"><b>Makes</b> — Base Logic Die for HBM Stacks</p>
+  <p class="field"><b>End Product</b> — In-House 4nm Process</p>
   <p class="field pos"><b>Position</b> — #2 — HBM</p>
 </div><div class="step mem">
-  <span class="chip c-mem">HBM base die, US</span>
+  <span class="chip c-mem">HBM Base Die, US</span>
   <h4>Micron</h4>
   
-  <p class="field"><b>Makes</b> — Base logic die for HBM stacks</p>
-  <p class="field"><b>End product</b> — In-house; TSMC from HBM4E</p>
+  <p class="field"><b>Makes</b> — Base Logic Die for HBM Stacks</p>
+  <p class="field"><b>End Product</b> — In-House; TSMC From HBM4E</p>
   <p class="field pos"><b>Position</b> — #3 — HBM</p>
 </div><div class="step mem">
-  <span class="chip c-mem">HBM stacking tool, Korea</span>
+  <span class="chip c-mem">HBM Stacking Tool, Korea</span>
   <h4>Hanmi Semiconductor</h4>
   
-  <p class="field"><b>Makes</b> — Thermal compression bonders</p>
-  <p class="field"><b>End product</b> — HBM stack assembly</p>
-  <p class="field pos"><b>Position</b> — Leader — HBM thermal compression bonders</p>
+  <p class="field"><b>Makes</b> — Thermal Compression Bonders</p>
+  <p class="field"><b>End Product</b> — HBM Stack Assembly</p>
+  <p class="field pos"><b>Position</b> — Leader — HBM Thermal Compression Bonders</p>
 </div><div class="step mem">
-  <span class="chip c-mem">HBM stacking tool, Netherlands</span>
+  <span class="chip c-mem">HBM Stacking Tool, Netherlands</span>
   <h4>Besi</h4>
   
-  <p class="field"><b>Makes</b> — Hybrid bonding tools</p>
-  <p class="field"><b>End product</b> — Logic die stacking (SoIC); HBM from 16-high HBM4E</p>
-  <p class="field pos"><b>Position</b> — Leader — hybrid bonding tools</p>
+  <p class="field"><b>Makes</b> — Hybrid Bonding Tools</p>
+  <p class="field"><b>End Product</b> — Logic Die Stacking (SoIC); HBM From 16-High HBM4E</p>
+  <p class="field pos"><b>Position</b> — Leader — Hybrid Bonding Tools</p>
 </div></div><div class="stackcard">
   <p class="sctitle">HBM Internal Stack</p>
   
@@ -1106,9 +1106,9 @@ body{margin:0;background:var(--paper);color:var(--ink);
   
   <div class="scgrid">
     <div class="scfields">
-      <p class="field"><b>Makes</b> — A stack of 8 to 16 DRAM dies on a base logic die</p>
-      <p class="field"><b>End product</b> — The memory beside the processor in CoWoS, I-Cube and EMIB packages</p>
-      <p class="field pos"><b>Position</b> — Growing — hybrid bonding expected from 16-high HBM4E</p>
+      <p class="field"><b>Makes</b> — A Stack of 8 to 16 DRAM Dies on a Base Logic Die</p>
+      <p class="field"><b>End Product</b> — The Memory Beside the Processor in CoWoS, I-Cube and EMIB Packages</p>
+      <p class="field pos"><b>Position</b> — Growing — Hybrid Bonding Expected From 16-High HBM4E</p>
     </div>
     <div class="scusers">
       <h5>Used by</h5><div class="u"><b>Every AI accelerator</b> — NVIDIA, AMD, Google TPU, all hyperscaler ASICs</div>
@@ -1116,47 +1116,47 @@ body{margin:0;background:var(--paper);color:var(--ink);
     </div>
   </div>
 </div><div class="sub m">Memory Controllers and Interface</div><div class="row"><div class="step mem">
-  <span class="chip c-mem">Fabless SSD controller maker, Taiwan</span>
+  <span class="chip c-mem">Fabless SSD Controller Maker, Taiwan</span>
   <h4>Silicon Motion</h4>
   
-  <p class="field"><b>Makes</b> — SSD controller chips</p>
-  <p class="field"><b>End product</b> — Consumer and enterprise SSDs</p>
-  <p class="field pos"><b>Position</b> — Leader — fabless SSD controllers</p>
+  <p class="field"><b>Makes</b> — SSD Controller Chips</p>
+  <p class="field"><b>End Product</b> — Consumer and Enterprise SSDs</p>
+  <p class="field pos"><b>Position</b> — Leader — Fabless SSD Controllers</p>
 </div><div class="step mem">
-  <span class="chip c-mem">Fabless SSD controller maker, Taiwan</span>
+  <span class="chip c-mem">Fabless SSD Controller Maker, Taiwan</span>
   <h4>Phison</h4>
   
-  <p class="field"><b>Makes</b> — SSD controller chips</p>
-  <p class="field"><b>End product</b> — Consumer and enterprise SSDs, including Pascari brand</p>
-  <p class="field pos"><b>Position</b> — Leader — fabless SSD controllers</p>
+  <p class="field"><b>Makes</b> — SSD Controller Chips</p>
+  <p class="field"><b>End Product</b> — Consumer and Enterprise SSDs, Including Pascari Brand</p>
+  <p class="field pos"><b>Position</b> — Leader — Fabless SSD Controllers</p>
 </div><div class="step mem">
-  <span class="chip c-mem">Fabless SSD controller maker, US</span>
+  <span class="chip c-mem">Fabless SSD Controller Maker, US</span>
   <h4>Marvell</h4>
   
-  <p class="field"><b>Makes</b> — Enterprise SSD controllers</p>
-  <p class="field"><b>End product</b> — Data centre SSDs</p>
-  <p class="field pos"><b>Position</b> — Leader — enterprise SSD controllers</p>
+  <p class="field"><b>Makes</b> — Enterprise SSD Controllers</p>
+  <p class="field"><b>End Product</b> — Data Centre SSDs</p>
+  <p class="field pos"><b>Position</b> — Leader — Enterprise SSD Controllers</p>
 </div><div class="step mem">
-  <span class="chip c-mem">Memory interface IC, China</span>
+  <span class="chip c-mem">Memory Interface IC, China</span>
   <h4>Montage Technology</h4>
   
-  <p class="field"><b>Makes</b> — DDR5 register clock drivers, MRDIMM buffers and memory interface silicon</p>
-  <p class="field"><b>End product</b> — Server memory modules for cloud and AI platforms</p>
-  <p class="field pos"><b>Position</b> — Leader — server memory interface</p>
+  <p class="field"><b>Makes</b> — DDR5 Register Clock Drivers, MRDIMM Buffers and Memory Interface Silicon</p>
+  <p class="field"><b>End Product</b> — Server Memory Modules for Cloud and AI Platforms</p>
+  <p class="field pos"><b>Position</b> — Leader — Server Memory Interface</p>
 </div><div class="step mem">
-  <span class="chip c-mem">Memory interface and IP, US</span>
+  <span class="chip c-mem">Memory Interface and IP, US</span>
   <h4>Rambus</h4>
   
-  <p class="field"><b>Makes</b> — Memory interface chips plus DDR and HBM related IP licensing</p>
-  <p class="field"><b>End product</b> — Server memory modules and licensed memory subsystems</p>
-  <p class="field pos"><b>Position</b> — Major — memory interface chips and royalty-based memory IP</p>
+  <p class="field"><b>Makes</b> — Memory Interface Chips Plus DDR and HBM Related IP Licensing</p>
+  <p class="field"><b>End Product</b> — Server Memory Modules and Licensed Memory Subsystems</p>
+  <p class="field pos"><b>Position</b> — Major — Memory Interface Chips and Royalty-Based Memory IP</p>
 </div><div class="step mem">
   <span class="chip c-mem">NOR and MCU, China</span>
   <h4>GigaDevice</h4>
   
-  <p class="field"><b>Makes</b> — NOR flash, specialty DRAM and microcontrollers</p>
-  <p class="field"><b>End product</b> — Consumer, industrial and automotive electronics</p>
-  <p class="field pos"><b>Position</b> — Leader — China NOR flash</p>
+  <p class="field"><b>Makes</b> — NOR Flash, Specialty DRAM and Microcontrollers</p>
+  <p class="field"><b>End Product</b> — Consumer, Industrial and Automotive Electronics</p>
+  <p class="field pos"><b>Position</b> — Leader — China NOR Flash</p>
 </div></div></div>
 </div>
 <div class="divider"></div>
@@ -1177,26 +1177,26 @@ body{margin:0;background:var(--paper);color:var(--ink);
     </defs>
 
     <!-- ===== LEFT: WAFER LEVEL ===== -->
-    <text x="40" y="120" font-size="12" font-weight="700" fill="#4A555E" letter-spacing=".06em">WAFER LEVEL</text>
+    <text x="40" y="120" font-size="12" font-weight="700" fill="#14181C" letter-spacing=".06em">WAFER LEVEL</text>
 
     <!-- substrate -->
     <rect x="40" y="232" width="420" height="58" fill="#F1F2F3" stroke="#CDD2D6"/>
-    <text x="250" y="266" font-size="13" text-anchor="middle" fill="#4A555E">InP or GaAs substrate</text>
+    <text x="250" y="266" font-size="13" text-anchor="middle" fill="#14181C">InP or GaAs Substrate</text>
     <!-- epi -->
     <rect x="40" y="204" width="420" height="28" fill="#F2F5E4" stroke="#B5BF6E"/>
-    <text x="250" y="223" font-size="12.5" text-anchor="middle" fill="#5A6618">Epi layer (MOCVD)</text>
+    <text x="250" y="223" font-size="12.5" text-anchor="middle" fill="#5A6618">Epi Layer (MOCVD)</text>
     <!-- devices -->
     <g fill="#E8F4EF" stroke="#9FC9B5">
       <rect x="66" y="186" width="52" height="18"/><rect x="146" y="186" width="52" height="18"/>
       <rect x="226" y="186" width="52" height="18"/><rect x="306" y="186" width="52" height="18"/>
       <rect x="386" y="186" width="52" height="18"/>
     </g>
-    <text x="150" y="172" font-size="12" fill="#1F4D38">RF transistors patterned into the epi</text>
+    <text x="150" y="172" font-size="12" fill="#1F4D38">RF Transistors Patterned Into the Epi</text>
     <!-- dice lines -->
     <g stroke="#B03A2E" stroke-width="1.6" stroke-dasharray="5,4">
       <line x1="132" y1="150" x2="132" y2="296"/><line x1="372" y1="150" x2="372" y2="296"/>
     </g>
-    <text x="392" y="146" font-size="12" fill="#B03A2E">dice</text>
+    <text x="392" y="146" font-size="12" fill="#B03A2E">Dice</text>
 
     <!-- badges left -->
     <g font-size="12" font-weight="700" fill="#fff" text-anchor="middle">
@@ -1208,14 +1208,14 @@ body{margin:0;background:var(--paper);color:var(--ink);
 
     <!-- ===== ARROW BETWEEN ===== -->
     <line x1="486" y1="236" x2="576" y2="236" stroke="#6B7A1E" stroke-width="2" marker-end="url(#arw)"/>
-    <text x="531" y="224" font-size="11" text-anchor="middle" fill="#6B7A1E">one die</text>
+    <text x="531" y="224" font-size="11" text-anchor="middle" fill="#6B7A1E">One Die</text>
 
     <!-- ===== RIGHT: QFN PACKAGE ===== -->
-    <text x="600" y="120" font-size="12" font-weight="700" fill="#4A555E" letter-spacing=".06em">PACKAGE LEVEL — QFN CROSS-SECTION</text>
+    <text x="600" y="120" font-size="12" font-weight="700" fill="#14181C" letter-spacing=".06em">PACKAGE LEVEL — QFN CROSS-SECTION</text>
 
     <!-- mould compound (drawn first so it sits behind) -->
     <rect x="612" y="150" width="476" height="105" fill="#F3F4F5" stroke="#D5D9DD"/>
-    <text x="850" y="170" font-size="12.5" text-anchor="middle" fill="#4A555E">Mould compound</text>
+    <text x="850" y="170" font-size="12.5" text-anchor="middle" fill="#14181C">Mould Compound</text>
 
     <!-- PCB -->
     <rect x="600" y="292" width="500" height="40" fill="#EAEAEA" stroke="#C4C4C4"/>
@@ -1231,17 +1231,17 @@ body{margin:0;background:var(--paper);color:var(--ink);
     </g>
     <text x="650" y="275" font-size="11.5" text-anchor="middle" fill="#2F363C">Lead</text>
     <text x="1050" y="275" font-size="11.5" text-anchor="middle" fill="#2F363C">Lead</text>
-    <text x="850" y="275" font-size="11.5" text-anchor="middle" fill="#2F363C">Exposed thermal pad</text>
+    <text x="850" y="275" font-size="11.5" text-anchor="middle" fill="#2F363C">Exposed Thermal Pad</text>
     <!-- die -->
     <rect x="790" y="217" width="120" height="40" fill="#E8F4EF" stroke="#9FC9B5"/>
-    <text x="850" y="241" font-size="12.5" text-anchor="middle" fill="#1F4D38">RF / analog die</text>
+    <text x="850" y="241" font-size="12.5" text-anchor="middle" fill="#1F4D38">RF / Analog Die</text>
     <!-- wire bonds -->
     <path d="M 800 217 Q 725 160 650 257" fill="none" stroke="#4A555E" stroke-width="2"/>
     <path d="M 900 217 Q 975 160 1050 257" fill="none" stroke="#4A555E" stroke-width="2"/>
     <!-- heat arrow -->
     <line x1="945" y1="222" x2="945" y2="300" stroke="#B03A2E" stroke-width="1.8" marker-end="url(#heat)"/>
-    <text x="953" y="240" font-size="11" fill="#B03A2E">heat exits</text>
-    <text x="953" y="253" font-size="11" fill="#B03A2E">downward</text>
+    <text x="953" y="240" font-size="11" fill="#B03A2E">Heat Exits</text>
+    <text x="953" y="253" font-size="11" fill="#B03A2E">Downward</text>
 
     <!-- badges right -->
     <g font-size="12" font-weight="700" fill="#fff" text-anchor="middle">
@@ -1254,249 +1254,249 @@ body{margin:0;background:var(--paper);color:var(--ink);
 
   <div class="threerail" style="grid-template-columns:1fr 1fr;margin-top:14px">
     <div>
-      <p class="field"><b>1. Substrate</b> — InP or GaAs wafer grown as the base material</p>
-      <p class="field"><b>2. Epi layer</b> — grown by MOCVD on the substrate</p>
-      <p class="field"><b>3. Devices</b> — RF transistors patterned into the epi layer</p>
-      <p class="field"><b>4. Dice</b> — wafer cut into individual RF dies</p>
+      <p class="field"><b>1. Substrate</b> — InP or GaAs Wafer Grown as the Base Material</p>
+      <p class="field"><b>2. Epi Layer</b> — Grown by MOCVD on the Substrate</p>
+      <p class="field"><b>3. Devices</b> — RF Transistors Patterned Into the Epi Layer</p>
+      <p class="field"><b>4. Dice</b> — Wafer Cut Into Individual RF Dies</p>
     </div>
     <div>
-      <p class="field"><b>5. Wire bond</b> — the diced die connected to the leadframe with thin wires</p>
-      <p class="field"><b>6. Mould</b> — compound poured over the die and wires</p>
-      <p class="field"><b>7. Leads and pad</b> — leadframe leads and exposed thermal pad on the underside</p>
-      <p class="field"><b>8. Solder</b> — leads and pad soldered flat to the PCB, no balls, no substrate</p>
+      <p class="field"><b>5. Wire Bond</b> — The Diced Die Connected to the Leadframe with Thin Wires</p>
+      <p class="field"><b>6. Mould</b> — Compound Poured Over the Die and Wires</p>
+      <p class="field"><b>7. Leads and Pad</b> — Leadframe Leads and Exposed Thermal Pad on the Underside</p>
+      <p class="field"><b>8. Solder</b> — Leads and Pad Soldered Flat to the PCB, No Balls, No Substrate</p>
     </div>
   </div>
 </div><div class="sub r">RF Chip Applications — End Use</div><div class="row"><div class="step rf">
-  <span class="chip c-rf">RF application, global</span>
+  <span class="chip c-rf">RF Application, Global</span>
   <h4>Wi-Fi and Bluetooth</h4>
   
-  <p class="field"><b>Makes</b> — Connectivity RF front-end chips</p>
-  <p class="field"><b>End product</b> — Phones, laptops, routers, IoT devices</p>
-  <p class="field pos"><b>Position</b> — Largest — RF unit volume</p>
+  <p class="field"><b>Makes</b> — Connectivity RF Front-End Chips</p>
+  <p class="field"><b>End Product</b> — Phones, Laptops, Routers, IoT Devices</p>
+  <p class="field pos"><b>Position</b> — Largest — RF Unit Volume</p>
 </div><div class="step rf">
-  <span class="chip c-rf">RF application, global</span>
+  <span class="chip c-rf">RF Application, Global</span>
   <h4>Cellular Smartphone</h4>
   
-  <p class="field"><b>Makes</b> — Cellular RF front-end chips</p>
-  <p class="field"><b>End product</b> — Smartphones</p>
-  <p class="field pos"><b>Position</b> — #2 — RF unit volume</p>
+  <p class="field"><b>Makes</b> — Cellular RF Front-End Chips</p>
+  <p class="field"><b>End Product</b> — Smartphones</p>
+  <p class="field pos"><b>Position</b> — #2 — RF Unit Volume</p>
 </div><div class="step rf">
-  <span class="chip c-rf">RF application, global</span>
+  <span class="chip c-rf">RF Application, Global</span>
   <h4>Automotive Radar</h4>
   
-  <p class="field"><b>Makes</b> — GaN and SiGe radar chips</p>
-  <p class="field"><b>End product</b> — Advanced driver assistance systems</p>
-  <p class="field pos"><b>Position</b> — Growing — with ADAS adoption</p>
+  <p class="field"><b>Makes</b> — GaN and SiGe Radar Chips</p>
+  <p class="field"><b>End Product</b> — Advanced Driver Assistance Systems</p>
+  <p class="field pos"><b>Position</b> — Growing — With ADAS Adoption</p>
 </div><div class="step rf">
-  <span class="chip c-rf">RF application, global</span>
+  <span class="chip c-rf">RF Application, Global</span>
   <h4>Base Station Infrastructure</h4>
   
-  <p class="field"><b>Makes</b> — GaN power amplifiers</p>
-  <p class="field"><b>End product</b> — Cellular base stations, telecom infrastructure</p>
-  <p class="field pos"><b>Position</b> — Mature — high value, IDM-dominated</p>
+  <p class="field"><b>Makes</b> — GaN Power Amplifiers</p>
+  <p class="field"><b>End Product</b> — Cellular Base Stations, Telecom Infrastructure</p>
+  <p class="field pos"><b>Position</b> — Mature — High Value, IDM-Dominated</p>
 </div><div class="step rf">
-  <span class="chip c-rf">RF application, global</span>
+  <span class="chip c-rf">RF Application, Global</span>
   <h4>Defence and Radar</h4>
   
-  <p class="field"><b>Makes</b> — GaN and GaAs RF components</p>
-  <p class="field"><b>End product</b> — Military radar, electronic warfare systems</p>
-  <p class="field pos"><b>Position</b> — Mature — high margin, specification-driven</p>
+  <p class="field"><b>Makes</b> — GaN and GaAs RF Components</p>
+  <p class="field"><b>End Product</b> — Military Radar, Electronic Warfare Systems</p>
+  <p class="field pos"><b>Position</b> — Mature — High Margin, Specification-Driven</p>
 </div></div><div class="row"><div class="step rf">
-  <span class="chip c-rf">RF application, global</span>
+  <span class="chip c-rf">RF Application, Global</span>
   <h4>Satellite Communications</h4>
   
-  <p class="field"><b>Makes</b> — GaAs and GaN RF components</p>
-  <p class="field"><b>End product</b> — Satellite ground stations, LEO satellites</p>
-  <p class="field pos"><b>Position</b> — Growing — with LEO constellation buildout</p>
+  <p class="field"><b>Makes</b> — GaAs and GaN RF Components</p>
+  <p class="field"><b>End Product</b> — Satellite Ground Stations, LEO Satellites</p>
+  <p class="field pos"><b>Position</b> — Growing — With LEO Constellation Buildout</p>
 </div></div><div class="sub r">RF Front-End</div><div class="row"><div class="step rf">
-  <span class="chip c-rf">RF front-end maker, US</span>
+  <span class="chip c-rf">RF Front-End Maker, US</span>
   <h4>Skyworks</h4>
   
-  <p class="field"><b>Makes</b> — In-house GaAs power amplifiers and filters</p>
-  <p class="field"><b>End product</b> — Smartphone RF front-end</p>
-  <p class="field pos"><b>Position</b> — Leader — GaAs RF front-end</p>
+  <p class="field"><b>Makes</b> — In-House GaAs Power Amplifiers and Filters</p>
+  <p class="field"><b>End Product</b> — Smartphone RF Front-End</p>
+  <p class="field pos"><b>Position</b> — Leader — GaAs RF Front-End</p>
 </div><div class="step rf">
-  <span class="chip c-rf">RF front-end maker, US</span>
+  <span class="chip c-rf">RF Front-End Maker, US</span>
   <h4>Qorvo</h4>
   
-  <p class="field"><b>Makes</b> — In-house GaAs and GaN RF components</p>
-  <p class="field"><b>End product</b> — Smartphone and defence RF front-end</p>
-  <p class="field pos"><b>Position</b> — Leader — GaAs and GaN RF front-end</p>
+  <p class="field"><b>Makes</b> — In-House GaAs and GaN RF Components</p>
+  <p class="field"><b>End Product</b> — Smartphone and Defence RF Front-End</p>
+  <p class="field pos"><b>Position</b> — Leader — GaAs and GaN RF Front-End</p>
 </div><div class="step rf">
-  <span class="chip c-rf">RF filter maker, US</span>
+  <span class="chip c-rf">RF Filter Maker, US</span>
   <h4>Broadcom</h4>
   
-  <p class="field"><b>Makes</b> — FBAR filters</p>
-  <p class="field"><b>End product</b> — Smartphone RF front-end</p>
-  <p class="field pos"><b>Position</b> — Leader — FBAR filters</p>
+  <p class="field"><b>Makes</b> — FBAR Filters</p>
+  <p class="field"><b>End Product</b> — Smartphone RF Front-End</p>
+  <p class="field pos"><b>Position</b> — Leader — FBAR Filters</p>
 </div><div class="step rf">
-  <span class="chip c-rf">RF module maker, Japan</span>
+  <span class="chip c-rf">RF Module Maker, Japan</span>
   <h4>Murata</h4>
   
-  <p class="field"><b>Makes</b> — Filters and RF modules</p>
-  <p class="field"><b>End product</b> — Smartphone RF front-end modules</p>
-  <p class="field pos"><b>Position</b> — Leader — RF modules</p>
+  <p class="field"><b>Makes</b> — Filters and RF Modules</p>
+  <p class="field"><b>End Product</b> — Smartphone RF Front-End Modules</p>
+  <p class="field pos"><b>Position</b> — Leader — RF Modules</p>
 </div><div class="step rf">
-  <span class="chip c-rf">GaN RF maker, US</span>
+  <span class="chip c-rf">GaN RF Maker, US</span>
   <h4>MACOM</h4>
   
-  <p class="field"><b>Makes</b> — GaN RF components</p>
-  <p class="field"><b>End product</b> — Defence and base station RF</p>
+  <p class="field"><b>Makes</b> — GaN RF Components</p>
+  <p class="field"><b>End Product</b> — Defence and Base Station RF</p>
   <p class="field pos"><b>Position</b> — Major — GaN RF</p>
 </div></div><div class="sub r">GaN Power</div><div class="row"><div class="step rf">
-  <span class="chip c-rf">GaN power maker, US</span>
+  <span class="chip c-rf">GaN Power Maker, US</span>
   <h4>Navitas</h4>
   
-  <p class="field"><b>Makes</b> — GaN power devices</p>
-  <p class="field"><b>End product</b> — Fast chargers, data centre power</p>
-  <p class="field pos"><b>Position</b> — Challenger — GaN power</p>
+  <p class="field"><b>Makes</b> — GaN Power Devices</p>
+  <p class="field"><b>End Product</b> — Fast Chargers, Data Centre Power</p>
+  <p class="field pos"><b>Position</b> — Challenger — GaN Power</p>
 </div><div class="step rf">
-  <span class="chip c-rf">GaN power IDM, China</span>
+  <span class="chip c-rf">GaN Power IDM, China</span>
   <h4>Innoscience</h4>
   
-  <p class="field"><b>Makes</b> — GaN power devices</p>
-  <p class="field"><b>End product</b> — Consumer and industrial power</p>
-  <p class="field pos"><b>Position</b> — Leader — China GaN power</p>
+  <p class="field"><b>Makes</b> — GaN Power Devices</p>
+  <p class="field"><b>End Product</b> — Consumer and Industrial Power</p>
+  <p class="field pos"><b>Position</b> — Leader — China GaN Power</p>
 </div><div class="step rf">
-  <span class="chip c-rf">GaN power maker, Germany</span>
+  <span class="chip c-rf">GaN Power Maker, Germany</span>
   <h4>Infineon</h4>
   
-  <p class="field"><b>Makes</b> — GaN power devices</p>
-  <p class="field"><b>End product</b> — Data centre power, chargers, vehicles</p>
-  <p class="field pos"><b>Position</b> — Major — GaN power</p>
+  <p class="field"><b>Makes</b> — GaN Power Devices</p>
+  <p class="field"><b>End Product</b> — Data Centre Power, Chargers, Vehicles</p>
+  <p class="field pos"><b>Position</b> — Major — GaN Power</p>
 </div></div><div class="sub r">Compound-Semi Foundry</div><div class="row"><div class="step rf">
-  <span class="chip c-rf">GaAs foundry, Taiwan</span>
+  <span class="chip c-rf">GaAs Foundry, Taiwan</span>
   <h4>WIN Semiconductors</h4>
   
-  <p class="field"><b>Makes</b> — Fabricated GaAs wafers</p>
-  <p class="field"><b>End product</b> — RF front-end chips</p>
-  <p class="field pos"><b>Position</b> — Leader — GaAs foundry</p>
+  <p class="field"><b>Makes</b> — Fabricated GaAs Wafers</p>
+  <p class="field"><b>End Product</b> — RF Front-End Chips</p>
+  <p class="field pos"><b>Position</b> — Leader — GaAs Foundry</p>
 </div><div class="step rf">
-  <span class="chip c-rf">GaAs foundry, Taiwan</span>
+  <span class="chip c-rf">GaAs Foundry, Taiwan</span>
   <h4>AWSC</h4>
   
-  <p class="field"><b>Makes</b> — Fabricated GaAs wafers</p>
-  <p class="field"><b>End product</b> — RF front-end chips</p>
-  <p class="field pos"><b>Position</b> — Major — GaAs foundry</p>
+  <p class="field"><b>Makes</b> — Fabricated GaAs Wafers</p>
+  <p class="field"><b>End Product</b> — RF Front-End Chips</p>
+  <p class="field pos"><b>Position</b> — Major — GaAs Foundry</p>
 </div><div class="step rf">
-  <span class="chip c-rf">Compound-semi foundry, China</span>
+  <span class="chip c-rf">Compound-Semi Foundry, China</span>
   <h4>Sanan IC</h4>
   
-  <p class="field"><b>Makes</b> — GaAs, GaN and SiC wafers</p>
-  <p class="field"><b>End product</b> — RF and power chips</p>
-  <p class="field pos"><b>Position</b> — Leader — China compound-semi foundry</p>
+  <p class="field"><b>Makes</b> — GaAs, GaN and SiC Wafers</p>
+  <p class="field"><b>End Product</b> — RF and Power Chips</p>
+  <p class="field pos"><b>Position</b> — Leader — China Compound-Semi Foundry</p>
 </div><div class="step rf">
-  <span class="chip c-rf">GaN-on-Si foundry, Taiwan</span>
+  <span class="chip c-rf">GaN-on-Si Foundry, Taiwan</span>
   <h4>PSMC</h4>
   
-  <p class="field"><b>Makes</b> — GaN power wafers</p>
-  <p class="field"><b>End product</b> — Power chips</p>
-  <p class="field pos"><b>Position</b> — Challenger — GaN-on-Si foundry</p>
+  <p class="field"><b>Makes</b> — GaN Power Wafers</p>
+  <p class="field"><b>End Product</b> — Power Chips</p>
+  <p class="field pos"><b>Position</b> — Challenger — GaN-on-Si Foundry</p>
 </div><div class="step rf">
-  <span class="chip c-rf">GaAs and InP foundry, Taiwan</span>
+  <span class="chip c-rf">GaAs and InP Foundry, Taiwan</span>
   <h4>GCS Holdings</h4>
   
-  <p class="field"><b>Makes</b> — Fabricated GaAs and InP wafers</p>
-  <p class="field"><b>End product</b> — RF front-end chips, lasers and photonic devices</p>
-  <p class="field pos"><b>Position</b> — Major — GaAs and InP foundry</p>
+  <p class="field"><b>Makes</b> — Fabricated GaAs and InP Wafers</p>
+  <p class="field"><b>End Product</b> — RF Front-End Chips, Lasers and Photonic Devices</p>
+  <p class="field pos"><b>Position</b> — Major — GaAs and InP Foundry</p>
 </div></div><div class="sub r">GaAs Epi and Substrates — For RF Front-End</div><div class="row"><div class="step rf">
-  <span class="chip c-rf">GaAs epi maker, UK</span>
+  <span class="chip c-rf">GaAs Epi Maker, UK</span>
   <h4>IQE</h4>
   
-  <p class="field"><b>Makes</b> — GaAs epitaxial wafers</p>
-  <p class="field"><b>End product</b> — RF front-end chips</p>
-  <p class="field pos"><b>Position</b> — Leader — GaAs epi</p>
+  <p class="field"><b>Makes</b> — GaAs Epitaxial Wafers</p>
+  <p class="field"><b>End Product</b> — RF Front-End Chips</p>
+  <p class="field pos"><b>Position</b> — Leader — GaAs Epi</p>
 </div><div class="step rf">
-  <span class="chip c-rf">GaAs epi maker, Taiwan</span>
+  <span class="chip c-rf">GaAs Epi Maker, Taiwan</span>
   <h4>VPEC</h4>
   
-  <p class="field"><b>Makes</b> — GaAs epitaxial wafers</p>
-  <p class="field"><b>End product</b> — RF front-end chips</p>
-  <p class="field pos"><b>Position</b> — Major — GaAs epi</p>
+  <p class="field"><b>Makes</b> — GaAs Epitaxial Wafers</p>
+  <p class="field"><b>End Product</b> — RF Front-End Chips</p>
+  <p class="field pos"><b>Position</b> — Major — GaAs Epi</p>
 </div><div class="step rf">
-  <span class="chip c-rf">GaAs epi maker, Taiwan</span>
+  <span class="chip c-rf">GaAs Epi Maker, Taiwan</span>
   <h4>IntelliEPI</h4>
   
-  <p class="field"><b>Makes</b> — GaAs epitaxial wafers</p>
-  <p class="field"><b>End product</b> — RF front-end chips</p>
-  <p class="field pos"><b>Position</b> — Major — GaAs epi</p>
+  <p class="field"><b>Makes</b> — GaAs Epitaxial Wafers</p>
+  <p class="field"><b>End Product</b> — RF Front-End Chips</p>
+  <p class="field pos"><b>Position</b> — Major — GaAs Epi</p>
 </div><div class="step rf">
-  <span class="chip c-rf">GaAs substrate maker, Germany</span>
+  <span class="chip c-rf">GaAs Substrate Maker, Germany</span>
   <h4>Freiberger</h4>
   
-  <p class="field"><b>Makes</b> — GaAs substrates</p>
-  <p class="field"><b>End product</b> — RF chips</p>
-  <p class="field pos"><b>Position</b> — Leader — GaAs substrates</p>
+  <p class="field"><b>Makes</b> — GaAs Substrates</p>
+  <p class="field"><b>End Product</b> — RF Chips</p>
+  <p class="field pos"><b>Position</b> — Leader — GaAs Substrates</p>
 </div><div class="step rf">
-  <span class="chip c-rf">GaAs and Ge substrate maker, US</span>
+  <span class="chip c-rf">GaAs and Ge Substrate Maker, US</span>
   <h4>AXT</h4>
   
-  <p class="field"><b>Makes</b> — GaAs and germanium substrates</p>
-  <p class="field"><b>End product</b> — RF chips, solar cells</p>
-  <p class="field pos"><b>Position</b> — Major — GaAs substrates</p>
+  <p class="field"><b>Makes</b> — GaAs and Germanium Substrates</p>
+  <p class="field"><b>End Product</b> — RF Chips, Solar Cells</p>
+  <p class="field pos"><b>Position</b> — Major — GaAs Substrates</p>
 </div></div><div class="sub r">InP Epi and Substrates — For Lasers and Photonics</div><div class="row"><div class="step rf">
-  <span class="chip c-rf">InP epi maker, UK</span>
+  <span class="chip c-rf">InP Epi Maker, UK</span>
   <h4>IQE</h4>
   
-  <p class="field"><b>Makes</b> — InP epitaxial wafers</p>
-  <p class="field"><b>End product</b> — Laser diodes for optical modules</p>
-  <p class="field pos"><b>Position</b> — Leader — InP epi</p>
+  <p class="field"><b>Makes</b> — InP Epitaxial Wafers</p>
+  <p class="field"><b>End Product</b> — Laser Diodes for Optical Modules</p>
+  <p class="field pos"><b>Position</b> — Leader — InP Epi</p>
 </div><div class="step rf">
-  <span class="chip c-rf">InP substrate maker, Japan</span>
+  <span class="chip c-rf">InP Substrate Maker, Japan</span>
   <h4>Sumitomo Electric</h4>
   
-  <p class="field"><b>Makes</b> — InP substrates</p>
-  <p class="field"><b>End product</b> — Laser diodes for optical modules</p>
-  <p class="field pos"><b>Position</b> — Leader — InP substrates</p>
+  <p class="field"><b>Makes</b> — InP Substrates</p>
+  <p class="field"><b>End Product</b> — Laser Diodes for Optical Modules</p>
+  <p class="field pos"><b>Position</b> — Leader — InP Substrates</p>
 </div><div class="step rf">
-  <span class="chip c-rf">InP epi maker, Taiwan</span>
+  <span class="chip c-rf">InP Epi Maker, Taiwan</span>
   <h4>IntelliEPI</h4>
   
-  <p class="field"><b>Makes</b> — InP epitaxial wafers</p>
-  <p class="field"><b>End product</b> — Laser diodes</p>
-  <p class="field pos"><b>Position</b> — Major — InP epi</p>
+  <p class="field"><b>Makes</b> — InP Epitaxial Wafers</p>
+  <p class="field"><b>End Product</b> — Laser Diodes</p>
+  <p class="field pos"><b>Position</b> — Major — InP Epi</p>
 </div><div class="step rf">
-  <span class="chip c-rf">Laser epi maker, Taiwan</span>
+  <span class="chip c-rf">Laser Epi Maker, Taiwan</span>
   <h4>LandMark Optoelectronics</h4>
   
-  <p class="field"><b>Makes</b> — Laser epitaxial wafers</p>
-  <p class="field"><b>End product</b> — Laser diodes for optical modules</p>
-  <p class="field pos"><b>Position</b> — Leader — Taiwan laser epi</p>
+  <p class="field"><b>Makes</b> — Laser Epitaxial Wafers</p>
+  <p class="field"><b>End Product</b> — Laser Diodes for Optical Modules</p>
+  <p class="field pos"><b>Position</b> — Leader — Taiwan Laser Epi</p>
 </div><div class="step rf">
-  <span class="chip c-rf">InP substrate maker, US</span>
+  <span class="chip c-rf">InP Substrate Maker, US</span>
   <h4>AXT</h4>
   
-  <p class="field"><b>Makes</b> — InP substrates</p>
-  <p class="field"><b>End product</b> — Laser diodes</p>
-  <p class="field pos"><b>Position</b> — Major — InP substrates</p>
+  <p class="field"><b>Makes</b> — InP Substrates</p>
+  <p class="field"><b>End Product</b> — Laser Diodes</p>
+  <p class="field pos"><b>Position</b> — Major — InP Substrates</p>
 </div></div><div class="sub r">QFN and RF Assembly</div><div class="row"><div class="step rf">
   <span class="chip c-rf">OSAT, Taiwan</span>
   <h4>ASE</h4>
   
-  <p class="field"><b>Makes</b> — QFN and SiP assembly</p>
-  <p class="field"><b>End product</b> — Packaged RF chips</p>
-  <p class="field pos"><b>Position</b> — Leader — RF assembly</p>
+  <p class="field"><b>Makes</b> — QFN and SiP Assembly</p>
+  <p class="field"><b>End Product</b> — Packaged RF Chips</p>
+  <p class="field pos"><b>Position</b> — Leader — RF Assembly</p>
 </div><div class="step rf">
   <span class="chip c-rf">OSAT, US</span>
   <h4>Amkor</h4>
   
-  <p class="field"><b>Makes</b> — QFN and RF module assembly</p>
-  <p class="field"><b>End product</b> — Packaged RF chips</p>
-  <p class="field pos"><b>Position</b> — Major — RF assembly</p>
+  <p class="field"><b>Makes</b> — QFN and RF Module Assembly</p>
+  <p class="field"><b>End Product</b> — Packaged RF Chips</p>
+  <p class="field pos"><b>Position</b> — Major — RF Assembly</p>
 </div><div class="step rf">
   <span class="chip c-rf">OSAT, China</span>
   <h4>JCET</h4>
   
-  <p class="field"><b>Makes</b> — QFN assembly</p>
-  <p class="field"><b>End product</b> — Packaged RF chips</p>
-  <p class="field pos"><b>Position</b> — Major — China RF assembly</p>
+  <p class="field"><b>Makes</b> — QFN Assembly</p>
+  <p class="field"><b>End Product</b> — Packaged RF Chips</p>
+  <p class="field pos"><b>Position</b> — Major — China RF Assembly</p>
 </div></div><div class="sub r">RF SiP Module Makers</div><div class="row"><div class="step rf">
-  <span class="chip c-rf">RF SiP module maker, Taiwan (ASE group)</span>
+  <span class="chip c-rf">RF SiP Module Maker, Taiwan (ASE Group)</span>
   <h4>USI</h4>
   
-  <p class="field"><b>Makes</b> — Complete SiP modules</p>
-  <p class="field"><b>End product</b> — Smartphone and wearable RF</p>
-  <p class="field pos"><b>Position</b> — Major — SiP modules</p>
+  <p class="field"><b>Makes</b> — Complete SiP Modules</p>
+  <p class="field"><b>End Product</b> — Smartphone and Wearable RF</p>
+  <p class="field pos"><b>Position</b> — Major — SiP Modules</p>
 </div></div></div>
 </div>
 <div class="divider"></div>
@@ -1517,21 +1517,21 @@ body{margin:0;background:var(--paper);color:var(--ink);
     </defs>
 
     <!-- ===== LEFT: WAFER LEVEL (LASER) ===== -->
-    <text x="40" y="120" font-size="12" font-weight="700" fill="#4A555E" letter-spacing=".06em">WAFER LEVEL — LASER</text>
+    <text x="40" y="120" font-size="12" font-weight="700" fill="#14181C" letter-spacing=".06em">WAFER LEVEL — LASER</text>
     <rect x="40" y="232" width="420" height="58" fill="#F1F2F3" stroke="#CDD2D6"/>
-    <text x="250" y="266" font-size="13" text-anchor="middle" fill="#4A555E">InP substrate</text>
+    <text x="250" y="266" font-size="13" text-anchor="middle" fill="#14181C">InP Substrate</text>
     <rect x="40" y="204" width="420" height="28" fill="#E3F3EE" stroke="#8FC9B8"/>
-    <text x="250" y="223" font-size="12.5" text-anchor="middle" fill="#0E5C4E">Epi layer (MOCVD)</text>
+    <text x="250" y="223" font-size="12.5" text-anchor="middle" fill="#0E5C4E">Epi Layer (MOCVD)</text>
     <g fill="#FDF3E1" stroke="#D9B26A">
       <rect x="66" y="186" width="52" height="18"/><rect x="146" y="186" width="52" height="18"/>
       <rect x="226" y="186" width="52" height="18"/><rect x="306" y="186" width="52" height="18"/>
       <rect x="386" y="186" width="52" height="18"/>
     </g>
-    <text x="150" y="172" font-size="12" fill="#7A5100">Laser diodes patterned into the epi</text>
+    <text x="150" y="172" font-size="12" fill="#7A5100">Laser Diodes Patterned Into the Epi</text>
     <g stroke="#B03A2E" stroke-width="1.6" stroke-dasharray="5,4">
       <line x1="132" y1="150" x2="132" y2="296"/><line x1="372" y1="150" x2="372" y2="296"/>
     </g>
-    <text x="392" y="146" font-size="12" fill="#B03A2E">dice</text>
+    <text x="392" y="146" font-size="12" fill="#B03A2E">Dice</text>
     <g font-size="12" font-weight="700" fill="#fff" text-anchor="middle">
       <circle cx="22" cy="261" r="10" fill="#0E7C68"/><text x="22" y="265">1</text>
       <circle cx="22" cy="218" r="10" fill="#0E7C68"/><text x="22" y="222">2</text>
@@ -1541,20 +1541,20 @@ body{margin:0;background:var(--paper);color:var(--ink);
 
     <!-- ===== ARROW ===== -->
     <line x1="486" y1="236" x2="576" y2="236" stroke="#0E7C68" stroke-width="2" marker-end="url(#arwc)"/>
-    <text x="531" y="224" font-size="11" text-anchor="middle" fill="#0E7C68">laser die</text>
+    <text x="531" y="224" font-size="11" text-anchor="middle" fill="#0E7C68">Laser Die</text>
 
     <!-- ===== RIGHT: CPO PACKAGE ===== -->
-    <text x="600" y="120" font-size="12" font-weight="700" fill="#4A555E" letter-spacing=".06em">PACKAGE LEVEL — CPO CROSS-SECTION</text>
+    <text x="600" y="120" font-size="12" font-weight="700" fill="#14181C" letter-spacing=".06em">PACKAGE LEVEL — CPO CROSS-SECTION</text>
 
     <!-- external laser source, kept outside the package -->
     <rect x="600" y="140" width="112" height="26" fill="#FDF3E1" stroke="#D9B26A"/>
-    <text x="656" y="157" font-size="11" text-anchor="middle" fill="#7A5100">External laser (ELS)</text>
+    <text x="656" y="157" font-size="11" text-anchor="middle" fill="#7A5100">External Laser (ELS)</text>
     <path d="M 656 166 Q 656 200 660 222" fill="none" stroke="#D9B26A" stroke-width="1.6" stroke-dasharray="3,3"/>
-    <text x="668" y="196" font-size="10" fill="#7A5100">light in</text>
+    <text x="668" y="196" font-size="10" fill="#7A5100">Light in</text>
 
     <!-- PCB -->
     <rect x="600" y="292" width="500" height="40" fill="#EAEAEA" stroke="#C4C4C4"/>
-    <text x="850" y="317" font-size="13" text-anchor="middle" fill="#333">Switch board / PCB</text>
+    <text x="850" y="317" font-size="13" text-anchor="middle" fill="#333">Switch Board / PCB</text>
     <!-- BGA balls -->
     <g fill="#C9CED3">
       <circle cx="640" cy="289" r="4"/><circle cx="665" cy="289" r="4"/><circle cx="690" cy="289" r="4"/><circle cx="715" cy="289" r="4"/>
@@ -1565,24 +1565,24 @@ body{margin:0;background:var(--paper);color:var(--ink);
     </g>
     <!-- substrate -->
     <rect x="620" y="257" width="460" height="28" fill="#F0EEF7" stroke="#A797C9"/>
-    <text x="850" y="275" font-size="11.5" text-anchor="middle" fill="#4A3B7A">Package substrate</text>
+    <text x="850" y="275" font-size="11.5" text-anchor="middle" fill="#4A3B7A">Package Substrate</text>
     <!-- optical engines: EIC bottom, PIC top -->
     <g>
       <rect x="690" y="237" width="80" height="20" fill="#E6F1F6" stroke="#8FB3C9"/><text x="730" y="251" font-size="10.5" text-anchor="middle" fill="#1B4E7A">EIC</text>
-      <rect x="690" y="217" width="80" height="20" fill="#E3F3EE" stroke="#8FC9B8"/><text x="730" y="231" font-size="10.5" text-anchor="middle" fill="#0E5C4E">PIC + laser</text>
+      <rect x="690" y="217" width="80" height="20" fill="#E3F3EE" stroke="#8FC9B8"/><text x="730" y="231" font-size="10.5" text-anchor="middle" fill="#0E5C4E">PIC + Laser</text>
       <rect x="930" y="237" width="80" height="20" fill="#E6F1F6" stroke="#8FB3C9"/><text x="970" y="251" font-size="10.5" text-anchor="middle" fill="#1B4E7A">EIC</text>
-      <rect x="930" y="217" width="80" height="20" fill="#E3F3EE" stroke="#8FC9B8"/><text x="970" y="231" font-size="10.5" text-anchor="middle" fill="#0E5C4E">PIC + laser</text>
+      <rect x="930" y="217" width="80" height="20" fill="#E3F3EE" stroke="#8FC9B8"/><text x="970" y="231" font-size="10.5" text-anchor="middle" fill="#0E5C4E">PIC + Laser</text>
     </g>
-    <text x="730" y="209" font-size="10" text-anchor="middle" fill="#4A555E">optical engine</text>
-    <text x="970" y="209" font-size="10" text-anchor="middle" fill="#4A555E">optical engine</text>
+    <text x="730" y="209" font-size="10" text-anchor="middle" fill="#14181C">Optical Engine</text>
+    <text x="970" y="209" font-size="10" text-anchor="middle" fill="#14181C">Optical Engine</text>
     <!-- switch ASIC + lid -->
     <rect x="790" y="217" width="120" height="40" fill="#E8F4EF" stroke="#9FC9B5"/>
     <text x="850" y="241" font-size="12.5" text-anchor="middle" fill="#1F4D38">Switch ASIC</text>
     <rect x="780" y="205" width="140" height="12" fill="#B8BFC6" stroke="#8E979E"/>
-    <text x="828" y="200" font-size="10" fill="#4A555E">lid / coldplate</text>
+    <text x="828" y="200" font-size="10" fill="#14181C">Lid / Coldplate</text>
     <line x1="895" y1="200" x2="895" y2="165" stroke="#B03A2E" stroke-width="1.8" marker-end="url(#heatc)"/>
-    <text x="902" y="176" font-size="11" fill="#B03A2E">heat exits</text>
-    <text x="902" y="189" font-size="11" fill="#B03A2E">upward</text>
+    <text x="902" y="176" font-size="11" fill="#B03A2E">Heat Exits</text>
+    <text x="902" y="189" font-size="11" fill="#B03A2E">Upward</text>
     <!-- FAU + fiber to MPO -->
     <rect x="644" y="222" width="40" height="30" fill="#FDF6E6" stroke="#C99A1E"/>
     <text x="664" y="241" font-size="10.5" text-anchor="middle" fill="#7A5100">FAU</text>
@@ -1590,7 +1590,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
     <text x="1036" y="241" font-size="10.5" text-anchor="middle" fill="#7A5100">FAU</text>
     <line x1="644" y1="237" x2="604" y2="237" stroke="#C99A1E" stroke-width="2"/>
     <line x1="1056" y1="237" x2="1096" y2="237" stroke="#C99A1E" stroke-width="2"/>
-    <text x="1060" y="228" font-size="10" fill="#7A5100">fibre → MPO</text>
+    <text x="1056" y="228" font-size="10" fill="#7A5100">Fibre → MPO</text>
 
     <!-- badges right -->
     <g font-size="12" font-weight="700" fill="#fff" text-anchor="middle">
@@ -1603,354 +1603,354 @@ body{margin:0;background:var(--paper);color:var(--ink);
 
   <div class="threerail" style="grid-template-columns:1fr 1fr;margin-top:14px">
     <div>
-      <p class="field"><b>1. Substrate</b> — InP wafer grown as the base material</p>
-      <p class="field"><b>2. Epi layer</b> — grown by MOCVD on the InP substrate</p>
-      <p class="field"><b>3. Laser device</b> — laser diode structure patterned into the epi layer</p>
-      <p class="field"><b>4. Dice</b> — wafer cut into individual laser dies</p>
+      <p class="field"><b>1. Substrate</b> — InP Wafer Grown as the Base Material</p>
+      <p class="field"><b>2. Epi Layer</b> — Grown by MOCVD on the InP Substrate</p>
+      <p class="field"><b>3. Laser Device</b> — Laser Diode Structure Patterned Into the Epi Layer</p>
+      <p class="field"><b>4. Dice</b> — Wafer Cut Into Individual Laser Dies</p>
     </div>
     <div>
-      <p class="field"><b>5. Optical engine</b> — photonic IC (PIC) stacked on electronic IC (EIC); the laser sits with the PIC, or stays outside as an external laser source</p>
-      <p class="field"><b>6. Placement</b> — optical engines placed beside the switch ASIC on one substrate; lid and coldplate over the ASIC</p>
-      <p class="field"><b>7. Fibre attach</b> — FAU aligns the fibre to the PIC; fibre exits the package to an MPO connector</p>
-      <p class="field"><b>8. Finish</b> — substrate mounted to the switch board on BGA balls</p>
+      <p class="field"><b>5. Optical Engine</b> — Photonic IC (PIC) Stacked on Electronic IC (EIC); The Laser Sits with the PIC, or Stays Outside as an External Laser Source</p>
+      <p class="field"><b>6. Placement</b> — Optical Engines Placed Beside the Switch ASIC on One Substrate; Lid and Coldplate Over the ASIC</p>
+      <p class="field"><b>7. Fibre Attach</b> — FAU Aligns the Fibre to the PIC; Fibre Exits the Package to an MPO Connector</p>
+      <p class="field"><b>8. Finish</b> — Substrate Mounted to the Switch Board on BGA Balls</p>
     </div>
   </div>
 </div><div class="sub c">Switch ASIC and CPO Products</div><div class="row"><div class="step pkgC">
-  <span class="chip c-pkgC">Switch ASIC and CPO designer, US</span>
+  <span class="chip c-pkgC">Switch ASIC and CPO Designer, US</span>
   <h4>Broadcom</h4>
   
-  <p class="field"><b>Makes</b> — Tomahawk 6 Davisson switch silicon</p>
-  <p class="field"><b>End product</b> — Data centre switches</p>
-  <p class="field pos"><b>Position</b> — Leader — merchant switch ASICs</p>
+  <p class="field"><b>Makes</b> — Tomahawk 6 Davisson Switch Silicon</p>
+  <p class="field"><b>End Product</b> — Data Centre Switches</p>
+  <p class="field pos"><b>Position</b> — Leader — Merchant Switch ASICs</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Switch ASIC and CPO designer, US</span>
+  <span class="chip c-pkgC">Switch ASIC and CPO Designer, US</span>
   <h4>NVIDIA</h4>
   
-  <p class="field"><b>Makes</b> — Spectrum-X, Quantum-X photonics</p>
-  <p class="field"><b>End product</b> — NVIDIA AI networking</p>
-  <p class="field pos"><b>Position</b> — Challenger — CPO switches</p>
+  <p class="field"><b>Makes</b> — Spectrum-X, Quantum-X Photonics</p>
+  <p class="field"><b>End Product</b> — NVIDIA AI Networking</p>
+  <p class="field pos"><b>Position</b> — Challenger — CPO Switches</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Switch ASIC and optical DSP designer, US</span>
+  <span class="chip c-pkgC">Switch ASIC and Optical DSP Designer, US</span>
   <h4>Marvell</h4>
   
-  <p class="field"><b>Makes</b> — Teralynx switch silicon, optical DSPs</p>
-  <p class="field"><b>End product</b> — Data centre switches, optical modules</p>
-  <p class="field pos"><b>Position</b> — #2 — merchant switch ASICs</p>
+  <p class="field"><b>Makes</b> — Teralynx Switch Silicon, Optical DSPs</p>
+  <p class="field"><b>End Product</b> — Data Centre Switches, Optical Modules</p>
+  <p class="field pos"><b>Position</b> — #2 — Merchant Switch ASICs</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Switch ASIC and CPO designer, US</span>
+  <span class="chip c-pkgC">Switch ASIC and CPO Designer, US</span>
   <h4>Cisco</h4>
   
   <p class="field"><b>Makes</b> — Silicon One CPO</p>
-  <p class="field"><b>End product</b> — Cisco switches</p>
-  <p class="field pos"><b>Position</b> — Major — networking, entering CPO</p>
+  <p class="field"><b>End Product</b> — Cisco Switches</p>
+  <p class="field pos"><b>Position</b> — Major — Networking, Entering CPO</p>
 </div></div><div class="sub c">Photonic IC — Design and Foundry</div><div class="row"><div class="step pkgC">
-  <span class="chip c-pkgC">Photonic IC packaging, Taiwan</span>
+  <span class="chip c-pkgC">Photonic IC Packaging, Taiwan</span>
   <h4>TSMC</h4>
   
-  <p class="field"><b>Makes</b> — PIC-on-EIC stacking via SoIC and CoWoS</p>
-  <p class="field"><b>End product</b> — CPO switch packages</p>
-  <p class="field pos"><b>Position</b> — Sole source — COUPE photonics packaging</p>
+  <p class="field"><b>Makes</b> — PIC-on-EIC Stacking via SoIC and CoWoS</p>
+  <p class="field"><b>End Product</b> — CPO Switch Packages</p>
+  <p class="field pos"><b>Position</b> — Sole Source — COUPE Photonics Packaging</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Photonic IC foundry, US</span>
+  <span class="chip c-pkgC">Photonic IC Foundry, US</span>
   <h4>GlobalFoundries</h4>
   
-  <p class="field"><b>Makes</b> — Fotonix silicon photonics process</p>
-  <p class="field"><b>End product</b> — Photonic ICs</p>
-  <p class="field pos"><b>Position</b> — Major — silicon photonics foundry</p>
+  <p class="field"><b>Makes</b> — Fotonix Silicon Photonics Process</p>
+  <p class="field"><b>End Product</b> — Photonic ICs</p>
+  <p class="field pos"><b>Position</b> — Major — Silicon Photonics Foundry</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Photonic IC foundry, Israel</span>
+  <span class="chip c-pkgC">Photonic IC Foundry, Israel</span>
   <h4>Tower Semiconductor</h4>
   
-  <p class="field"><b>Makes</b> — Silicon photonics wafers</p>
-  <p class="field"><b>End product</b> — Photonic ICs</p>
-  <p class="field pos"><b>Position</b> — Leader — independent silicon photonics foundry</p>
+  <p class="field"><b>Makes</b> — Silicon Photonics Wafers</p>
+  <p class="field"><b>End Product</b> — Photonic ICs</p>
+  <p class="field pos"><b>Position</b> — Leader — Independent Silicon Photonics Foundry</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Optical I/O chiplet maker, US</span>
+  <span class="chip c-pkgC">Optical I/O Chiplet Maker, US</span>
   <h4>Ayar Labs</h4>
   
-  <p class="field"><b>Makes</b> — Optical I/O chiplets</p>
-  <p class="field"><b>End product</b> — AI accelerator optical interconnect</p>
-  <p class="field pos"><b>Position</b> — Niche — optical I/O chiplets</p>
+  <p class="field"><b>Makes</b> — Optical I/O Chiplets</p>
+  <p class="field"><b>End Product</b> — AI Accelerator Optical Interconnect</p>
+  <p class="field pos"><b>Position</b> — Niche — Optical I/O Chiplets</p>
 </div></div><div class="sub c">Electronic IC — Drivers, TIAs, DSP</div><div class="row"><div class="step pkgC">
-  <span class="chip c-pkgC">Electronic IC maker, US</span>
+  <span class="chip c-pkgC">Electronic IC Maker, US</span>
   <h4>Broadcom</h4>
   
-  <p class="field"><b>Makes</b> — Drivers and DSP for optical engines</p>
-  <p class="field"><b>End product</b> — CPO optical engines</p>
-  <p class="field pos"><b>Position</b> — Leader — optical EIC</p>
+  <p class="field"><b>Makes</b> — Drivers and DSP for Optical Engines</p>
+  <p class="field"><b>End Product</b> — CPO Optical Engines</p>
+  <p class="field pos"><b>Position</b> — Leader — Optical EIC</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Electronic IC maker, US</span>
+  <span class="chip c-pkgC">Electronic IC Maker, US</span>
   <h4>Marvell</h4>
   
-  <p class="field"><b>Makes</b> — Drivers and DSP for optical engines</p>
-  <p class="field"><b>End product</b> — CPO optical engines and pluggable modules</p>
-  <p class="field pos"><b>Position</b> — #2 — optical EIC</p>
+  <p class="field"><b>Makes</b> — Drivers and DSP for Optical Engines</p>
+  <p class="field"><b>End Product</b> — CPO Optical Engines and Pluggable Modules</p>
+  <p class="field pos"><b>Position</b> — #2 — Optical EIC</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">TIA and driver maker, US</span>
+  <span class="chip c-pkgC">TIA and Driver Maker, US</span>
   <h4>MACOM</h4>
   
-  <p class="field"><b>Makes</b> — Transimpedance amplifiers, drivers</p>
-  <p class="field"><b>End product</b> — Optical modules and CPO engines</p>
-  <p class="field pos"><b>Position</b> — Major — TIAs and drivers</p>
+  <p class="field"><b>Makes</b> — Transimpedance Amplifiers, Drivers</p>
+  <p class="field"><b>End Product</b> — Optical Modules and CPO Engines</p>
+  <p class="field pos"><b>Position</b> — Major — TIAs and Drivers</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">TIA and driver maker, US</span>
+  <span class="chip c-pkgC">TIA and Driver Maker, US</span>
   <h4>Semtech</h4>
   
-  <p class="field"><b>Makes</b> — Transimpedance amplifiers, drivers</p>
-  <p class="field"><b>End product</b> — Optical modules</p>
-  <p class="field pos"><b>Position</b> — Major — TIAs and drivers</p>
+  <p class="field"><b>Makes</b> — Transimpedance Amplifiers, Drivers</p>
+  <p class="field"><b>End Product</b> — Optical Modules</p>
+  <p class="field pos"><b>Position</b> — Major — TIAs and Drivers</p>
 </div></div><div class="sub c">Lasers and External Laser Source</div><div class="row"><div class="step pkgC">
-  <span class="chip c-pkgC">Laser and ELS maker, US</span>
+  <span class="chip c-pkgC">Laser and ELS Maker, US</span>
   <h4>Coherent</h4>
   
-  <p class="field"><b>Makes</b> — CW lasers, external laser sources</p>
-  <p class="field"><b>End product</b> — CPO and pluggable optical modules</p>
-  <p class="field pos"><b>Position</b> — Leader — datacom lasers</p>
+  <p class="field"><b>Makes</b> — CW Lasers, External Laser Sources</p>
+  <p class="field"><b>End Product</b> — CPO and Pluggable Optical Modules</p>
+  <p class="field pos"><b>Position</b> — Leader — Datacom Lasers</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Laser and ELS maker, US</span>
+  <span class="chip c-pkgC">Laser and ELS Maker, US</span>
   <h4>Lumentum</h4>
   
-  <p class="field"><b>Makes</b> — CW lasers, external laser sources, EML</p>
-  <p class="field"><b>End product</b> — CPO and pluggable optical modules</p>
-  <p class="field pos"><b>Position</b> — Leader — datacom lasers</p>
+  <p class="field"><b>Makes</b> — CW Lasers, External Laser Sources, EML</p>
+  <p class="field"><b>End Product</b> — CPO and Pluggable Optical Modules</p>
+  <p class="field pos"><b>Position</b> — Leader — Datacom Lasers</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Laser array maker, Sweden/UK</span>
+  <span class="chip c-pkgC">Laser Array Maker, Sweden/UK</span>
   <h4>Sivers Photonics</h4>
   
-  <p class="field"><b>Makes</b> — Laser diode arrays</p>
-  <p class="field"><b>End product</b> — Optical modules</p>
-  <p class="field pos"><b>Position</b> — Niche — laser arrays</p>
+  <p class="field"><b>Makes</b> — Laser Diode Arrays</p>
+  <p class="field"><b>End Product</b> — Optical Modules</p>
+  <p class="field pos"><b>Position</b> — Niche — Laser Arrays</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Laser diode maker, Taiwan</span>
+  <span class="chip c-pkgC">Laser Diode Maker, Taiwan</span>
   <h4>LuxNet</h4>
   
-  <p class="field"><b>Makes</b> — Laser diodes</p>
-  <p class="field"><b>End product</b> — Optical modules</p>
-  <p class="field pos"><b>Position</b> — Major — Taiwan laser diodes</p>
+  <p class="field"><b>Makes</b> — Laser Diodes</p>
+  <p class="field"><b>End Product</b> — Optical Modules</p>
+  <p class="field pos"><b>Position</b> — Major — Taiwan Laser Diodes</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Laser and module maker, US</span>
+  <span class="chip c-pkgC">Laser and Module Maker, US</span>
   <h4>Applied Optoelectronics</h4>
   <p class="en3">Vertically integrated, US</p>
-  <p class="field"><b>Makes</b> — Lasers grown in-house, plus finished optical modules</p>
-  <p class="field"><b>End product</b> — Data centre optical links and cable television networks</p>
-  <p class="field pos"><b>Position</b> — Major — lasers and optical modules</p>
+  <p class="field"><b>Makes</b> — Lasers Grown In-House, Plus Finished Optical Modules</p>
+  <p class="field"><b>End Product</b> — Data Centre Optical Links and Cable Television Networks</p>
+  <p class="field pos"><b>Position</b> — Major — Lasers and Optical Modules</p>
 </div></div><div class="sub c">Fibre and Connectors</div><div class="row"><div class="step pkgC">
-  <span class="chip c-pkgC">Fibre and connector maker, US</span>
+  <span class="chip c-pkgC">Fibre and Connector Maker, US</span>
   <h4>Corning</h4>
   
-  <p class="field"><b>Makes</b> — Optical fibre</p>
-  <p class="field"><b>End product</b> — Data centre interconnect</p>
-  <p class="field pos"><b>Position</b> — Leader — optical fibre</p>
+  <p class="field"><b>Makes</b> — Optical Fibre</p>
+  <p class="field"><b>End Product</b> — Data Centre Interconnect</p>
+  <p class="field pos"><b>Position</b> — Leader — Optical Fibre</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Connector maker, Japan</span>
+  <span class="chip c-pkgC">Connector Maker, Japan</span>
   <h4>Senko</h4>
   
-  <p class="field"><b>Makes</b> — MPO connectors</p>
-  <p class="field"><b>End product</b> — Data centre interconnect</p>
-  <p class="field pos"><b>Position</b> — Leader — MPO connectors</p>
+  <p class="field"><b>Makes</b> — MPO Connectors</p>
+  <p class="field"><b>End Product</b> — Data Centre Interconnect</p>
+  <p class="field pos"><b>Position</b> — Leader — MPO Connectors</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Connector maker, US</span>
+  <span class="chip c-pkgC">Connector Maker, US</span>
   <h4>US Conec</h4>
   
-  <p class="field"><b>Makes</b> — MPO and MMC connectors</p>
-  <p class="field"><b>End product</b> — Data centre interconnect</p>
-  <p class="field pos"><b>Position</b> — Leader — MPO connectors</p>
+  <p class="field"><b>Makes</b> — MPO and MMC Connectors</p>
+  <p class="field"><b>End Product</b> — Data Centre Interconnect</p>
+  <p class="field pos"><b>Position</b> — Leader — MPO Connectors</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Fibre and connector maker, Japan</span>
+  <span class="chip c-pkgC">Fibre and Connector Maker, Japan</span>
   <h4>Fujikura</h4>
   
-  <p class="field"><b>Makes</b> — Optical fibre, connectors</p>
-  <p class="field"><b>End product</b> — Data centre interconnect</p>
-  <p class="field pos"><b>Position</b> — Major — fibre and connectors</p>
+  <p class="field"><b>Makes</b> — Optical Fibre, Connectors</p>
+  <p class="field"><b>End Product</b> — Data Centre Interconnect</p>
+  <p class="field pos"><b>Position</b> — Major — Fibre and Connectors</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Fibre maker, Japan</span>
+  <span class="chip c-pkgC">Fibre Maker, Japan</span>
   <h4>Sumitomo Electric</h4>
   
-  <p class="field"><b>Makes</b> — Optical fibre</p>
-  <p class="field"><b>End product</b> — Data centre interconnect</p>
-  <p class="field pos"><b>Position</b> — Major — optical fibre</p>
+  <p class="field"><b>Makes</b> — Optical Fibre</p>
+  <p class="field"><b>End Product</b> — Data Centre Interconnect</p>
+  <p class="field pos"><b>Position</b> — Major — Optical Fibre</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Passive optical components, Taiwan</span>
+  <span class="chip c-pkgC">Passive Optical Components, Taiwan</span>
   <h4>Browave</h4>
   
-  <p class="field"><b>Makes</b> — WDM filters, couplers and passive optical components</p>
-  <p class="field"><b>End product</b> — Optical transport equipment and transceiver modules</p>
-  <p class="field pos"><b>Position</b> — Major — Taiwan passive optical components</p>
+  <p class="field"><b>Makes</b> — WDM Filters, Couplers and Passive Optical Components</p>
+  <p class="field"><b>End Product</b> — Optical Transport Equipment and Transceiver Modules</p>
+  <p class="field pos"><b>Position</b> — Major — Taiwan Passive Optical Components</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Optical connectors, Taiwan</span>
+  <span class="chip c-pkgC">Optical Connectors, Taiwan</span>
   <h4>EZconn</h4>
   <p class="en3">Connectors and components, Taiwan</p>
-  <p class="field"><b>Makes</b> — Optical connectors, transceiver components and cable assemblies</p>
-  <p class="field"><b>End product</b> — Data centre and access network equipment</p>
-  <p class="field pos"><b>Position</b> — Major — Taiwan optical connectors and assemblies</p>
+  <p class="field"><b>Makes</b> — Optical Connectors, Transceiver Components and Cable Assemblies</p>
+  <p class="field"><b>End Product</b> — Data Centre and Access Network Equipment</p>
+  <p class="field pos"><b>Position</b> — Major — Taiwan Optical Connectors and Assemblies</p>
 </div></div><div class="sub c">Fibre Array Units</div><div class="row"><div class="step pkgC">
-  <span class="chip c-pkgC">FAU maker, Japan</span>
+  <span class="chip c-pkgC">FAU Maker, Japan</span>
   <h4>Orbray</h4>
   
-  <p class="field"><b>Makes</b> — Fibre array units</p>
-  <p class="field"><b>End product</b> — CPO switch packages</p>
-  <p class="field pos"><b>Position</b> — Leader — fibre array units</p>
+  <p class="field"><b>Makes</b> — Fibre Array Units</p>
+  <p class="field"><b>End Product</b> — CPO Switch Packages</p>
+  <p class="field pos"><b>Position</b> — Leader — Fibre Array Units</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">FAU maker, Taiwan</span>
+  <span class="chip c-pkgC">FAU Maker, Taiwan</span>
   <h4>ACON Optics</h4>
   
-  <p class="field"><b>Makes</b> — Fibre array units</p>
-  <p class="field"><b>End product</b> — CPO switch packages</p>
-  <p class="field pos"><b>Position</b> — Challenger — fibre array units</p>
+  <p class="field"><b>Makes</b> — Fibre Array Units</p>
+  <p class="field"><b>End Product</b> — CPO Switch Packages</p>
+  <p class="field pos"><b>Position</b> — Challenger — Fibre Array Units</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">FAU maker, US</span>
+  <span class="chip c-pkgC">FAU Maker, US</span>
   <h4>Corning</h4>
   
-  <p class="field"><b>Makes</b> — Fibre array units</p>
-  <p class="field"><b>End product</b> — CPO switch packages</p>
-  <p class="field pos"><b>Position</b> — Major — fibre array units</p>
+  <p class="field"><b>Makes</b> — Fibre Array Units</p>
+  <p class="field"><b>End Product</b> — CPO Switch Packages</p>
+  <p class="field pos"><b>Position</b> — Major — Fibre Array Units</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">FAU maker, Japan</span>
+  <span class="chip c-pkgC">FAU Maker, Japan</span>
   <h4>Senko</h4>
   
-  <p class="field"><b>Makes</b> — Fibre array units</p>
-  <p class="field"><b>End product</b> — CPO switch packages</p>
-  <p class="field pos"><b>Position</b> — Major — fibre array units</p>
+  <p class="field"><b>Makes</b> — Fibre Array Units</p>
+  <p class="field"><b>End Product</b> — CPO Switch Packages</p>
+  <p class="field pos"><b>Position</b> — Major — Fibre Array Units</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">FAU maker, Japan</span>
+  <span class="chip c-pkgC">FAU Maker, Japan</span>
   <h4>Fujikura</h4>
   
-  <p class="field"><b>Makes</b> — Fibre array units</p>
-  <p class="field"><b>End product</b> — CPO switch packages</p>
-  <p class="field pos"><b>Position</b> — Major — fibre array units</p>
+  <p class="field"><b>Makes</b> — Fibre Array Units</p>
+  <p class="field"><b>End Product</b> — CPO Switch Packages</p>
+  <p class="field pos"><b>Position</b> — Major — Fibre Array Units</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Fibre array maker, Taiwan</span>
+  <span class="chip c-pkgC">Fibre Array Maker, Taiwan</span>
   <h4>FOCI Fibre Optic</h4>
   <p class="en3">FAU and connectivity, Taiwan</p>
-  <p class="field"><b>Makes</b> — Fibre array units and optical connectivity for packaged devices</p>
-  <p class="field"><b>End product</b> — Fibre attach for CPO packages and optical engines</p>
-  <p class="field pos"><b>Position</b> — Major — fibre array units</p>
+  <p class="field"><b>Makes</b> — Fibre Array Units and Optical Connectivity for Packaged Devices</p>
+  <p class="field"><b>End Product</b> — Fibre Attach for CPO Packages and Optical Engines</p>
+  <p class="field pos"><b>Position</b> — Major — Fibre Array Units</p>
 </div></div><div class="sub c">Substrate, Assembly and Test</div><div class="row"><div class="step pkgC">
-  <span class="chip c-pkgC">Photonics packaging, Taiwan</span>
+  <span class="chip c-pkgC">Photonics Packaging, Taiwan</span>
   <h4>ASE</h4>
   
-  <p class="field"><b>Makes</b> — Optical engine assembly</p>
-  <p class="field"><b>End product</b> — CPO switch packages</p>
-  <p class="field pos"><b>Position</b> — Leader — OSAT, entering photonics</p>
+  <p class="field"><b>Makes</b> — Optical Engine Assembly</p>
+  <p class="field"><b>End Product</b> — CPO Switch Packages</p>
+  <p class="field pos"><b>Position</b> — Leader — OSAT, Entering Photonics</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Photonics packaging, US</span>
+  <span class="chip c-pkgC">Photonics Packaging, US</span>
   <h4>Amkor</h4>
   
-  <p class="field"><b>Makes</b> — Photonics packaging</p>
-  <p class="field"><b>End product</b> — CPO switch packages</p>
-  <p class="field pos"><b>Position</b> — Major — OSAT, entering photonics</p>
+  <p class="field"><b>Makes</b> — Photonics Packaging</p>
+  <p class="field"><b>End Product</b> — CPO Switch Packages</p>
+  <p class="field pos"><b>Position</b> — Major — OSAT, Entering Photonics</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Substrate maker, Japan</span>
+  <span class="chip c-pkgC">Substrate Maker, Japan</span>
   <h4>Ibiden</h4>
   
-  <p class="field"><b>Makes</b> — Photonics package substrate</p>
-  <p class="field"><b>End product</b> — CPO switch packages</p>
-  <p class="field pos"><b>Position</b> — Leader — package substrate</p>
+  <p class="field"><b>Makes</b> — Photonics Package Substrate</p>
+  <p class="field"><b>End Product</b> — CPO Switch Packages</p>
+  <p class="field pos"><b>Position</b> — Leader — Package Substrate</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Optical assembly tool maker, Germany</span>
+  <span class="chip c-pkgC">Optical Assembly Tool Maker, Germany</span>
   <h4>ficonTEC</h4>
   
-  <p class="field"><b>Makes</b> — Optical alignment and assembly tools</p>
-  <p class="field"><b>End product</b> — CPO and transceiver assembly lines</p>
-  <p class="field pos"><b>Position</b> — Leader — optical assembly tools</p>
+  <p class="field"><b>Makes</b> — Optical Alignment and Assembly Tools</p>
+  <p class="field"><b>End Product</b> — CPO and Transceiver Assembly Lines</p>
+  <p class="field pos"><b>Position</b> — Leader — Optical Assembly Tools</p>
 </div></div><div class="row"><div class="step pkgC">
-  <span class="chip c-pkgC">Optical test tool maker, Taiwan</span>
+  <span class="chip c-pkgC">Optical Test Tool Maker, Taiwan</span>
   <h4>Chroma</h4>
   
-  <p class="field"><b>Makes</b> — Optical test equipment</p>
-  <p class="field"><b>End product</b> — CPO and transceiver test</p>
-  <p class="field pos"><b>Position</b> — Major — optical test equipment</p>
+  <p class="field"><b>Makes</b> — Optical Test Equipment</p>
+  <p class="field"><b>End Product</b> — CPO and Transceiver Test</p>
+  <p class="field pos"><b>Position</b> — Major — Optical Test Equipment</p>
 </div></div><div class="sub c">Pluggable Transceivers</div><div class="row"><div class="step pkgC">
-  <span class="chip c-pkgC">Optical module maker, China</span>
+  <span class="chip c-pkgC">Optical Module Maker, China</span>
   <h4>Innolight</h4>
   
-  <p class="field"><b>Makes</b> — 800G and 1.6T pluggable modules</p>
-  <p class="field"><b>End product</b> — Data centre switches</p>
-  <p class="field pos"><b>Position</b> — Leader — pluggable optical modules</p>
+  <p class="field"><b>Makes</b> — 800G and 1.6T Pluggable Modules</p>
+  <p class="field"><b>End Product</b> — Data Centre Switches</p>
+  <p class="field pos"><b>Position</b> — Leader — Pluggable Optical Modules</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Optical module maker, China</span>
+  <span class="chip c-pkgC">Optical Module Maker, China</span>
   <h4>Eoptolink</h4>
   
-  <p class="field"><b>Makes</b> — 800G and 1.6T pluggable modules</p>
-  <p class="field"><b>End product</b> — Data centre switches</p>
-  <p class="field pos"><b>Position</b> — Major — pluggable optical modules</p>
+  <p class="field"><b>Makes</b> — 800G and 1.6T Pluggable Modules</p>
+  <p class="field"><b>End Product</b> — Data Centre Switches</p>
+  <p class="field pos"><b>Position</b> — Major — Pluggable Optical Modules</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Optical module maker, US</span>
+  <span class="chip c-pkgC">Optical Module Maker, US</span>
   <h4>Coherent</h4>
   
-  <p class="field"><b>Makes</b> — Pluggable modules</p>
-  <p class="field"><b>End product</b> — Data centre switches</p>
-  <p class="field pos"><b>Position</b> — Major — pluggable optical modules</p>
+  <p class="field"><b>Makes</b> — Pluggable Modules</p>
+  <p class="field"><b>End Product</b> — Data Centre Switches</p>
+  <p class="field pos"><b>Position</b> — Major — Pluggable Optical Modules</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Optical module maker, US</span>
+  <span class="chip c-pkgC">Optical Module Maker, US</span>
   <h4>Lumentum</h4>
   
-  <p class="field"><b>Makes</b> — Pluggable modules</p>
-  <p class="field"><b>End product</b> — Data centre switches</p>
-  <p class="field pos"><b>Position</b> — Major — pluggable optical modules</p>
+  <p class="field"><b>Makes</b> — Pluggable Modules</p>
+  <p class="field"><b>End Product</b> — Data Centre Switches</p>
+  <p class="field pos"><b>Position</b> — Major — Pluggable Optical Modules</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Optical module maker, China</span>
+  <span class="chip c-pkgC">Optical Module Maker, China</span>
   <h4>Accelink</h4>
   
-  <p class="field"><b>Makes</b> — Pluggable modules</p>
-  <p class="field"><b>End product</b> — Data centre switches</p>
-  <p class="field pos"><b>Position</b> — Major — China optical modules</p>
+  <p class="field"><b>Makes</b> — Pluggable Modules</p>
+  <p class="field"><b>End Product</b> — Data Centre Switches</p>
+  <p class="field pos"><b>Position</b> — Major — China Optical Modules</p>
 </div></div><div class="row"><div class="step pkgC">
-  <span class="chip c-pkgC">Optical PCB maker, Taiwan</span>
+  <span class="chip c-pkgC">Optical PCB Maker, Taiwan</span>
   <h4>Zhen Ding</h4>
   
-  <p class="field"><b>Makes</b> — mSAP optical PCB</p>
-  <p class="field"><b>End product</b> — Pluggable optical modules</p>
-  <p class="field pos"><b>Position</b> — Leader — optical PCB</p>
+  <p class="field"><b>Makes</b> — mSAP Optical PCB</p>
+  <p class="field"><b>End Product</b> — Pluggable Optical Modules</p>
+  <p class="field pos"><b>Position</b> — Leader — Optical PCB</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Transceiver maker, US</span>
+  <span class="chip c-pkgC">Transceiver Maker, US</span>
   <h4>Applied Optoelectronics</h4>
   
-  <p class="field"><b>Makes</b> — 400G and 800G pluggable transceivers</p>
-  <p class="field"><b>End product</b> — Hyperscaler data centre links</p>
-  <p class="field pos"><b>Position</b> — Major — pluggable transceivers, vertically integrated from the laser up</p>
+  <p class="field"><b>Makes</b> — 400G and 800G Pluggable Transceivers</p>
+  <p class="field"><b>End Product</b> — Hyperscaler Data Centre Links</p>
+  <p class="field pos"><b>Position</b> — Major — Pluggable Transceivers, Vertically Integrated From the Laser Up</p>
 </div></div><div class="sub c">Switch Systems and ODMs</div><div class="row"><div class="step pkgC">
-  <span class="chip c-pkgC">Switch ASIC and system designer, US</span>
+  <span class="chip c-pkgC">Switch ASIC and System Designer, US</span>
   <h4>NVIDIA</h4>
   
-  <p class="field"><b>Makes</b> — CPO switch ASIC and system design</p>
-  <p class="field"><b>End product</b> — Data centre networking</p>
-  <p class="field pos"><b>Position</b> — Leader — AI networking switch design</p>
+  <p class="field"><b>Makes</b> — CPO Switch ASIC and System Design</p>
+  <p class="field"><b>End Product</b> — Data Centre Networking</p>
+  <p class="field pos"><b>Position</b> — Leader — AI Networking Switch Design</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Switch system maker, US</span>
+  <span class="chip c-pkgC">Switch System Maker, US</span>
   <h4>Arista</h4>
   
-  <p class="field"><b>Makes</b> — Data centre switches</p>
-  <p class="field"><b>End product</b> — Enterprise and cloud networking</p>
-  <p class="field pos"><b>Position</b> — Leader — data centre switches</p>
+  <p class="field"><b>Makes</b> — Data Centre Switches</p>
+  <p class="field"><b>End Product</b> — Enterprise and Cloud Networking</p>
+  <p class="field pos"><b>Position</b> — Leader — Data Centre Switches</p>
 </div><div class="step pkgC">
-  <span class="chip c-pkgC">Switch system maker, US</span>
+  <span class="chip c-pkgC">Switch System Maker, US</span>
   <h4>Cisco</h4>
   
-  <p class="field"><b>Makes</b> — Data centre switches</p>
-  <p class="field"><b>End product</b> — Enterprise and cloud networking</p>
-  <p class="field pos"><b>Position</b> — Major — switches</p>
+  <p class="field"><b>Makes</b> — Data Centre Switches</p>
+  <p class="field"><b>End Product</b> — Enterprise and Cloud Networking</p>
+  <p class="field pos"><b>Position</b> — Major — Switches</p>
 </div><div class="step pkgC">
   <span class="chip c-pkgC">Switch ODM, Taiwan</span>
   <h4>Accton</h4>
   
-  <p class="field"><b>Makes</b> — White-box switches (Edgecore brand)</p>
-  <p class="field"><b>End product</b> — Hyperscaler networking</p>
-  <p class="field pos"><b>Position</b> — Leader — white-box switch ODM</p>
+  <p class="field"><b>Makes</b> — White-Box Switches (Edgecore Brand)</p>
+  <p class="field"><b>End Product</b> — Hyperscaler Networking</p>
+  <p class="field pos"><b>Position</b> — Leader — White-Box Switch ODM</p>
 </div><div class="step pkgC">
   <span class="chip c-pkgC">Switch ODM, Canada</span>
   <h4>Celestica</h4>
   
-  <p class="field"><b>Makes</b> — Switch ODM services</p>
-  <p class="field"><b>End product</b> — Hyperscaler networking</p>
-  <p class="field pos"><b>Position</b> — Major — switch ODM</p>
+  <p class="field"><b>Makes</b> — Switch ODM Services</p>
+  <p class="field"><b>End Product</b> — Hyperscaler Networking</p>
+  <p class="field pos"><b>Position</b> — Major — Switch ODM</p>
 </div></div><div class="row"><div class="step pkgC">
   <span class="chip c-pkgC">Switch ODM, Taiwan</span>
   <h4>Quanta</h4>
   
-  <p class="field"><b>Makes</b> — Switch ODM services</p>
-  <p class="field"><b>End product</b> — Hyperscaler networking</p>
-  <p class="field pos"><b>Position</b> — Major — switch ODM</p>
+  <p class="field"><b>Makes</b> — Switch ODM Services</p>
+  <p class="field"><b>End Product</b> — Hyperscaler Networking</p>
+  <p class="field pos"><b>Position</b> — Major — Switch ODM</p>
 </div></div></div>
 </div>
 
