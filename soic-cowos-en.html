@@ -211,9 +211,6 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
 .step .kv a{color:var(--ink);text-decoration:none;border-bottom:1px dotted #9AA5AD}
 .step .kv a:hover{color:var(--b);border-color:var(--b)}
 .step .kv b{font-weight:600;color:var(--ink)}
-
-/* either-one steps (Dec 2026) */
-.step .eo{display:inline-block;margin:5px 0 1px;padding:1px 8px;border:1px dashed var(--ink);font-size:10.5px;font-weight:600;line-height:1.5;color:var(--ink);white-space:nowrap}
 </style>
 <style id="site-chrome">
 /* site chrome (added by build) */
@@ -384,14 +381,14 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
     <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-4">Photoresist</a></span><span class="co">JSR · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">BARC · SOC · Hard-Mask Underlayer</a></span><span class="co">Brewer Science · Nissan Chemical</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">HMDS Adhesion Primer</a></span><span class="co">Shin-Etsu · Merck</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">Thinner and Edge-Bead Remover</a></span><span class="co">TOK · Tokuyama</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-15">Resist Point-of-Use Filter</a></span><span class="co">Entegris · Pall</span></span></dd>
     <dt>Inspection</dt><dd><span class="it"><span class="nm">Resist Thickness</span><span class="co">KLA · Onto</span></span><span class="it"><span class="nm">Defect Scan</span><span class="co">KLA · AMAT</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
-   <div class="step f-fab" id="st-A-07"><div class="head"><span class="idx">A-07</span><a class="chip f-fab" href="equipment-en.html#s-1">Wafer Processing</a></div><span class="eo">Either A-07 or A-08</span><h4>EUV Exposure</h4>
+   <div class="step f-fab" id="st-A-07"><div class="head"><span class="idx">A-07</span><a class="chip f-fab" href="equipment-en.html#s-1">Wafer Processing</a></div><h4>EUV Exposure</h4>
     <p class="why">13.5 nm light prints the critical layers</p>
     <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">EUV Scanner</span><span class="co">ASML</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
     <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-2">EUV Photomask</a></span><span class="co">Tekscend Photomask · TSMC In-House</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-2">EUV Pellicle</a></span><span class="co">Mitsui Chemicals · ASML</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-4">Photoresist</a></span><span class="co">JSR · TOK</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-5">EUV Source Tin and Hydrogen</a></span><span class="co">Linde · Air Liquide</span></span><span class="it"><span class="nm"><a href="materials-en.html#m-15">EUV Collector Mirror</a></span><span class="co">Zeiss SMT · Cymer</span></span></dd>
     <dt>Inspection</dt><dd><span class="it"><span class="nm">CD-SEM</span><span class="co">Hitachi High-Tech · AMAT</span></span><span class="it"><span class="nm">Overlay</span><span class="co">KLA · ASML</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
-   <div class="step f-fab" id="st-A-08"><div class="head"><span class="idx">A-08</span><a class="chip f-fab" href="equipment-en.html#s-1">Wafer Processing</a></div><span class="eo">Either A-07 or A-08</span><h4>DUV Exposure</h4>
+   <div class="step f-fab" id="st-A-08"><div class="head"><span class="idx">A-08</span><a class="chip f-fab" href="equipment-en.html#s-1">Wafer Processing</a></div><h4>DUV Exposure</h4>
     <p class="why">193 nm immersion prints the remaining layers</p>
     <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">DUV Scanner and Stepper</span><span class="co">ASML · Nikon · Canon</span></span></dd>
     <dt>Materials</dt><dd><span class="it none">—</span></dd>
@@ -441,7 +438,7 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
     <dt>Inspection</dt><dd><span class="it"><span class="nm">Particle Count (Unpatterned Inspection)</span><span class="co">KLA · Hitachi High-Tech</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
 </div>
-<div class="sub p">A2 BEOL — Once per Metal Layer <span class="en3">A-04 → A-06 → A-07 or A-08 → A-09 → A-10 → A-11 → A-14 → A-15 → A-16 → A-17</span></div>
+<div class="sub p">A2 BEOL — Once per Metal Layer <span class="en3">A-04 → A-06 to A-09 → A-10 → A-11 → A-14 → A-15 → A-16 → A-17</span></div>
 <div class="row">
    <div class="step f-fab" id="st-A-15"><div class="head"><span class="idx">A-15</span><a class="chip f-fab" href="equipment-en.html#s-3">Wafer Processing</a></div><h4>Barrier and Seed PVD</h4>
     <p class="why">Base for every plated copper layer</p>
@@ -1082,14 +1079,14 @@ html[lang="en"] .step .kv{grid-template-columns:6.7em minmax(0,1fr)}
     <dt>Consumables</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-15">Dispense Syringe and Needle</a></span><span class="co">Nordson EFD · Musashi Engineering</span></span></dd>
     <dt>Inspection</dt><dd><span class="it"><span class="nm">Dispensed Volume and Coverage</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
-   <div class="step f-mech" id="st-53"><div class="head"><span class="idx">F-53</span><a class="chip f-mech" href="equipment-en.html#s-14">Mechanical and Thermal Assembly</a></div><span class="eo">Either F-53 or F-54</span><h4>Heatsink Assembly (Air-Cooled)</h4>
+   <div class="step f-mech" id="st-53"><div class="head"><span class="idx">F-53</span><a class="chip f-mech" href="equipment-en.html#s-14">Mechanical and Thermal Assembly</a></div><h4>Heatsink Assembly (Air-Cooled)</h4>
     <p class="why">Even clamping torque avoids local hot spots</p>
     <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Automated Screwdriver</span><span class="co">Weber · Deprag</span></span></dd>
     <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-12">Heatsink and Vapour Chamber</a></span><span class="co">Boyd · Delta</span></span></dd>
     <dt>Consumables</dt><dd><span class="it none">—</span></dd>
     <dt>Inspection</dt><dd><span class="it"><span class="nm">Torque Values Logged</span></span><span class="it"><span class="nm">Flatness</span></span></dd>
     <dt>Test Consumables</dt><dd><span class="it none">—</span></dd></dl></div>
-   <div class="step f-mech" id="st-54"><div class="head"><span class="idx">F-54</span><a class="chip f-mech" href="equipment-en.html#s-14">Mechanical and Thermal Assembly</a></div><span class="eo">Either F-53 or F-54</span><h4>Cold Plate &amp; Quick Disconnect</h4>
+   <div class="step f-mech" id="st-54"><div class="head"><span class="idx">F-54</span><a class="chip f-mech" href="equipment-en.html#s-14">Mechanical and Thermal Assembly</a></div><h4>Cold Plate &amp; Quick Disconnect</h4>
     <p class="why">GB200-era bottleneck and new source of Taiwanese value</p>
     <dl class="kv"><dt>Equipment</dt><dd><span class="it"><span class="nm">Automated Screwdriver</span><span class="co">Weber · Deprag</span></span></dd>
     <dt>Materials</dt><dd><span class="it"><span class="nm"><a href="materials-en.html#m-12">Cold Plate · Quick Disconnects · Coolant</a></span><span class="co">CoolIT · Boyd</span></span></dd>
