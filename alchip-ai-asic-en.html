@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alchip and the AI ASIC Ramp · Ethan Chen</title>
+<!-- site-head -->
+<meta name="author" content="Ethan Chen">
+<meta name="description" content="Alchip's custom AI chips and a Goldman Sachs note on Alchip.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://ethanchensemi.github.io/ethanchenstudy/alchip-ai-asic-en.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Alchip and the AI ASIC Ramp · Ethan Chen">
+<meta property="og:description" content="Alchip's custom AI chips and a Goldman Sachs note on Alchip.">
+<meta property="og:site_name" content="Ethan Chen · Semiconductor Research Notes">
+<!-- /site-head -->
+<style>
+:root{--paper:#F6F8F9;--card:#FFFFFF;--ink:#14181C;--ink-2:#4A555E;--ink-3:#7C8891;--rule:#CBD3D9;--rule-soft:#E2E8EC;--stage:#1F3A4D;--b:#4A3B7A;
+--pa:#215C68;--pb:#4A3B7A;--pc:#2E6B4F;--pd:#B85C10;--pe:#B02E6E;--pf:#1F3A4D;--pg:#8A5A00}
+*{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:15px;line-height:1.6}
+.wrap{max-width:1240px;margin:0 auto;padding:44px 24px 90px}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.backbar{margin-bottom:22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.backbar .bb-right{display:flex;gap:8px}
+.backbar a{display:inline-block;font-size:13px;color:var(--ink);text-decoration:none;border:1px solid var(--rule);background:var(--card);padding:6px 13px}
+.backbar a:hover{color:var(--b);border-color:var(--b)}
+.masthead{border-bottom:2px solid var(--stage);padding-bottom:18px;margin-bottom:22px}
+.masthead h1{font-size:28px;line-height:1.28;font-weight:700;margin:0;letter-spacing:-.01em}
+
+.stickynav{position:sticky;top:0;z-index:40;background:#F6F8F9;border-bottom:1px solid var(--rule);
+ padding:8px 24px;margin:0 -24px 22px;font-size:12px;line-height:2.0}
+.stickynav .snbrand{display:inline-block;font-weight:600;color:var(--ink);margin-right:16px}
+.stickynav a{display:inline-block;color:var(--ink);text-decoration:none;padding:3px 10px;border-radius:14px;margin-right:2px}
+.stickynav a:hover{color:var(--b);background:var(--card)}
+
+.toc{background:var(--card);border:1px solid var(--rule);padding:18px 22px;margin:0 0 8px}
+.toc h2{font-size:14px;margin:0 0 12px}
+.tocgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.tocgroup h4{font-size:11.5px;color:var(--ink);letter-spacing:.03em;margin:0 0 8px;text-transform:uppercase}
+.tocgroup ul{list-style:none;margin:0;padding:0} .tocgroup li{margin-bottom:5px;font-size:12.5px;display:flex;gap:6px}
+.tocgroup a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--rule)}
+.tocgroup a:hover{color:var(--b);border-color:var(--b)}
+.tocgroup .n{font-family:ui-monospace,Menlo,monospace;color:var(--ink);font-size:11px;min-width:28px}
+
+.pstage{margin-top:52px}
+.prail{border-bottom:2px solid var(--stage);padding-bottom:8px;margin-bottom:20px;position:relative;padding-left:14px}
+.pstripe{position:absolute;left:0;top:2px;bottom:10px;width:4px;background:var(--stage)}
+.prail.rc .pstripe{background:var(--pc)} .prail.ra .pstripe{background:var(--pa)} .prail.rb .pstripe{background:var(--pb)} .prail.rf .pstripe{background:var(--pf)} .prail.rg .pstripe{background:var(--pg)} .prail.rd .pstripe{background:var(--pd)}
+.pnum{font-size:11px;color:var(--ink);letter-spacing:.06em;margin-bottom:3px}
+.prail h2{font-size:21px;margin:0;font-weight:700}
+.psec{margin-bottom:34px}
+.psec-head{display:flex;align-items:baseline;gap:10px;border-bottom:1px solid var(--rule-soft);padding-bottom:7px;margin-bottom:11px}
+.pno{font-size:12px;color:var(--ink)}
+.psec-head h3{font-size:16.5px;margin:0;font-weight:600}
+.lede{font-size:13.5px;color:var(--ink);line-height:1.65;margin:0 0 12px;max-width:100ch}
+
+.subhead{font-size:12.5px;font-weight:600;color:var(--ink);margin:22px 0 8px;padding-top:14px;border-top:1px dashed var(--rule)}
+.psec .subhead:first-of-type{margin-top:14px;padding-top:0;border-top:none}
+
+.scroller{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);background:var(--card)}
+table.ptable{border-collapse:collapse;width:100%;font-size:13px;min-width:840px}
+.ptable th,.ptable td{text-align:left;vertical-align:top;border-bottom:1px solid var(--rule-soft)}
+.ptable th{background:#EEF2F3;font-weight:600;color:var(--ink);font-size:11.5px;border-bottom:1px solid var(--rule);padding:7px 13px}
+.ptable td{font-size:13.5px;line-height:1.55;padding:9px 13px}
+.ptable tr:last-child td{border-bottom:none}
+.ptable td.pname{font-weight:600;color:var(--ink)}
+.ptable td.desc{color:var(--ink)}
+.ptable td.n,.ptable th.n{text-align:right;font-family:ui-monospace,Menlo,monospace;font-size:12.5px;white-space:nowrap}
+.ptable td.nb{font-weight:600;color:var(--ink)}
+.ptable td .note{font-size:11.5px;color:var(--ink);margin-top:3px;display:block}
+.ptable tr.bucket td{background:#F6F8F9;color:var(--ink);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:5px 13px}
+.ptable tr.subtotal td{background:#FAFBFC}
+.ptable tr.total td{border-top:1px solid var(--rule);background:#F1F4F6}
+.ptable tbody tr:not(.bucket):hover td{background:#FAFBFC}
+.ptable .c1{width:190px} .ptable .c2{width:120px} .ptable .cs{width:86px} .ptable .cw{width:230px} .ptable .cx{width:300px}
+.ptable a,.tblnote a,.lede a,.fig figcaption a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--rule)}
+.ptable a:hover,.tblnote a:hover,.lede a:hover{color:var(--b);border-color:var(--b)}
+.pos{color:#2E6B4F} .neg{color:#B02E6E}
+.tblnote{font-size:11.5px;color:var(--ink);margin:7px 0 0;line-height:1.55}
+#part1{--acc:var(--pf)} #part2{--acc:var(--pc)} #part3{--acc:var(--pa)} #part4{--acc:var(--pd)} #part5{--acc:var(--pb)}
+.keys{list-style:none;margin:2px 0 16px;padding:0;border-top:1px solid var(--rule)}
+.keys li{display:grid;grid-template-columns:58px 250px 150px 1fr;column-gap:16px;align-items:baseline;
+ padding:8px 4px 8px 18px;border-bottom:1px solid var(--rule-soft);position:relative;font-size:13.5px;line-height:1.55}
+.keys li::before{content:"";position:absolute;left:4px;top:15px;width:6px;height:6px;border-radius:50%;background:var(--acc,var(--stage))}
+.keys .p{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:12.5px;color:var(--ink)}
+.keys .k{font-weight:600;color:var(--ink)}
+.keys .v{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-weight:700;font-size:13px;color:var(--acc,var(--stage));white-space:nowrap}
+.keys .d{color:var(--ink)}
+
+.fig{margin:0 0 14px;background:var(--card);border:1px solid var(--rule);padding:18px 20px 14px}
+.fig h4{font-size:13px;margin:0 0 12px;font-weight:600}
+.fig .figscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.fig svg{width:100%;height:auto;display:block}
+.fig svg.wide{min-width:920px}
+.fig svg .m{font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.fig figcaption{margin-top:13px;padding-top:11px;border-top:1px solid var(--rule-soft);font-size:11.5px;color:var(--ink);line-height:1.6}
+.psec,.pstage{scroll-margin-top:64px}
+.pagefoot{margin:40px 0 24px;padding-top:14px;border-top:1px solid var(--rule);font-size:11.5px;color:var(--ink);line-height:1.6}
+
+@media print{
+ .stickynav,.backbar{display:none}
+ .toc{page-break-after:always}
+ .wrap{max-width:none;padding:0}
+ body{background:#fff;font-size:10pt}
+ .pstage{page-break-before:always;margin-top:0}
+ #part1{page-break-before:auto}
+ tr{page-break-inside:avoid}
+ .scroller,.figscroll{overflow:visible}
+ table.ptable{min-width:0;font-size:8.4pt}
+ .ptable td{padding:4px 6px;font-size:8.4pt}
+ .ptable td.n,.ptable th.n{white-space:normal}
+ .fig svg.wide{min-width:0}
+ .fig{page-break-inside:avoid}
+ .psec-head,.lede,.subhead,.fig h4{page-break-after:avoid;break-after:avoid}
+ .scroller{page-break-inside:auto}
+}
+@media (max-width:1100px){.tocgrid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.tocgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){
+ .wrap{padding:28px 14px 60px}
+ .masthead h1{font-size:22px}
+ .tocgrid{grid-template-columns:1fr}
+ .stickynav{margin:0 -14px 22px;padding:6px 14px;white-space:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .psec-head{flex-wrap:wrap}
+ .keys li{grid-template-columns:44px 1fr auto;column-gap:10px;row-gap:2px}
+ .keys .d{grid-column:2 / -1}
+ .backbar{flex-wrap:wrap}
+}
+.evtable td.n{white-space:nowrap}
+.evno{display:inline-block;min-width:20px;height:20px;line-height:20px;border-radius:50%;background:#B02E6E;color:#FFFFFF;font-size:11px;font-weight:700;text-align:center;font-family:ui-monospace,Menlo,monospace}
+.ptable th.grp{text-align:center;border-left:1px solid var(--rule-soft)}
+.ptable.tight th.n{white-space:normal}
+
+.masthead h1{margin:0 0 12px}
+.masthead .meta{font-size:12.5px;color:var(--ink);line-height:1.9}
+.masthead .meta > span{display:block;margin-top:4px}
+.masthead .meta b{color:var(--ink);font-weight:500}
+.ptable.tight td.mono{white-space:nowrap}
+table.ptable.peers{table-layout:fixed;min-width:1188px}
+.ptable.peers th,.ptable.peers td{padding-left:4px;padding-right:5px}
+.ptable.peers th:first-child,.ptable.peers td:first-child{padding-left:12px}
+.ptable.peers th{vertical-align:bottom;white-space:normal}
+.ptable.peers td{padding-top:7px;padding-bottom:7px}
+.ptable.peers td.n{font-size:11.5px}
+.ptable.peers td.pname{font-size:12.5px;line-height:1.4}
+.ptable.peers td.mono{font-size:11px;white-space:nowrap}
+.ptable.peers .gl{border-left:1px solid var(--rule-soft)}
+.ptable td .bi{position:relative;padding-left:12px}
+.ptable td .bi::before{content:"";position:absolute;left:1px;top:.66em;width:4px;height:4px;border-radius:50%;background:var(--ink-3)}
+.badge{display:inline-block;font-size:11px;padding:1px 8px;border-radius:3px;border:1px solid;white-space:nowrap;font-weight:400}.b-road{color:#4A3B7A;border-color:#C9C1E3;background:#F4F1FA}.b-ann{color:#2560A6;border-color:#BBD4F0;background:#EAF2FB}.b-ramp{color:#B85C10;border-color:#EBC9A6;background:#FBF1E6}.b-ship{color:#1F7A5C;border-color:#B9E0CF;background:#E9F6F0}.b-old{color:#14181C;border-color:#D5DBDF;background:#F3F5F6}.ptable th.st{width:96px}.ptable th.yr{width:72px}
+.masthead .meta > span.one{display:block}
+.masthead .meta .sep{margin:0 10px}
+.ptable.mtx{min-width:0}
+.ptable.mtx th.c1{width:200px}
+.ptable.mtx th.cc{width:96px}
+.ptable.mtx td.cty{white-space:nowrap}
+th.dh{text-align:center;line-height:1.3;white-space:nowrap}
+@media (min-width:1000px){.ptable.mtx th.dh{width:118px}}
+td.dot{text-align:center;color:#2E6B4F;font-size:13px;width:auto;padding-left:4px;padding-right:4px}
+.ptable .gl{border-left:1px solid var(--rule-soft)}
+.lede .key{color:#2E6B4F}
+.ptable.one{min-width:0}
+.ptable.one td{white-space:nowrap}
+.flow{list-style:none;margin:0;padding:0;position:relative}
+.flow::before{content:"";position:absolute;left:15px;top:24px;bottom:24px;width:2px;background:#4A555E}
+.flow li{position:relative;padding-left:46px;margin:0 0 8px}
+.flow .num{position:absolute;left:1px;top:13px;width:30px;height:30px;border-radius:50%;background:#215C68;color:#FFFFFF;font-weight:700;font-size:12.5px;line-height:30px;text-align:center}
+.flow li.asm .num{left:8px;top:17px;width:16px;height:16px;border-radius:0;background:#CBD3D9;border:1px solid #9AA6AE}
+.flow .card{background:var(--card);border:1px solid var(--rule);padding:11px 16px}
+.flow li.c-t .card{background:#EAF2FB;border-color:#BBD4F0;border-left:4px solid #2560A6}
+.flow li.c-b .card{background:#F4F1FA;border-color:#C9C1E3;border-left:4px solid #4A3B7A}
+.flow li.c-o .card{background:#FBF1E6;border-color:#EBC9A6;border-left:4px solid #B85C10}
+.flow li.c-t .num{background:#2560A6;border-color:#2560A6}
+.flow li.c-b .num{background:#4A3B7A;border-color:#4A3B7A}
+.flow li.c-o .num{background:#B85C10;border-color:#B85C10}
+.flow li.c-a .card{background:#F1F4F6;border-color:#D5DBDF;border-left:4px solid #9AA6AE}
+.flow li.c-a .num{background:#CBD3D9;border-color:#9AA6AE}
+.fkey{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.fkey .k{font-size:12px;color:var(--ink);padding:2px 10px;border:1px solid;border-left-width:4px}
+.fkey .c-t{background:#EAF2FB;border-color:#BBD4F0;border-left-color:#2560A6}
+.fkey .c-b{background:#F4F1FA;border-color:#C9C1E3;border-left-color:#4A3B7A}
+.fkey .c-o{background:#FBF1E6;border-color:#EBC9A6;border-left-color:#B85C10}
+.fkey .c-a{background:#F1F4F6;border-color:#D5DBDF;border-left-color:#9AA6AE}
+.flow .nm{font-weight:700;font-size:14px;line-height:1.4}
+.flow .nm .ux{font-weight:400}
+.flow .row{display:grid;grid-template-columns:76px 1fr;column-gap:10px;font-size:13px;margin-top:6px}
+.flow .row b{font-weight:600}
+.flow .g{color:#2E6B4F}
+.pcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 0}
+.pcard{background:var(--card);border:1px solid var(--rule);padding:12px}
+.pcard .pt{font-weight:700;font-size:14px;margin:0 0 8px}
+.pcard svg{display:block;width:100%;height:auto}
+@media (max-width:520px){.pcards{grid-template-columns:1fr}}
+.mixkey{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;margin:0 0 12px}
+.mixkey span{display:inline-flex;align-items:center;gap:6px}
+.mixkey .sw{display:inline-block;width:12px;height:12px}
+.mix{background:var(--card);border:1px solid var(--rule);padding:14px 16px}
+.mix .mrow{display:grid;grid-template-columns:120px 64px minmax(0,1fr);column-gap:12px;align-items:center;margin:0 0 8px}
+.mix .mrow:last-child{margin-bottom:0}
+.mix .mn{font-size:13px;font-weight:600}
+.mix .mc{font-size:13px}
+.mix .mbarwrap{display:grid;grid-template-columns:minmax(0,1fr) 44px;column-gap:8px;align-items:center}
+.mix .mbar{display:flex;height:26px;background:#F1F4F6}
+.mix .seg{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#FFFFFF;white-space:nowrap;overflow:hidden}
+.mix .mout{font-size:12px;font-weight:600}
+.s-pc{background:#2560A6}.s-bh{background:#8DB8A2}.mix .seg.s-bh{color:#14181C}.s-tb{background:#2E6B4F}.s-sk{background:#4A3B7A}.s-eq{background:#B85C10}.s-ot{background:#9AA6AE}
+.mix .seg.s-ot{color:#14181C}
+@media (max-width:520px){.mix .mrow{grid-template-columns:auto minmax(0,1fr);row-gap:4px}.mix .mbarwrap{grid-column:1/-1}}
+@media (max-width:520px){.ptable.mtx th.c1{width:auto}.ptable.mtx th.cc{width:auto}.ptable.mtx th,.ptable.mtx td{padding-left:4px;padding-right:4px}.ptable.mtx th:first-child,.ptable.mtx td:first-child{padding-left:10px}}
+@media (max-width:520px){th.dh.xf{white-space:normal}}
+@media (max-width:380px){.ptable.mtx th{font-size:10.5px}.ptable.mtx td{font-size:12.5px}}
+@media (max-width:380px){.ptable.yoy th{font-size:10.5px}.ptable.yoy td{font-size:12px}}
+.gsum .gi{background:var(--card);border:1px solid var(--rule)}
+.gsum .gi+.gi{margin-top:10px}
+.gsum .gb{padding:13px 16px}
+.gsum .gh,.gsum .gr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px}
+.gsum .gh{background:#EEF2F3;font-size:11.5px;font-weight:600;padding:7px 16px;border-bottom:1px solid var(--rule)}
+.gsum .gk{font-size:12.5px;font-weight:700;padding:16px 2px 8px}
+.gsum .gk span{margin-left:8px}
+.gsum .gr+.gr{margin-top:7px}
+.gsum .gl{font-size:14px}
+.gsum .gsub{margin-top:16px}
+.gsum p{margin:0;font-size:14px;line-height:1.6;position:relative;padding-left:14px}
+.gsum p::before{content:"";position:absolute;left:2px;top:.68em;width:5px;height:5px;border-radius:50%;background:#14181C}
+.gsum .yoyw{margin-top:9px}
+.ptable.yoy{min-width:0;width:100%}
+.ptable.yoy td.sub{padding-left:28px;font-weight:400}
+.ptable.yoy td.v,.ptable.yoy th.v{text-align:right;white-space:nowrap;width:1%;padding-left:32px}
+.gsum .gimg{display:block;width:100%;max-width:560px;height:auto;margin:9px 0 10px;border:1px solid var(--rule-soft)}
+@media (max-width:640px){.gsum .gr{grid-template-columns:1fr;row-gap:4px}.gsum .gh{display:none}}
+@media (max-width:520px){.ptable.yoy th,.ptable.yoy td{padding-left:6px;padding-right:6px}.ptable.yoy td.sub{padding-left:16px}.ptable.yoy td.v,.ptable.yoy th.v{white-space:normal}}
+.pages img{display:block;width:100%;max-width:880px;height:auto;margin:0 auto 14px;border:1px solid var(--rule);background:var(--card)}
+.stcards{margin-top:0}
+.pcard .pl{font-size:13px;line-height:1.5;margin-top:10px}
+.stuse{margin-top:14px}
+.stuse td.rs{vertical-align:middle}
+@media (max-width:820px){.stuse .ptable th.c1{width:auto}.stuse .ptable td{white-space:normal}}
+
+.subhead.first{margin-top:4px;padding-top:0;border-top:none}
+.mix.per .mrow{grid-template-columns:52px minmax(0,1fr)}
+.s-hpc,.s-n3,.s-na{background:#2560A6}.s-con{background:#B85C10}.s-net{background:#4A3B7A}
+.s-n5,.s-ap{background:#2E6B4F}.s-n12,.s-jp{background:#9AA6AE}
+.mix .seg.s-n12,.mix .seg.s-jp{color:#14181C}
+@media (max-width:520px){.mix.per .mrow{grid-template-columns:auto minmax(0,1fr)}.mix .seg{font-size:11px}}
+.s-cu{background:#8C3A3A}.s-al{background:#2560A6}.s-mk{background:#1F7A5C}.s-us{background:#4A3B7A}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.step{position:relative;background:var(--card);border:1px solid var(--rule);border-top-width:4px;padding:12px 14px 14px;display:flex;flex-direction:column}
+.step.c-cu{border-top-color:#8C3A3A}.step.c-al{border-top-color:#2560A6}.step.c-mk{border-top-color:#1F7A5C}.step.c-us{border-top-color:#4A3B7A}
+.step .sh{display:flex;align-items:center;gap:8px;margin:0 0 6px}
+.step .sn{flex:none;width:22px;height:22px;border-radius:50%;color:#FFFFFF;font-size:11.5px;font-weight:700;line-height:22px;text-align:center}
+.step .st{font-weight:700;font-size:14px;line-height:1.3}
+.step .sl{font-size:13px;line-height:1.45;margin:0}
+@media (min-width:901px){.step:not(:nth-child(4n))::after{content:"";position:absolute;top:20px;right:-11px;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:7px solid #4A555E}}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+.chip{background:var(--card);border:1px solid var(--rule)}
+.chip+.chip{margin-top:14px}
+.chip-head{padding:13px 18px 11px;border-bottom:1px solid var(--rule-soft)}
+.chip-name{font-size:16px;font-weight:700;line-height:1.3}
+.chip-name .ux{font-weight:400}
+.chip-body{display:grid;grid-template-columns:280px minmax(0,1fr);gap:20px;padding:16px 18px}
+.chip-fig{align-self:start;background:#F7F9FA;padding:8px}
+.nw{white-space:nowrap}
+.chip-fig svg{display:block;width:100%;height:auto}
+.chip-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.chip-cols .ch{font-size:12.5px;font-weight:700;padding-bottom:6px;margin-bottom:9px;border-bottom:2px solid}
+.chip-cols .k1 .ch{border-bottom-color:#8C3A3A}.chip-cols .k2 .ch{border-bottom-color:#2560A6}.chip-cols .k3 .ch{border-bottom-color:#4A3B7A}
+.chip-cols dl{margin:0}
+.chip-cols dt{font-size:12px;font-weight:700;margin:0}
+.chip-cols dd{font-size:13.5px;line-height:1.45;margin:1px 0 10px}
+.chip-cols dd:last-child{margin-bottom:0}
+.chip-cols ul{list-style:none;margin:0;padding:0}
+.chip-cols li{position:relative;padding-left:12px}
+.chip-cols li::before{content:"";position:absolute;left:1px;top:.64em;width:5px;height:5px;border-radius:50%;background:#14181C}
+@media (max-width:900px){.chip-body{grid-template-columns:minmax(0,1fr)}.chip-fig{max-width:360px}}
+@media (max-width:600px){.chip-cols{grid-template-columns:minmax(0,1fr);gap:16px}}
+.gsum .exw,.gsum .exn{margin-top:14px}
+.gsum .exn{display:none}
+.ptable.ex td.v,.ptable.ex td.pname{white-space:nowrap}
+.ptable.ex td.v{font-variant-numeric:tabular-nums}
+.ptable.ex thead th{vertical-align:bottom}
+.ptable.ex th.v{white-space:nowrap}
+.ptable.ex tr.mg td{border-top:1px solid var(--rule)}
+.exw .ptable.ex th.unit{width:15%}
+.exw .ptable.ex td.v,.exw .ptable.ex th.v{width:auto;padding-left:10px}
+.exw .ptable.ex .yb{border-left:1px solid var(--rule-soft)}
+.exn .ptable.ex td.v,.exn .ptable.ex th.v{padding-left:16px}
+@media (max-width:1089px){.gsum .exw{display:none}.gsum .exn{display:block}}
+@media (max-width:520px){.gsum .ptable.yoy td.v,.gsum .ptable.yoy th.v{padding-left:10px}}
+@media (max-width:430px){.gsum .ptable.yoy td{font-size:11.5px}.gsum .ptable.yoy td.v,.gsum .ptable.yoy th.v{padding-left:6px}}
+@media (max-width:470px){.ptable.ex th.v{white-space:normal}}
+.thesis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tcard{background:var(--card);border:1px solid var(--rule);padding:14px 18px 16px}
+.tcard .tt{font-size:12.5px;font-weight:700;padding-bottom:6px;margin-bottom:10px;border-bottom:2px solid}
+.tcard.tb .tt{border-bottom-color:#1F7A5C}.tcard.tr .tt{border-bottom-color:#8C3A3A}
+.tcard ul{list-style:none;margin:0;padding:0}
+.tcard li{position:relative;padding-left:14px;font-size:14px;line-height:1.55}
+.tcard li+li{margin-top:6px}
+.tcard li::before{content:"";position:absolute;left:2px;top:.68em;width:5px;height:5px;border-radius:50%;background:#14181C}
+@media (max-width:640px){.thesis{grid-template-columns:minmax(0,1fr);gap:10px}}
+</style>
+<style id="site-chrome">
+/* site chrome (added by build) */
+.backbar{margin-bottom:22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.backbar a{display:inline-block;font-size:13px;color:var(--ink);text-decoration:none;border:1px solid var(--rule);background:var(--card);padding:6px 13px}
+.backbar a:hover{color:var(--b);border-color:var(--b)}
+.site-foot{margin-top:56px;border-top:1px solid var(--rule,#CBD3D9);padding-top:22px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;font-size:12.5px;color:var(--ink,#14181C);line-height:1.5}
+.site-foot .sf-id{display:flex;align-items:center;gap:12px;min-width:0}
+.site-foot .sf-id img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.site-foot .sf-name{font-size:14px;font-weight:600;color:var(--ink,#14181C)}
+.site-foot .sf-name a{color:inherit;text-decoration:none}
+.site-foot .sf-name a:hover{color:var(--b,#4A3B7A)}
+.site-foot .sf-sub{font-size:12px;color:var(--ink,#14181C)}
+.site-foot .sf-contact{display:flex;gap:16px;flex-wrap:wrap;margin-left:auto}
+.site-foot .sf-contact a{color:var(--ink,#14181C);text-decoration:none;border-bottom:1px dotted var(--rule,#CBD3D9)}
+.site-foot .sf-contact a:hover{color:var(--b,#4A3B7A);border-color:var(--b,#4A3B7A)}
+.site-foot .sf-note{flex-basis:100%;font-size:11.5px}
+@media (max-width:640px){.site-foot .sf-contact{margin-left:0}}
+@media print{.site-foot .sf-id img{display:none}.backbar{display:none}}
+.gsum .gr{grid-template-columns:minmax(0,1fr)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="backbar"><a href="map-en.html">&larr; Industry Map</a></div>
+
+<header class="masthead">
+<h1>Alchip and the AI ASIC Ramp</h1>
+<div class="meta">
+<span class="one"><b>Ticker</b> 3661 TT<span class="sep">&middot;</span><b>As of</b> 15 Dec 2026</span>
+</div>
+</header>
+
+<div class="thesis"><div class="tcard tb"><div class="tt">Reasons to Buy</div><ul><li>The turnkey ASIC business keeps ramping.</li><li>New clients and projects broaden and scale up the client base.</li><li>The mix shifts to leading&#8209;edge nodes with higher dollar value.</li></ul></div><div class="tcard tr"><div class="tt">Downside Risks</div><ul><li>Competition is fiercer than expected.</li><li>AI end demand is weaker than expected.</li><li>Foundry partners supply less advanced&#8209;node capacity than expected.</li></ul></div></div>
+
+<div class="pstage" id="part1">
+<div class="prail rf"><div class="pstripe"></div><div class="pnum">PART 1</div><h2>Alchip's Business</h2></div>
+
+<div class="psec" id="p1-1">
+<div class="psec-head"><span class="pno mono">1.1</span><h3>Alchip in the Supply Chain</h3></div>
+<p class="lede">How a chip moves from the customer through Alchip to its users.</p>
+<div class="mixkey"><span><i class="sw s-cu"></i>Customer Side</span><span><i class="sw s-al"></i>Alchip</span><span><i class="sw s-mk"></i>Chip Makers</span><span><i class="sw s-us"></i>Users</span></div>
+<div class="steps">
+<div class="step c-cu"><div class="sh"><span class="sn s-cu">1</span><span class="st">Front-End Design</span></div><p class="sl">The customer sets what the chip does.</p></div>
+<div class="step c-al"><div class="sh"><span class="sn s-al">2</span><span class="st">Back-End Design</span></div><p class="sl">Alchip lays out the chip and tapes it out.</p></div>
+<div class="step c-mk"><div class="sh"><span class="sn s-mk">3</span><span class="st">Wafer Fab</span></div><p class="sl">TSMC makes the dies on wafers Alchip orders.</p></div>
+<div class="step c-mk"><div class="sh"><span class="sn s-mk">4</span><span class="st">Packaging</span></div><p class="sl">The dies and memory join in one package.</p></div>
+<div class="step c-mk"><div class="sh"><span class="sn s-mk">5</span><span class="st">Test</span></div><p class="sl">Every chip is checked before it ships.</p></div>
+<div class="step c-al"><div class="sh"><span class="sn s-al">6</span><span class="st">Chip Sale</span></div><p class="sl">Alchip sells the finished chips to the customer.</p></div>
+<div class="step c-cu"><div class="sh"><span class="sn s-cu">7</span><span class="st">System Build</span></div><p class="sl">The chips go into servers or cars.</p></div>
+<div class="step c-us"><div class="sh"><span class="sn s-us">8</span><span class="st">End Use</span></div><p class="sl">The chips run AI models or drive the car.</p></div>
+</div>
+</div>
+
+<div class="psec" id="p1-2">
+<div class="psec-head"><span class="pno mono">1.2</span><h3>AI ASICs</h3></div>
+<p class="lede">Alchip's AI chips and who designs, makes and uses them.</p>
+<div class="chip"><div class="chip-head"><div class="chip-name">Trainium 4<span class="ux"> &ndash; Shipping From 4Q27</span></div></div><div class="chip-body"><div class="chip-fig"><svg viewBox="0 0 300 196" role="img" aria-label="Trainium 4 package: ASIC dies and I/O dies on an interposer with four HBM stacks on each side"><rect x="8" y="8" width="284" height="180" rx="6" fill="#EAF2FB" stroke="#9CB9DD"/><text x="150.0" y="180" font-size="13.5" font-weight="600" fill="#14181C" text-anchor="middle">Substrate</text><rect x="18" y="16" width="264" height="148" rx="3" fill="#EEF1F3" stroke="#B6C0C7"/><text x="150" y="160" font-size="12" font-weight="400" fill="#14181C" text-anchor="middle">Interposer</text><rect x="26" y="22" width="34" height="28" rx="2" fill="#E4DCF5" stroke="#7A68B0"/><text x="43" y="41" font-size="12" font-weight="600" fill="#14181C" text-anchor="middle">HBM</text><rect x="26" y="55" width="34" height="28" rx="2" fill="#E4DCF5" stroke="#7A68B0"/><text x="43" y="74" font-size="12" font-weight="600" fill="#14181C" text-anchor="middle">HBM</text><rect x="26" y="88" width="34" height="28" rx="2" fill="#E4DCF5" stroke="#7A68B0"/><text x="43" y="107" font-size="12" font-weight="600" fill="#14181C" text-anchor="middle">HBM</text><rect x="26" y="121" width="34" height="28" rx="2" fill="#E4DCF5" stroke="#7A68B0"/><text x="43" y="140" font-size="12" font-weight="600" fill="#14181C" text-anchor="middle">HBM</text><rect x="240" y="22" width="34" height="28" rx="2" fill="#E4DCF5" stroke="#7A68B0"/><text x="257" y="41" font-size="12" font-weight="600" fill="#14181C" text-anchor="middle">HBM</text><rect x="240" y="55" width="34" height="28" rx="2" fill="#E4DCF5" stroke="#7A68B0"/><text x="257" y="74" font-size="12" font-weight="600" fill="#14181C" text-anchor="middle">HBM</text><rect x="240" y="88" width="34" height="28" rx="2" fill="#E4DCF5" stroke="#7A68B0"/><text x="257" y="107" font-size="12" font-weight="600" fill="#14181C" text-anchor="middle">HBM</text><rect x="240" y="121" width="34" height="28" rx="2" fill="#E4DCF5" stroke="#7A68B0"/><text x="257" y="140" font-size="12" font-weight="600" fill="#14181C" text-anchor="middle">HBM</text><rect x="68" y="22" width="164" height="78" rx="2" fill="#3F4A52"/><text x="150" y="66" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">ASIC</text><rect x="68" y="108" width="164" height="41" rx="2" fill="#56626B"/><text x="150" y="133" font-size="13.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">I/O Dies</text></svg></div><div class="chip-cols"><div class="k1"><div class="ch">Who Asks Alchip</div><dl><dt>Customer</dt><dd><ul><li>Amazon</li><li>Annapurna Labs</li></ul></dd><dt>Customer Designs</dt><dd><ul><li>Front End</li><li>Architecture</li></ul></dd></dl></div><div class="k2"><div class="ch">Who Makes It</div><dl><dt>Alchip Does</dt><dd><ul><li>Back&#8209;End Design</li><li>Turnkey Production</li></ul></dd><dt>Made By</dt><dd>TSMC 2nm</dd><dt>Memory</dt><dd><ul><li>Samsung HBM4</li><li>SK hynix HBM4</li></ul></dd></dl></div><div class="k3"><div class="ch">Who Uses It</div><dl><dt>Used In</dt><dd>AWS Servers</dd><dt>Used By</dt><dd>&ndash;</dd></dl></div></div></div></div>
+<div class="chip"><div class="chip-head"><div class="chip-name">New US Customer ASIC<span class="ux"> &ndash; Shipping From 2Q27</span></div></div><div class="chip-body"><div class="chip-fig"><svg viewBox="0 0 300 196" role="img" aria-label="New US customer ASIC: one die on a substrate with no interposer"><rect x="8" y="8" width="284" height="180" rx="6" fill="#EAF2FB" stroke="#9CB9DD"/><text x="150.0" y="180" font-size="13.5" font-weight="600" fill="#14181C" text-anchor="middle">Substrate</text><rect x="90" y="34" width="120" height="112" rx="2" fill="#3F4A52"/><text x="150" y="96" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">ASIC</text></svg></div><div class="chip-cols"><div class="k1"><div class="ch">Who Asks Alchip</div><dl><dt>Customer</dt><dd>Well&#8209;Known US Company</dd><dt>Customer Designs</dt><dd>Most of the Design</dd></dl></div><div class="k2"><div class="ch">Who Makes It</div><dl><dt>Alchip Does</dt><dd><ul><li>Part of the Design</li><li>Turnkey Production</li></ul></dd><dt>Made By</dt><dd>&ndash;</dd><dt>Memory</dt><dd>&ndash;</dd></dl></div><div class="k3"><div class="ch">Who Uses It</div><dl><dt>Used In</dt><dd>AI Applications</dd><dt>Used By</dt><dd>&ndash;</dd></dl></div></div></div></div>
+<div class="chip"><div class="chip-head"><div class="chip-name">Trainium 3<span class="ux"> &ndash; Shipping Since 2Q26</span></div></div><div class="chip-body"><div class="chip-fig"><svg viewBox="0 0 300 196" role="img" aria-label="Trainium 3 package: two ASIC dies, each beside two HBM stacks on its own interposer, on one substrate"><rect x="8" y="8" width="284" height="180" rx="6" fill="#EAF2FB" stroke="#9CB9DD"/><text x="150.0" y="180" font-size="13.5" font-weight="600" fill="#14181C" text-anchor="middle">Substrate</text><rect x="18" y="18" width="128" height="144" rx="3" fill="#EEF1F3" stroke="#B6C0C7"/><text x="82" y="155" font-size="12" font-weight="400" fill="#14181C" text-anchor="middle">Interposer</text><rect x="70" y="28" width="66" height="110" rx="2" fill="#3F4A52"/><text x="103" y="88" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">ASIC</text><rect x="26" y="30" width="36" height="50" rx="2" fill="#E4DCF5" stroke="#7A68B0"/><text x="44" y="60" font-size="12.5" font-weight="600" fill="#14181C" text-anchor="middle">HBM</text><rect x="26" y="88" width="36" height="50" rx="2" fill="#E4DCF5" stroke="#7A68B0"/><text x="44" y="118" font-size="12.5" font-weight="600" fill="#14181C" text-anchor="middle">HBM</text><rect x="154" y="18" width="128" height="144" rx="3" fill="#EEF1F3" stroke="#B6C0C7"/><text x="218" y="155" font-size="12" font-weight="400" fill="#14181C" text-anchor="middle">Interposer</text><rect x="164" y="28" width="66" height="110" rx="2" fill="#3F4A52"/><text x="197" y="88" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">ASIC</text><rect x="238" y="30" width="36" height="50" rx="2" fill="#E4DCF5" stroke="#7A68B0"/><text x="256" y="60" font-size="12.5" font-weight="600" fill="#14181C" text-anchor="middle">HBM</text><rect x="238" y="88" width="36" height="50" rx="2" fill="#E4DCF5" stroke="#7A68B0"/><text x="256" y="118" font-size="12.5" font-weight="600" fill="#14181C" text-anchor="middle">HBM</text></svg></div><div class="chip-cols"><div class="k1"><div class="ch">Who Asks Alchip</div><dl><dt>Customer</dt><dd><ul><li>Amazon</li><li>Annapurna Labs</li></ul></dd><dt>Customer Designs</dt><dd><ul><li>Front End</li><li>Architecture</li></ul></dd></dl></div><div class="k2"><div class="ch">Who Makes It</div><dl><dt>Alchip Does</dt><dd><ul><li>Back&#8209;End Design</li><li>Turnkey Production</li></ul></dd><dt>Made By</dt><dd><ul><li>CoWoS&#8209;R</li><li>TSMC 3nm</li></ul></dd><dt>Memory</dt><dd><ul><li>Micron HBM3E</li><li>SK hynix HBM3E</li></ul></dd></dl></div><div class="k3"><div class="ch">Who Uses It</div><dl><dt>Used In</dt><dd>AWS Trn3 UltraServers</dd><dt>Used By</dt><dd><ul><li>Anthropic</li><li>AWS Bedrock</li></ul></dd></dl></div></div></div></div>
+</div>
+
+<div class="psec" id="p1-3">
+<div class="psec-head"><span class="pno mono">1.3</span><h3>Arm-Based CPUs</h3></div>
+<p class="lede">Alchip's Arm-based CPU programs.</p>
+<div class="chip"><div class="chip-head"><div class="chip-name">Server CPU<span class="ux"> &ndash; Shipping in 2026</span></div></div><div class="chip-body"><div class="chip-fig"><svg viewBox="0 0 300 196" role="img" aria-label="Server CPU: one large die filled with Arm cores on a substrate"><rect x="8" y="8" width="284" height="180" rx="6" fill="#EAF2FB" stroke="#9CB9DD"/><text x="150.0" y="180" font-size="13.5" font-weight="600" fill="#14181C" text-anchor="middle">Substrate</text><rect x="56" y="18" width="188" height="140" rx="2" fill="#3F4A52"/><rect x="68.5" y="30.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="96.5" y="30.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="124.5" y="30.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="152.5" y="30.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="180.5" y="30.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="208.5" y="30.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="68.5" y="56.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="96.5" y="56.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="124.5" y="56.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="152.5" y="56.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="180.5" y="56.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="208.5" y="56.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="68.5" y="82.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="96.5" y="82.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="124.5" y="82.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="152.5" y="82.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="180.5" y="82.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="208.5" y="82.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="68.5" y="108.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="96.5" y="108.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="124.5" y="108.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="152.5" y="108.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="180.5" y="108.5" width="23.0" height="21.0" fill="#8E9AA3"/><rect x="208.5" y="108.5" width="23.0" height="21.0" fill="#8E9AA3"/><text x="150.0" y="149" font-size="12.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Arm Cores</text></svg></div><div class="chip-cols"><div class="k1"><div class="ch">Who Asks Alchip</div><dl><dt>Customer</dt><dd>Not Disclosed</dd><dt>Customer Designs</dt><dd>Most of the Design</dd></dl></div><div class="k2"><div class="ch">Who Makes It</div><dl><dt>Alchip Does</dt><dd>Turnkey Production</dd><dt>Made By</dt><dd>&ndash;</dd><dt>Memory</dt><dd>&ndash;</dd></dl></div><div class="k3"><div class="ch">Who Uses It</div><dl><dt>Used In</dt><dd>Servers</dd><dt>Used By</dt><dd>&ndash;</dd></dl></div></div></div></div>
+<div class="chip"><div class="chip-head"><div class="chip-name">Consumer CPU<span class="ux"> &ndash; Shipping in 2026</span></div></div><div class="chip-body"><div class="chip-fig"><svg viewBox="0 0 300 196" role="img" aria-label="Consumer CPU: one smaller die filled with Arm cores on a substrate"><rect x="8" y="8" width="284" height="180" rx="6" fill="#EAF2FB" stroke="#9CB9DD"/><text x="150.0" y="180" font-size="13.5" font-weight="600" fill="#14181C" text-anchor="middle">Substrate</text><rect x="96" y="36" width="108" height="110" rx="2" fill="#3F4A52"/><rect x="108.5" y="48.5" width="24.333333333333332" height="19.666666666666668" fill="#8E9AA3"/><rect x="137.83333333333334" y="48.5" width="24.333333333333332" height="19.666666666666668" fill="#8E9AA3"/><rect x="167.16666666666666" y="48.5" width="24.333333333333332" height="19.666666666666668" fill="#8E9AA3"/><rect x="108.5" y="73.16666666666667" width="24.333333333333332" height="19.666666666666668" fill="#8E9AA3"/><rect x="137.83333333333334" y="73.16666666666667" width="24.333333333333332" height="19.666666666666668" fill="#8E9AA3"/><rect x="167.16666666666666" y="73.16666666666667" width="24.333333333333332" height="19.666666666666668" fill="#8E9AA3"/><rect x="108.5" y="97.83333333333334" width="24.333333333333332" height="19.666666666666668" fill="#8E9AA3"/><rect x="137.83333333333334" y="97.83333333333334" width="24.333333333333332" height="19.666666666666668" fill="#8E9AA3"/><rect x="167.16666666666666" y="97.83333333333334" width="24.333333333333332" height="19.666666666666668" fill="#8E9AA3"/><text x="150.0" y="137" font-size="12.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Arm Cores</text></svg></div><div class="chip-cols"><div class="k1"><div class="ch">Who Asks Alchip</div><dl><dt>Customer</dt><dd>Not Disclosed</dd><dt>Customer Designs</dt><dd>Most of the Design</dd></dl></div><div class="k2"><div class="ch">Who Makes It</div><dl><dt>Alchip Does</dt><dd>Turnkey Production</dd><dt>Made By</dt><dd>&ndash;</dd><dt>Memory</dt><dd>&ndash;</dd></dl></div><div class="k3"><div class="ch">Who Uses It</div><dl><dt>Used In</dt><dd>Consumer Devices</dd><dt>Used By</dt><dd>&ndash;</dd></dl></div></div></div></div>
+</div>
+
+<div class="psec" id="p1-4">
+<div class="psec-head"><span class="pno mono">1.4</span><h3>ADAS Chips</h3></div>
+<p class="lede">Alchip's self-driving chip for carmakers.</p>
+<div class="chip"><div class="chip-head"><div class="chip-name">Mach M100<span class="ux"> &ndash; Shipping Since 4Q25</span></div></div><div class="chip-body"><div class="chip-fig"><svg viewBox="0 0 300 196" role="img" aria-label="Li Auto Mach M100 die: tensor units and Arm cores with LPDDR5X links above and below"><rect x="8" y="8" width="284" height="180" rx="6" fill="#EAF2FB" stroke="#9CB9DD"/><text x="150.0" y="180" font-size="13.5" font-weight="600" fill="#14181C" text-anchor="middle">Substrate</text><rect x="16" y="14" width="268" height="150" rx="2" fill="#3F4A52"/><rect x="22" y="20" width="58" height="18" rx="2" fill="#C9D1D6"/><text x="51" y="33.5" font-size="11" font-weight="600" fill="#14181C" text-anchor="middle">LPDDR5X</text><rect x="22" y="140" width="58" height="18" rx="2" fill="#C9D1D6"/><text x="51" y="153.5" font-size="11" font-weight="600" fill="#14181C" text-anchor="middle">LPDDR5X</text><rect x="88" y="20" width="58" height="18" rx="2" fill="#C9D1D6"/><text x="117" y="33.5" font-size="11" font-weight="600" fill="#14181C" text-anchor="middle">LPDDR5X</text><rect x="88" y="140" width="58" height="18" rx="2" fill="#C9D1D6"/><text x="117" y="153.5" font-size="11" font-weight="600" fill="#14181C" text-anchor="middle">LPDDR5X</text><rect x="154" y="20" width="58" height="18" rx="2" fill="#C9D1D6"/><text x="183" y="33.5" font-size="11" font-weight="600" fill="#14181C" text-anchor="middle">LPDDR5X</text><rect x="154" y="140" width="58" height="18" rx="2" fill="#C9D1D6"/><text x="183" y="153.5" font-size="11" font-weight="600" fill="#14181C" text-anchor="middle">LPDDR5X</text><rect x="220" y="20" width="58" height="18" rx="2" fill="#C9D1D6"/><text x="249" y="33.5" font-size="11" font-weight="600" fill="#14181C" text-anchor="middle">LPDDR5X</text><rect x="220" y="140" width="58" height="18" rx="2" fill="#C9D1D6"/><text x="249" y="153.5" font-size="11" font-weight="600" fill="#14181C" text-anchor="middle">LPDDR5X</text><rect x="22" y="44" width="174" height="90" rx="2" fill="#56626B"/><rect x="29.0" y="49.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="49.5" y="49.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="70.0" y="49.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="90.5" y="49.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="111.0" y="49.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="131.5" y="49.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="152.0" y="49.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="172.5" y="49.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="29.0" y="58.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="49.5" y="58.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="70.0" y="58.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="90.5" y="58.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="111.0" y="58.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="131.5" y="58.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="152.0" y="58.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="172.5" y="58.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="29.0" y="68.2" width="16" height="6.8" fill="#B3CDEB"/><rect x="49.5" y="68.2" width="16" height="6.8" fill="#B3CDEB"/><rect x="70.0" y="68.2" width="16" height="6.8" fill="#B3CDEB"/><rect x="90.5" y="68.2" width="16" height="6.8" fill="#B3CDEB"/><rect x="111.0" y="68.2" width="16" height="6.8" fill="#B3CDEB"/><rect x="131.5" y="68.2" width="16" height="6.8" fill="#B3CDEB"/><rect x="152.0" y="68.2" width="16" height="6.8" fill="#B3CDEB"/><rect x="172.5" y="68.2" width="16" height="6.8" fill="#B3CDEB"/><rect x="29.0" y="77.8" width="16" height="6.8" fill="#B3CDEB"/><rect x="49.5" y="77.8" width="16" height="6.8" fill="#B3CDEB"/><rect x="70.0" y="77.8" width="16" height="6.8" fill="#B3CDEB"/><rect x="90.5" y="77.8" width="16" height="6.8" fill="#B3CDEB"/><rect x="111.0" y="77.8" width="16" height="6.8" fill="#B3CDEB"/><rect x="131.5" y="77.8" width="16" height="6.8" fill="#B3CDEB"/><rect x="152.0" y="77.8" width="16" height="6.8" fill="#B3CDEB"/><rect x="172.5" y="77.8" width="16" height="6.8" fill="#B3CDEB"/><rect x="29.0" y="87.4" width="16" height="6.8" fill="#B3CDEB"/><rect x="49.5" y="87.4" width="16" height="6.8" fill="#B3CDEB"/><rect x="70.0" y="87.4" width="16" height="6.8" fill="#B3CDEB"/><rect x="90.5" y="87.4" width="16" height="6.8" fill="#B3CDEB"/><rect x="111.0" y="87.4" width="16" height="6.8" fill="#B3CDEB"/><rect x="131.5" y="87.4" width="16" height="6.8" fill="#B3CDEB"/><rect x="152.0" y="87.4" width="16" height="6.8" fill="#B3CDEB"/><rect x="172.5" y="87.4" width="16" height="6.8" fill="#B3CDEB"/><rect x="29.0" y="97.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="49.5" y="97.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="70.0" y="97.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="90.5" y="97.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="111.0" y="97.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="131.5" y="97.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="152.0" y="97.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="172.5" y="97.0" width="16" height="6.8" fill="#B3CDEB"/><rect x="29.0" y="106.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="49.5" y="106.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="70.0" y="106.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="90.5" y="106.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="111.0" y="106.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="131.5" y="106.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="152.0" y="106.6" width="16" height="6.8" fill="#B3CDEB"/><rect x="172.5" y="106.6" width="16" height="6.8" fill="#B3CDEB"/><text x="109" y="129" font-size="12.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Tensor Units</text><rect x="204" y="44" width="74" height="90" rx="2" fill="#56626B"/><rect x="210.0" y="49.0" width="12.5" height="8" fill="#D9DEE2"/><rect x="226.5" y="49.0" width="12.5" height="8" fill="#D9DEE2"/><rect x="243.0" y="49.0" width="12.5" height="8" fill="#D9DEE2"/><rect x="259.5" y="49.0" width="12.5" height="8" fill="#D9DEE2"/><rect x="210.0" y="60.2" width="12.5" height="8" fill="#D9DEE2"/><rect x="226.5" y="60.2" width="12.5" height="8" fill="#D9DEE2"/><rect x="243.0" y="60.2" width="12.5" height="8" fill="#D9DEE2"/><rect x="259.5" y="60.2" width="12.5" height="8" fill="#D9DEE2"/><rect x="210.0" y="71.4" width="12.5" height="8" fill="#D9DEE2"/><rect x="226.5" y="71.4" width="12.5" height="8" fill="#D9DEE2"/><rect x="243.0" y="71.4" width="12.5" height="8" fill="#D9DEE2"/><rect x="259.5" y="71.4" width="12.5" height="8" fill="#D9DEE2"/><rect x="210.0" y="82.6" width="12.5" height="8" fill="#D9DEE2"/><rect x="226.5" y="82.6" width="12.5" height="8" fill="#D9DEE2"/><rect x="243.0" y="82.6" width="12.5" height="8" fill="#D9DEE2"/><rect x="259.5" y="82.6" width="12.5" height="8" fill="#D9DEE2"/><rect x="210.0" y="93.8" width="12.5" height="8" fill="#D9DEE2"/><rect x="226.5" y="93.8" width="12.5" height="8" fill="#D9DEE2"/><rect x="243.0" y="93.8" width="12.5" height="8" fill="#D9DEE2"/><rect x="259.5" y="93.8" width="12.5" height="8" fill="#D9DEE2"/><rect x="210.0" y="105.0" width="12.5" height="8" fill="#D9DEE2"/><rect x="226.5" y="105.0" width="12.5" height="8" fill="#D9DEE2"/><rect x="243.0" y="105.0" width="12.5" height="8" fill="#D9DEE2"/><rect x="259.5" y="105.0" width="12.5" height="8" fill="#D9DEE2"/><text x="241" y="129" font-size="12.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Arm Cores</text></svg></div><div class="chip-cols"><div class="k1"><div class="ch">Who Asks Alchip</div><dl><dt>Customer</dt><dd>Li Auto</dd><dt>Customer Designs</dt><dd><ul><li>Front End</li><li>Architecture</li></ul></dd></dl></div><div class="k2"><div class="ch">Who Makes It</div><dl><dt>Alchip Does</dt><dd><ul><li>Back&#8209;End Design</li><li>Car Qualification</li><li>Turnkey Production</li></ul></dd><dt>Made By</dt><dd>TSMC 5nm</dd><dt>Memory</dt><dd>LPDDR5X</dd></dl></div><div class="k3"><div class="ch">Who Uses It</div><dl><dt>Used In</dt><dd>Li Auto L9</dd><dt>Used By</dt><dd>Li Auto Drivers</dd></dl></div></div></div></div>
+</div>
+
+<div class="psec" id="p1-5">
+<div class="psec-head"><span class="pno mono">1.5</span><h3>Revenue Mix</h3></div>
+<p class="lede">Alchip's revenue by application, process node and region.</p>
+<p class="subhead first">By Application</p>
+<div class="mixkey"><span><i class="sw s-hpc"></i>HPC</span><span><i class="sw s-con"></i>Consumer</span><span><i class="sw s-net"></i>Niche and Networking</span></div>
+<div class="mix per">
+<div class="mrow"><div class="mn">3Q26</div><div class="mbarwrap"><div class="mbar"><span class="seg s-hpc" style="width:87.00%">87%</span><span class="seg s-con" style="width:8.00%">8%</span><span class="seg s-net" style="width:5.00%"></span></div><div class="mout">5%</div></div></div>
+<div class="mrow"><div class="mn">2Q26</div><div class="mbarwrap"><div class="mbar"><span class="seg s-hpc" style="width:50.51%">50%</span><span class="seg s-con" style="width:32.32%">32%</span><span class="seg s-net" style="width:17.17%">17%</span></div><div class="mout"></div></div></div>
+<div class="mrow"><div class="mn">1Q26</div><div class="mbarwrap"><div class="mbar"><span class="seg s-hpc" style="width:51.00%">51%</span><span class="seg s-con" style="width:36.00%">36%</span><span class="seg s-net" style="width:13.00%">13%</span></div><div class="mout"></div></div></div>
+<div class="mrow"><div class="mn">2025</div><div class="mbarwrap"><div class="mbar"><span class="seg s-hpc" style="width:83.84%">83%</span><span class="seg s-con" style="width:12.12%">12%</span><span class="seg s-net" style="width:4.04%"></span></div><div class="mout">4%</div></div></div>
+</div>
+<p class="subhead">By Process Node</p>
+<div class="mixkey"><span><i class="sw s-n3"></i>3nm and 2nm</span><span><i class="sw s-n5"></i>5nm and 7nm</span><span><i class="sw s-n12"></i>12nm and Above</span></div>
+<div class="mix per">
+<div class="mrow"><div class="mn">3Q26</div><div class="mbarwrap"><div class="mbar"><span class="seg s-n3" style="width:80.00%">80%</span><span class="seg s-n5" style="width:15.00%">15%</span><span class="seg s-n12" style="width:5.00%"></span></div><div class="mout">5%</div></div></div>
+<div class="mrow"><div class="mn">2Q26</div><div class="mbarwrap"><div class="mbar"><span class="seg s-n3" style="width:47.00%">47%</span><span class="seg s-n5" style="width:40.00%">40%</span><span class="seg s-n12" style="width:13.00%">13%</span></div><div class="mout"></div></div></div>
+<div class="mrow"><div class="mn">1Q26</div><div class="mbarwrap"><div class="mbar"><span class="seg s-n3" style="width:21.00%">21%</span><span class="seg s-n5" style="width:63.00%">63%</span><span class="seg s-n12" style="width:16.00%">16%</span></div><div class="mout"></div></div></div>
+<div class="mrow"><div class="mn">2025</div><div class="mbarwrap"><div class="mbar"><span class="seg s-n3" style="width:14.14%">14%</span><span class="seg s-n5" style="width:73.74%">73%</span><span class="seg s-n12" style="width:12.12%">12%</span></div><div class="mout"></div></div></div>
+</div>
+<p class="subhead">By Region</p>
+<div class="mixkey"><span><i class="sw s-na"></i>North America</span><span><i class="sw s-ap"></i>Asia Pacific</span><span><i class="sw s-jp"></i>Japan and Other</span></div>
+<div class="mix per">
+<div class="mrow"><div class="mn">3Q26</div><div class="mbarwrap"><div class="mbar"><span class="seg s-na" style="width:84.00%">84%</span><span class="seg s-ap" style="width:12.00%">12%</span><span class="seg s-jp" style="width:4.00%"></span></div><div class="mout">4%</div></div></div>
+<div class="mrow"><div class="mn">2Q26</div><div class="mbarwrap"><div class="mbar"><span class="seg s-na" style="width:51.00%">51%</span><span class="seg s-ap" style="width:25.00%">25%</span><span class="seg s-jp" style="width:24.00%">24%</span></div><div class="mout"></div></div></div>
+<div class="mrow"><div class="mn">1Q26</div><div class="mbarwrap"><div class="mbar"><span class="seg s-na" style="width:23.00%">23%</span><span class="seg s-ap" style="width:47.00%">47%</span><span class="seg s-jp" style="width:30.00%">30%</span></div><div class="mout"></div></div></div>
+<div class="mrow"><div class="mn">2025</div><div class="mbarwrap"><div class="mbar"><span class="seg s-na" style="width:78.00%">78%</span><span class="seg s-ap" style="width:8.00%">8%</span><span class="seg s-jp" style="width:14.00%">14%</span></div><div class="mout"></div></div></div>
+</div>
+</div>
+
+</div>
+
+<div class="pstage" id="part2">
+<div class="prail rc"><div class="pstripe"></div><div class="pnum">PART 2</div><h2>Goldman Sachs Note on Alchip</h2></div>
+<div class="psec" id="p2-1">
+<div class="psec-head"><span class="pno mono">2.1</span><h3>Takeaways by Paragraph</h3></div>
+<p class="lede">Three sentences for each paragraph of the note, in English and Chinese.</p>
+<div class="gsum">
+<div class="gi"><div class="gh"><span>English</span><span lang="zh-Hant">中文</span></div><div class="gb"><div class="gr gl"><b>Summary</b><b lang="zh-Hant">摘要</b></div><div class="gr"><p>November revenue rose 3% MoM and 521% YoY to NT$10.5bn, after MoM gains of 14% in September and 3% in October.</p><p lang="zh-Hant">11 月營收月增 3%、年增 521%，達新台幣 105 億元，延續 9 月月增 14% 與 10 月月增 3% 的走勢。</p></div><div class="gr"><p>The ramp of 3nm ASIC AI accelerators drove the growth, with 3nm and 2nm-and-below nodes at 67% of 9M26 revenue.</p><p lang="zh-Hant">成長來自 3 奈米 ASIC AI 加速器放量，3 奈米及 2 奈米以下製程占 2026 年前三季營收 67%。</p></div><div class="gr"><p>GS keeps Buy on the turnkey ASIC ramp, new clients and projects, and a mix shift to higher-value leading-edge nodes.</p><p lang="zh-Hant">高盛看好 ASIC 統包業務放量、新客戶與新專案，以及產品組合轉向價值更高的先進製程，維持買進評等。</p></div><div class="gr gl gsub"><b>Revenue QoQ by Application</b><b></b></div><div class="scroller yoyw"><table class="ptable yoy"><thead><tr><th>Application</th><th class="v">1Q26</th><th class="v">2Q26</th><th class="v">3Q26</th></tr></thead><tbody><tr><td class="pname">HPC</td><td class="v">-33%</td><td class="v">+79%</td><td class="v">+493%</td></tr><tr><td class="pname">Consumer</td><td class="v">+45%</td><td class="v">+62%</td><td class="v">-15%</td></tr><tr><td class="pname">Niche and Networking</td><td class="v">+5%</td><td class="v">+139%</td><td class="v">0%</td></tr><tr class="total"><td class="pname">Total</td><td class="v">-11%</td><td class="v">+82%</td><td class="v">+241%</td></tr></tbody></table></div><div class="gr gl gsub"><b>Expected Growth</b><b></b></div><div class="scroller yoyw"><table class="ptable yoy"><thead><tr><th>Item</th><th class="v">2026E</th><th class="v">2027E</th><th class="v">2028E</th></tr></thead><tbody><tr><td class="pname">Revenue (NT$bn)</td><td class="v">77.2</td><td class="v">125.3</td><td class="v">193.7</td></tr><tr><td class="pname">Revenue YoY</td><td class="v">+150%</td><td class="v">+62%</td><td class="v">+55%</td></tr><tr><td class="pname">Net Income YoY</td><td class="v">+114%</td><td class="v">+48%</td><td class="v">+44%</td></tr><tr><td class="pname">Gross Margin</td><td class="v">21.8%</td><td class="v">20.4%</td><td class="v">19.6%</td></tr></tbody></table></div></div></div>
+<div class="gi"><div class="gb"><div class="gr gl"><b>3-Month Preview</b><b lang="zh-Hant">未來三個月展望</b></div><div class="gr"><p>December revenue should rise again MoM as the N3 and N2 platforms keep ramping.</p><p lang="zh-Hant">N3 與 N2 平台持續放量，12 月營收可望再度月增。</p></div><div class="gr"><p>GS forecasts 4Q26 revenue of NT$39.3bn, up 51% QoQ, before a 1Q27 decline on seasonality and fewer working days.</p><p lang="zh-Hant">高盛預估 2026 年第四季營收新台幣 393 億元、季增 51%，2027 年第一季則因季節性與工作天數減少而季減。</p></div><div class="gr"><p>Leading-edge node ramps and expansion at the second-largest client are the key 2027 drivers.</p><p lang="zh-Hant">先進製程放量與第二大客戶擴大合作，是 2027 年的主要成長動能。</p></div></div></div>
+<div class="gi"><div class="gb"><div class="gr gl"><b>Earnings Revision</b><b lang="zh-Hant">獲利預估調整</b></div><div class="gr"><p>After the November revenue, GS cut 2026E net income 3% and raised 2027E and 2028E by 0.4% and 0.5%.</p><p lang="zh-Hant">納入 11 月營收後，高盛將 2026 年淨利預估下修 3%，2027 與 2028 年分別上修 0.4% 與 0.5%。</p></div><div class="gr"><p>The 2026E cut fine-tunes the pace of the 4Q26 product ramp, trimming revenue 5% to NT$77.2bn.</p><p lang="zh-Hant">2026 年下修是微調第四季產品放量節奏，營收預估下修 5% 至新台幣 772 億元。</p></div><div class="gr"><p>GS stays positive on 2027E as scale grows and new clients and projects ramp, with revenue at NT$125.3bn.</p><p lang="zh-Hant">高盛仍看好 2027 年隨規模擴大、新客戶與新專案放量而成長，營收預估新台幣 1,253 億元。</p></div></div></div>
+<div class="gi"><div class="gb"><div class="gr gl"><b>GS vs Consensus</b><b lang="zh-Hant">高盛與市場共識比較</b></div><div class="gr"><p>GS net income estimates are 4%, 13% and 15% above Bloomberg consensus for 2026E, 2027E and 2028E.</p><p lang="zh-Hant">高盛 2026、2027、2028 年淨利預估分別比彭博共識高 4%、13% 與 15%。</p></div><div class="gr"><p>Higher revenue and gross margin assumptions drive the gap, with 2027E revenue 9% above consensus.</p><p lang="zh-Hant">差距來自較高的營收與毛利率假設，2027 年營收預估比共識高 9%。</p></div><div class="gr"><p>GS ties its view to the fast leading-edge ramp, strong CSP ASIC demand and Alchip&#x27;s full range of services.</p><p lang="zh-Hant">高盛的看法建立在先進製程快速放量、雲端服務商 ASIC 需求強勁，以及世芯完整的服務。</p></div></div></div>
+<div class="gi"><div class="gb"><div class="gr gl"><b>Valuation</b><b lang="zh-Hant">評價</b></div><div class="gr"><p>GS rates Alchip Buy with a 12-month target price of NT$5,779, up from NT$5,774.</p><p lang="zh-Hant">高盛給予世芯買進評等，12 個月目標價新台幣 5,779 元，原為 5,774 元。</p></div><div class="gr"><p>The target applies an unchanged 28x P/E to 2Q27-1Q28E EPS, set at the three-year average minus 0.25 standard deviations.</p><p lang="zh-Hant">目標價以 2027 年第二季至 2028 年第一季 EPS 乘上 28 倍本益比（維持不變）計算，等於近三年平均減 0.25 個標準差。</p></div><div class="gr"><p>Key risks are tougher competition, weaker AI demand and tighter advanced-node capacity at foundry partners.</p><p lang="zh-Hant">主要風險為競爭加劇、AI 終端需求不如預期，以及晶圓代工夥伴的先進製程產能不足。</p></div></div></div>
+</div>
+</div>
+</div>
+
+
+<footer class="site-foot">
+  <div class="sf-id">
+    <img src="assets/photo-sm.jpg" alt="Ethan Chen" width="44" height="44" loading="lazy">
+    <div><div class="sf-name"><a href="index.html">Ethan Chen</a></div><div class="sf-sub">Semiconductor Research Notes</div></div>
+  </div>
+  <div class="sf-contact">
+    <a href="mailto:ethanchen@qtumic.com">ethanchen@qtumic.com</a>
+    <a href="https://www.linkedin.com/in/hao-chen-194981297" target="_blank" rel="me noopener">LinkedIn</a>
+  </div>
+  <div class="sf-note">Personal research notes, not investment advice. © 2026 Ethan Chen</div>
+</footer>
+</div>
+</body>
+</html>
